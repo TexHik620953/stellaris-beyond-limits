@@ -1,0 +1,179 @@
+tech_bl_fleets_1 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_galactic_administration" }
+    potential = {
+        NOT = { has_global_flag = bl_off_fleets }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    modifier = { country_naval_cap_add = 100 command_limit_add = 25 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fleets_2 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fleets_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_fleets }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_naval_cap_add = 100 command_limit_add = 25 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fleets_3 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fleets_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_fleets }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_naval_cap_add = 100 command_limit_add = 25 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fleets_4 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fleets_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_fleets }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_naval_cap_add = 100 command_limit_add = 25 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fleets_5 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fleets_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_fleets }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_naval_cap_add = 100 command_limit_add = 25 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fleets_6 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fleets_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_fleets }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_naval_cap_add = 100 command_limit_add = 25 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fleets_7 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fleets_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_fleets }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_naval_cap_add = 100 command_limit_add = 25 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fleets_8 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fleets_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_fleets }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_naval_cap_add = 100 command_limit_add = 25 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fleets_9 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fleets_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_fleets }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_naval_cap_add = 100 command_limit_add = 25 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fleets_10 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fleets_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_fleets }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_naval_cap_add = 100 command_limit_add = 25 }
+    ai_weight = { factor = 1 }
+}

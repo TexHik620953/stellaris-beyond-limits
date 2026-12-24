@@ -1,0 +1,53 @@
+tech_bl_districts_1 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { new_worlds }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_galactic_administration" }
+    potential = {
+        NOT = { has_global_flag = bl_off_districts }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_districts_2 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { new_worlds }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_districts_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_districts }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_districts_3 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { new_worlds }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_districts_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_districts }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    
+    ai_weight = { factor = 1 }
+}

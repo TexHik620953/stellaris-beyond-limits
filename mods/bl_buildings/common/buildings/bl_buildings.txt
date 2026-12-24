@@ -1,0 +1,1269 @@
+building_bl_lab_1 = {
+    icon = building_bl_lab_1
+    can_build = no
+    base_buildtime = 720
+    category = research
+    building_sets = { research }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_lab_1" }
+    upgrades = { building_bl_lab_2 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 2000 alloys = 500 }
+        upkeep = { energy = 12 }
+    }
+    inline_script = { script = jobs/researchers_add AMOUNT = 260 }
+}
+
+building_bl_forge_1 = {
+    icon = building_bl_forge_1
+    can_build = no
+    base_buildtime = 720
+    category = manufacturing
+    building_sets = { foundry industrial }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_forge_1" }
+    upgrades = { building_bl_forge_2 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 2000 alloys = 500 }
+        upkeep = { energy = 12 }
+    }
+    inline_script = { script = jobs/foundry_add AMOUNT = 750 }
+}
+
+building_bl_lab_2 = {
+    icon = building_bl_lab_2
+    can_build = no
+    base_buildtime = 840
+    category = research
+    building_sets = { research }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_lab_2" }
+    upgrades = { building_bl_lab_3 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 4000 alloys = 1000 }
+        upkeep = { energy = 24 }
+    }
+    inline_script = { script = jobs/researchers_add AMOUNT = 340 }
+}
+
+building_bl_forge_2 = {
+    icon = building_bl_forge_2
+    can_build = no
+    base_buildtime = 840
+    category = manufacturing
+    building_sets = { foundry industrial }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_forge_2" }
+    upgrades = { building_bl_forge_3 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 4000 alloys = 1000 }
+        upkeep = { energy = 24 }
+    }
+    inline_script = { script = jobs/foundry_add AMOUNT = 900 }
+}
+
+building_bl_lab_3 = {
+    icon = building_bl_lab_3
+    can_build = no
+    base_buildtime = 960
+    category = research
+    building_sets = { research }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_lab_3" }
+    upgrades = { building_bl_lab_4 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 6000 alloys = 1500 }
+        upkeep = { energy = 36 }
+    }
+    inline_script = { script = jobs/researchers_add AMOUNT = 420 }
+}
+
+building_bl_forge_3 = {
+    icon = building_bl_forge_3
+    can_build = no
+    base_buildtime = 960
+    category = manufacturing
+    building_sets = { foundry industrial }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_forge_3" }
+    upgrades = { building_bl_forge_4 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 6000 alloys = 1500 }
+        upkeep = { energy = 36 }
+    }
+    inline_script = { script = jobs/foundry_add AMOUNT = 1050 }
+}
+
+building_bl_lab_4 = {
+    icon = building_bl_lab_4
+    can_build = no
+    base_buildtime = 1080
+    category = research
+    building_sets = { research }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_lab_4" }
+    upgrades = { building_bl_lab_5 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 8000 alloys = 2000 }
+        upkeep = { energy = 48 }
+    }
+    inline_script = { script = jobs/researchers_add AMOUNT = 500 }
+}
+
+building_bl_forge_4 = {
+    icon = building_bl_forge_4
+    can_build = no
+    base_buildtime = 1080
+    category = manufacturing
+    building_sets = { foundry industrial }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_forge_4" }
+    upgrades = { building_bl_forge_5 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 8000 alloys = 2000 }
+        upkeep = { energy = 48 }
+    }
+    inline_script = { script = jobs/foundry_add AMOUNT = 1200 }
+}
+
+building_bl_lab_5 = {
+    icon = building_bl_lab_5
+    can_build = no
+    base_buildtime = 1200
+    category = research
+    building_sets = { research }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_lab_5" }
+    upgrades = { building_bl_lab_6 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 10000 alloys = 2500 }
+        upkeep = { energy = 60 }
+    }
+    inline_script = { script = jobs/researchers_add AMOUNT = 580 }
+}
+
+building_bl_forge_5 = {
+    icon = building_bl_forge_5
+    can_build = no
+    base_buildtime = 1200
+    category = manufacturing
+    building_sets = { foundry industrial }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_forge_5" }
+    upgrades = { building_bl_forge_6 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 10000 alloys = 2500 }
+        upkeep = { energy = 60 }
+    }
+    inline_script = { script = jobs/foundry_add AMOUNT = 1350 }
+}
+
+building_bl_lab_6 = {
+    icon = building_bl_lab_6
+    can_build = no
+    base_buildtime = 1320
+    category = research
+    building_sets = { research }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_lab_6" }
+    upgrades = { building_bl_lab_7 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 12000 alloys = 3000 }
+        upkeep = { energy = 72 }
+    }
+    inline_script = { script = jobs/researchers_add AMOUNT = 660 }
+}
+
+building_bl_forge_6 = {
+    icon = building_bl_forge_6
+    can_build = no
+    base_buildtime = 1320
+    category = manufacturing
+    building_sets = { foundry industrial }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_forge_6" }
+    upgrades = { building_bl_forge_7 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 12000 alloys = 3000 }
+        upkeep = { energy = 72 }
+    }
+    inline_script = { script = jobs/foundry_add AMOUNT = 1500 }
+}
+
+building_bl_lab_7 = {
+    icon = building_bl_lab_7
+    can_build = no
+    base_buildtime = 1440
+    category = research
+    building_sets = { research }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_lab_7" }
+    upgrades = { building_bl_lab_8 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 14000 alloys = 3500 }
+        upkeep = { energy = 84 }
+    }
+    inline_script = { script = jobs/researchers_add AMOUNT = 740 }
+}
+
+building_bl_forge_7 = {
+    icon = building_bl_forge_7
+    can_build = no
+    base_buildtime = 1440
+    category = manufacturing
+    building_sets = { foundry industrial }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_forge_7" }
+    upgrades = { building_bl_forge_8 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 14000 alloys = 3500 }
+        upkeep = { energy = 84 }
+    }
+    inline_script = { script = jobs/foundry_add AMOUNT = 1650 }
+}
+
+building_bl_lab_8 = {
+    icon = building_bl_lab_8
+    can_build = no
+    base_buildtime = 1560
+    category = research
+    building_sets = { research }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_lab_8" }
+    upgrades = { building_bl_lab_9 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 16000 alloys = 4000 }
+        upkeep = { energy = 96 }
+    }
+    inline_script = { script = jobs/researchers_add AMOUNT = 820 }
+}
+
+building_bl_forge_8 = {
+    icon = building_bl_forge_8
+    can_build = no
+    base_buildtime = 1560
+    category = manufacturing
+    building_sets = { foundry industrial }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_forge_8" }
+    upgrades = { building_bl_forge_9 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 16000 alloys = 4000 }
+        upkeep = { energy = 96 }
+    }
+    inline_script = { script = jobs/foundry_add AMOUNT = 1800 }
+}
+
+building_bl_lab_9 = {
+    icon = building_bl_lab_9
+    can_build = no
+    base_buildtime = 1680
+    category = research
+    building_sets = { research }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_lab_9" }
+    upgrades = { building_bl_lab_10 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 18000 alloys = 4500 }
+        upkeep = { energy = 108 }
+    }
+    inline_script = { script = jobs/researchers_add AMOUNT = 900 }
+}
+
+building_bl_forge_9 = {
+    icon = building_bl_forge_9
+    can_build = no
+    base_buildtime = 1680
+    category = manufacturing
+    building_sets = { foundry industrial }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_forge_9" }
+    upgrades = { building_bl_forge_10 }
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 18000 alloys = 4500 }
+        upkeep = { energy = 108 }
+    }
+    inline_script = { script = jobs/foundry_add AMOUNT = 1950 }
+}
+
+building_bl_lab_10 = {
+    icon = building_bl_lab_10
+    can_build = no
+    base_buildtime = 1800
+    category = research
+    building_sets = { research }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_lab_10" }
+    
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 20000 alloys = 5000 }
+        upkeep = { energy = 120 }
+    }
+    inline_script = { script = jobs/researchers_add AMOUNT = 980 }
+}
+
+building_bl_forge_10 = {
+    icon = building_bl_forge_10
+    can_build = no
+    base_buildtime = 1800
+    category = manufacturing
+    building_sets = { foundry industrial }
+    potential = { exists = owner owner = { is_wilderness_empire = no } is_special_colony_type = no }
+    prerequisites = { "tech_bl_forge_10" }
+    
+    resources = {
+        category = planet_buildings
+        cost = { minerals = 20000 alloys = 5000 }
+        upkeep = { energy = 120 }
+    }
+    inline_script = { script = jobs/foundry_add AMOUNT = 2100 }
+}
+
+building_bl_silo_1 = {
+    icon = building_bl_silo_1
+    category = resource
+    building_sets = { generator mining farming urban harvest }
+    can_build = no
+    base_buildtime = 450
+    prerequisites = { "tech_bl_silo_1" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_silo_2 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 300 minerals = 1000 }
+        upkeep = { energy = 3  }
+        
+    }
+    country_modifier = { country_resource_max_add = 18000  }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 1000 }
+    triggered_country_modifier = {
+        potential = { owner? = { has_valid_civic = civic_machine_obsessional_directive } }
+        country_resource_max_consumer_goods_add = 5000
+    }
+}
+
+building_bl_silo_2 = {
+    icon = building_bl_silo_2
+    category = resource
+    building_sets = { generator mining farming urban harvest }
+    can_build = no
+    base_buildtime = 540
+    prerequisites = { "tech_bl_silo_2" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_silo_3 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 600 minerals = 2000 }
+        upkeep = { energy = 6  }
+        
+    }
+    country_modifier = { country_resource_max_add = 26000  }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 1000 }
+    triggered_country_modifier = {
+        potential = { owner? = { has_valid_civic = civic_machine_obsessional_directive } }
+        country_resource_max_consumer_goods_add = 5000
+    }
+}
+
+building_bl_silo_3 = {
+    icon = building_bl_silo_3
+    category = resource
+    building_sets = { generator mining farming urban harvest }
+    can_build = no
+    base_buildtime = 630
+    prerequisites = { "tech_bl_silo_3" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_silo_4 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 900 minerals = 3000 }
+        upkeep = { energy = 9  }
+        
+    }
+    country_modifier = { country_resource_max_add = 34000  }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 1000 }
+    triggered_country_modifier = {
+        potential = { owner? = { has_valid_civic = civic_machine_obsessional_directive } }
+        country_resource_max_consumer_goods_add = 5000
+    }
+}
+
+building_bl_silo_4 = {
+    icon = building_bl_silo_4
+    category = resource
+    building_sets = { generator mining farming urban harvest }
+    can_build = no
+    base_buildtime = 720
+    prerequisites = { "tech_bl_silo_4" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_silo_5 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 1200 minerals = 4000 }
+        upkeep = { energy = 12  }
+        
+    }
+    country_modifier = { country_resource_max_add = 42000  }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 1000 }
+    triggered_country_modifier = {
+        potential = { owner? = { has_valid_civic = civic_machine_obsessional_directive } }
+        country_resource_max_consumer_goods_add = 5000
+    }
+}
+
+building_bl_silo_5 = {
+    icon = building_bl_silo_5
+    category = resource
+    building_sets = { generator mining farming urban harvest }
+    can_build = no
+    base_buildtime = 810
+    prerequisites = { "tech_bl_silo_5" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_silo_6 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 1500 minerals = 5000 }
+        upkeep = { energy = 15  }
+        
+    }
+    country_modifier = { country_resource_max_add = 50000  }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 1000 }
+    triggered_country_modifier = {
+        potential = { owner? = { has_valid_civic = civic_machine_obsessional_directive } }
+        country_resource_max_consumer_goods_add = 5000
+    }
+}
+
+building_bl_silo_6 = {
+    icon = building_bl_silo_6
+    category = resource
+    building_sets = { generator mining farming urban harvest }
+    can_build = no
+    base_buildtime = 900
+    prerequisites = { "tech_bl_silo_6" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_silo_7 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 1800 minerals = 6000 }
+        upkeep = { energy = 18  }
+        
+    }
+    country_modifier = { country_resource_max_add = 58000  }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 1000 }
+    triggered_country_modifier = {
+        potential = { owner? = { has_valid_civic = civic_machine_obsessional_directive } }
+        country_resource_max_consumer_goods_add = 5000
+    }
+}
+
+building_bl_silo_7 = {
+    icon = building_bl_silo_7
+    category = resource
+    building_sets = { generator mining farming urban harvest }
+    can_build = no
+    base_buildtime = 990
+    prerequisites = { "tech_bl_silo_7" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_silo_8 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 2100 minerals = 7000 }
+        upkeep = { energy = 21  }
+        
+    }
+    country_modifier = { country_resource_max_add = 66000  }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 1000 }
+    triggered_country_modifier = {
+        potential = { owner? = { has_valid_civic = civic_machine_obsessional_directive } }
+        country_resource_max_consumer_goods_add = 5000
+    }
+}
+
+building_bl_silo_8 = {
+    icon = building_bl_silo_8
+    category = resource
+    building_sets = { generator mining farming urban harvest }
+    can_build = no
+    base_buildtime = 1080
+    prerequisites = { "tech_bl_silo_8" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_silo_9 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 2400 minerals = 8000 }
+        upkeep = { energy = 24  }
+        
+    }
+    country_modifier = { country_resource_max_add = 74000  }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 1000 }
+    triggered_country_modifier = {
+        potential = { owner? = { has_valid_civic = civic_machine_obsessional_directive } }
+        country_resource_max_consumer_goods_add = 5000
+    }
+}
+
+building_bl_silo_9 = {
+    icon = building_bl_silo_9
+    category = resource
+    building_sets = { generator mining farming urban harvest }
+    can_build = no
+    base_buildtime = 1170
+    prerequisites = { "tech_bl_silo_9" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_silo_10 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 2700 minerals = 9000 }
+        upkeep = { energy = 27  }
+        
+    }
+    country_modifier = { country_resource_max_add = 82000  }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 1000 }
+    triggered_country_modifier = {
+        potential = { owner? = { has_valid_civic = civic_machine_obsessional_directive } }
+        country_resource_max_consumer_goods_add = 5000
+    }
+}
+
+building_bl_silo_10 = {
+    icon = building_bl_silo_10
+    category = resource
+    building_sets = { generator mining farming urban harvest }
+    can_build = no
+    base_buildtime = 1260
+    prerequisites = { "tech_bl_silo_10" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 3000 minerals = 10000 }
+        upkeep = { energy = 30  }
+        
+    }
+    country_modifier = { country_resource_max_add = 90000  }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 1000 }
+    triggered_country_modifier = {
+        potential = { owner? = { has_valid_civic = civic_machine_obsessional_directive } }
+        country_resource_max_consumer_goods_add = 5000
+    }
+}
+
+building_bl_fesilo_1 = {
+    icon = building_bl_fesilo_1
+    category = resource
+    building_sets = { fallen_empire generator mining farming }
+    can_build = no
+    base_buildtime = 450
+    prerequisites = { "tech_bl_fesilo_1" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_fesilo_2 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 3000 sr_dark_matter = 80 }
+        upkeep = { energy = 30 sr_dark_matter = 2 }
+        
+    }
+    country_modifier = { country_resource_max_add = 200000 country_resource_max_minor_artifacts_add = 1500 }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 5000 }
+}
+
+building_bl_fesilo_2 = {
+    icon = building_bl_fesilo_2
+    category = resource
+    building_sets = { fallen_empire generator mining farming }
+    can_build = no
+    base_buildtime = 540
+    prerequisites = { "tech_bl_fesilo_2" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_fesilo_3 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 6000 sr_dark_matter = 160 }
+        upkeep = { energy = 60 sr_dark_matter = 3 }
+        
+    }
+    country_modifier = { country_resource_max_add = 300000 country_resource_max_minor_artifacts_add = 2000 }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 5000 }
+}
+
+building_bl_fesilo_3 = {
+    icon = building_bl_fesilo_3
+    category = resource
+    building_sets = { fallen_empire generator mining farming }
+    can_build = no
+    base_buildtime = 630
+    prerequisites = { "tech_bl_fesilo_3" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_fesilo_4 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 9000 sr_dark_matter = 240 }
+        upkeep = { energy = 90 sr_dark_matter = 4 }
+        
+    }
+    country_modifier = { country_resource_max_add = 400000 country_resource_max_minor_artifacts_add = 2500 }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 5000 }
+}
+
+building_bl_fesilo_4 = {
+    icon = building_bl_fesilo_4
+    category = resource
+    building_sets = { fallen_empire generator mining farming }
+    can_build = no
+    base_buildtime = 720
+    prerequisites = { "tech_bl_fesilo_4" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_fesilo_5 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 12000 sr_dark_matter = 320 }
+        upkeep = { energy = 120 sr_dark_matter = 5 }
+        
+    }
+    country_modifier = { country_resource_max_add = 500000 country_resource_max_minor_artifacts_add = 3000 }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 5000 }
+}
+
+building_bl_fesilo_5 = {
+    icon = building_bl_fesilo_5
+    category = resource
+    building_sets = { fallen_empire generator mining farming }
+    can_build = no
+    base_buildtime = 810
+    prerequisites = { "tech_bl_fesilo_5" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_fesilo_6 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 15000 sr_dark_matter = 400 }
+        upkeep = { energy = 150 sr_dark_matter = 6 }
+        
+    }
+    country_modifier = { country_resource_max_add = 600000 country_resource_max_minor_artifacts_add = 3500 }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 5000 }
+}
+
+building_bl_fesilo_6 = {
+    icon = building_bl_fesilo_6
+    category = resource
+    building_sets = { fallen_empire generator mining farming }
+    can_build = no
+    base_buildtime = 900
+    prerequisites = { "tech_bl_fesilo_6" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_fesilo_7 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 18000 sr_dark_matter = 480 }
+        upkeep = { energy = 180 sr_dark_matter = 7 }
+        
+    }
+    country_modifier = { country_resource_max_add = 700000 country_resource_max_minor_artifacts_add = 4000 }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 5000 }
+}
+
+building_bl_fesilo_7 = {
+    icon = building_bl_fesilo_7
+    category = resource
+    building_sets = { fallen_empire generator mining farming }
+    can_build = no
+    base_buildtime = 990
+    prerequisites = { "tech_bl_fesilo_7" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_fesilo_8 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 21000 sr_dark_matter = 560 }
+        upkeep = { energy = 210 sr_dark_matter = 8 }
+        
+    }
+    country_modifier = { country_resource_max_add = 800000 country_resource_max_minor_artifacts_add = 4500 }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 5000 }
+}
+
+building_bl_fesilo_8 = {
+    icon = building_bl_fesilo_8
+    category = resource
+    building_sets = { fallen_empire generator mining farming }
+    can_build = no
+    base_buildtime = 1080
+    prerequisites = { "tech_bl_fesilo_8" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_fesilo_9 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 24000 sr_dark_matter = 640 }
+        upkeep = { energy = 240 sr_dark_matter = 9 }
+        
+    }
+    country_modifier = { country_resource_max_add = 900000 country_resource_max_minor_artifacts_add = 5000 }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 5000 }
+}
+
+building_bl_fesilo_9 = {
+    icon = building_bl_fesilo_9
+    category = resource
+    building_sets = { fallen_empire generator mining farming }
+    can_build = no
+    base_buildtime = 1170
+    prerequisites = { "tech_bl_fesilo_9" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_fesilo_10 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 27000 sr_dark_matter = 720 }
+        upkeep = { energy = 270 sr_dark_matter = 10 }
+        
+    }
+    country_modifier = { country_resource_max_add = 1000000 country_resource_max_minor_artifacts_add = 5500 }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 5000 }
+}
+
+building_bl_fesilo_10 = {
+    icon = building_bl_fesilo_10
+    category = resource
+    building_sets = { fallen_empire generator mining farming }
+    can_build = no
+    base_buildtime = 1260
+    prerequisites = { "tech_bl_fesilo_10" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 30000 sr_dark_matter = 800 }
+        upkeep = { energy = 300 sr_dark_matter = 11 }
+        
+    }
+    country_modifier = { country_resource_max_add = 1100000 country_resource_max_minor_artifacts_add = 6000 }
+    triggered_country_modifier = { potential = { owner? = { is_nomadic = yes } } situation_nomad_economy_max_progress_add = 5000 }
+}
+
+building_bl_felab_1 = {
+    icon = building_bl_felab_1
+    category = research
+    building_sets = { fallen_empire research physics society engineering }
+    can_build = no
+    base_buildtime = 450
+    prerequisites = { "tech_bl_felab_1" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_felab_2 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 3000 exotic_gases = 80 }
+        upkeep = { energy = 30 exotic_gases = 2 }
+        produces = { physics_research = 30 engineering_research = 30 society_research = 30 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/researchers_add AMOUNT = 700 }
+    inline_script = { script = jobs/fe_automation JOB = physicist GESTALT_JOB = calculator_physicist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = biologist GESTALT_JOB = calculator_biologist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = engineer GESTALT_JOB = calculator_engineer TIER = specialist_2 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_lab_1 has_building = building_bl_lab_2 has_building = building_bl_lab_3 has_building = building_bl_lab_4 has_building = building_bl_lab_5 has_building = building_bl_lab_6 has_building = building_bl_lab_7 has_building = building_bl_lab_8 has_building = building_bl_lab_9 has_building = building_bl_lab_10 } }
+        planet_jobs_physics_research_produces_mult = 0.05 planet_jobs_engineering_research_produces_mult = 0.05 planet_jobs_society_research_produces_mult = 0.05
+    }
+}
+
+building_bl_felab_2 = {
+    icon = building_bl_felab_2
+    category = research
+    building_sets = { fallen_empire research physics society engineering }
+    can_build = no
+    base_buildtime = 540
+    prerequisites = { "tech_bl_felab_2" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_felab_3 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 6000 exotic_gases = 160 }
+        upkeep = { energy = 60 exotic_gases = 3 }
+        produces = { physics_research = 40 engineering_research = 40 society_research = 40 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/researchers_add AMOUNT = 800 }
+    inline_script = { script = jobs/fe_automation JOB = physicist GESTALT_JOB = calculator_physicist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = biologist GESTALT_JOB = calculator_biologist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = engineer GESTALT_JOB = calculator_engineer TIER = specialist_2 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_lab_1 has_building = building_bl_lab_2 has_building = building_bl_lab_3 has_building = building_bl_lab_4 has_building = building_bl_lab_5 has_building = building_bl_lab_6 has_building = building_bl_lab_7 has_building = building_bl_lab_8 has_building = building_bl_lab_9 has_building = building_bl_lab_10 } }
+        planet_jobs_physics_research_produces_mult = 0.05 planet_jobs_engineering_research_produces_mult = 0.05 planet_jobs_society_research_produces_mult = 0.05
+    }
+}
+
+building_bl_felab_3 = {
+    icon = building_bl_felab_3
+    category = research
+    building_sets = { fallen_empire research physics society engineering }
+    can_build = no
+    base_buildtime = 630
+    prerequisites = { "tech_bl_felab_3" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_felab_4 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 9000 exotic_gases = 240 }
+        upkeep = { energy = 90 exotic_gases = 4 }
+        produces = { physics_research = 50 engineering_research = 50 society_research = 50 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/researchers_add AMOUNT = 900 }
+    inline_script = { script = jobs/fe_automation JOB = physicist GESTALT_JOB = calculator_physicist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = biologist GESTALT_JOB = calculator_biologist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = engineer GESTALT_JOB = calculator_engineer TIER = specialist_2 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_lab_1 has_building = building_bl_lab_2 has_building = building_bl_lab_3 has_building = building_bl_lab_4 has_building = building_bl_lab_5 has_building = building_bl_lab_6 has_building = building_bl_lab_7 has_building = building_bl_lab_8 has_building = building_bl_lab_9 has_building = building_bl_lab_10 } }
+        planet_jobs_physics_research_produces_mult = 0.05 planet_jobs_engineering_research_produces_mult = 0.05 planet_jobs_society_research_produces_mult = 0.05
+    }
+}
+
+building_bl_felab_4 = {
+    icon = building_bl_felab_4
+    category = research
+    building_sets = { fallen_empire research physics society engineering }
+    can_build = no
+    base_buildtime = 720
+    prerequisites = { "tech_bl_felab_4" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_felab_5 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 12000 exotic_gases = 320 }
+        upkeep = { energy = 120 exotic_gases = 5 }
+        produces = { physics_research = 60 engineering_research = 60 society_research = 60 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/researchers_add AMOUNT = 1000 }
+    inline_script = { script = jobs/fe_automation JOB = physicist GESTALT_JOB = calculator_physicist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = biologist GESTALT_JOB = calculator_biologist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = engineer GESTALT_JOB = calculator_engineer TIER = specialist_2 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_lab_1 has_building = building_bl_lab_2 has_building = building_bl_lab_3 has_building = building_bl_lab_4 has_building = building_bl_lab_5 has_building = building_bl_lab_6 has_building = building_bl_lab_7 has_building = building_bl_lab_8 has_building = building_bl_lab_9 has_building = building_bl_lab_10 } }
+        planet_jobs_physics_research_produces_mult = 0.05 planet_jobs_engineering_research_produces_mult = 0.05 planet_jobs_society_research_produces_mult = 0.05
+    }
+}
+
+building_bl_felab_5 = {
+    icon = building_bl_felab_5
+    category = research
+    building_sets = { fallen_empire research physics society engineering }
+    can_build = no
+    base_buildtime = 810
+    prerequisites = { "tech_bl_felab_5" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_felab_6 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 15000 exotic_gases = 400 }
+        upkeep = { energy = 150 exotic_gases = 6 }
+        produces = { physics_research = 70 engineering_research = 70 society_research = 70 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/researchers_add AMOUNT = 1100 }
+    inline_script = { script = jobs/fe_automation JOB = physicist GESTALT_JOB = calculator_physicist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = biologist GESTALT_JOB = calculator_biologist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = engineer GESTALT_JOB = calculator_engineer TIER = specialist_2 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_lab_1 has_building = building_bl_lab_2 has_building = building_bl_lab_3 has_building = building_bl_lab_4 has_building = building_bl_lab_5 has_building = building_bl_lab_6 has_building = building_bl_lab_7 has_building = building_bl_lab_8 has_building = building_bl_lab_9 has_building = building_bl_lab_10 } }
+        planet_jobs_physics_research_produces_mult = 0.05 planet_jobs_engineering_research_produces_mult = 0.05 planet_jobs_society_research_produces_mult = 0.05
+    }
+}
+
+building_bl_felab_6 = {
+    icon = building_bl_felab_6
+    category = research
+    building_sets = { fallen_empire research physics society engineering }
+    can_build = no
+    base_buildtime = 900
+    prerequisites = { "tech_bl_felab_6" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_felab_7 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 18000 exotic_gases = 480 }
+        upkeep = { energy = 180 exotic_gases = 7 }
+        produces = { physics_research = 80 engineering_research = 80 society_research = 80 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/researchers_add AMOUNT = 1200 }
+    inline_script = { script = jobs/fe_automation JOB = physicist GESTALT_JOB = calculator_physicist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = biologist GESTALT_JOB = calculator_biologist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = engineer GESTALT_JOB = calculator_engineer TIER = specialist_2 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_lab_1 has_building = building_bl_lab_2 has_building = building_bl_lab_3 has_building = building_bl_lab_4 has_building = building_bl_lab_5 has_building = building_bl_lab_6 has_building = building_bl_lab_7 has_building = building_bl_lab_8 has_building = building_bl_lab_9 has_building = building_bl_lab_10 } }
+        planet_jobs_physics_research_produces_mult = 0.05 planet_jobs_engineering_research_produces_mult = 0.05 planet_jobs_society_research_produces_mult = 0.05
+    }
+}
+
+building_bl_felab_7 = {
+    icon = building_bl_felab_7
+    category = research
+    building_sets = { fallen_empire research physics society engineering }
+    can_build = no
+    base_buildtime = 990
+    prerequisites = { "tech_bl_felab_7" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_felab_8 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 21000 exotic_gases = 560 }
+        upkeep = { energy = 210 exotic_gases = 8 }
+        produces = { physics_research = 90 engineering_research = 90 society_research = 90 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/researchers_add AMOUNT = 1300 }
+    inline_script = { script = jobs/fe_automation JOB = physicist GESTALT_JOB = calculator_physicist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = biologist GESTALT_JOB = calculator_biologist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = engineer GESTALT_JOB = calculator_engineer TIER = specialist_2 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_lab_1 has_building = building_bl_lab_2 has_building = building_bl_lab_3 has_building = building_bl_lab_4 has_building = building_bl_lab_5 has_building = building_bl_lab_6 has_building = building_bl_lab_7 has_building = building_bl_lab_8 has_building = building_bl_lab_9 has_building = building_bl_lab_10 } }
+        planet_jobs_physics_research_produces_mult = 0.05 planet_jobs_engineering_research_produces_mult = 0.05 planet_jobs_society_research_produces_mult = 0.05
+    }
+}
+
+building_bl_felab_8 = {
+    icon = building_bl_felab_8
+    category = research
+    building_sets = { fallen_empire research physics society engineering }
+    can_build = no
+    base_buildtime = 1080
+    prerequisites = { "tech_bl_felab_8" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_felab_9 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 24000 exotic_gases = 640 }
+        upkeep = { energy = 240 exotic_gases = 9 }
+        produces = { physics_research = 100 engineering_research = 100 society_research = 100 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/researchers_add AMOUNT = 1400 }
+    inline_script = { script = jobs/fe_automation JOB = physicist GESTALT_JOB = calculator_physicist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = biologist GESTALT_JOB = calculator_biologist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = engineer GESTALT_JOB = calculator_engineer TIER = specialist_2 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_lab_1 has_building = building_bl_lab_2 has_building = building_bl_lab_3 has_building = building_bl_lab_4 has_building = building_bl_lab_5 has_building = building_bl_lab_6 has_building = building_bl_lab_7 has_building = building_bl_lab_8 has_building = building_bl_lab_9 has_building = building_bl_lab_10 } }
+        planet_jobs_physics_research_produces_mult = 0.05 planet_jobs_engineering_research_produces_mult = 0.05 planet_jobs_society_research_produces_mult = 0.05
+    }
+}
+
+building_bl_felab_9 = {
+    icon = building_bl_felab_9
+    category = research
+    building_sets = { fallen_empire research physics society engineering }
+    can_build = no
+    base_buildtime = 1170
+    prerequisites = { "tech_bl_felab_9" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_felab_10 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 27000 exotic_gases = 720 }
+        upkeep = { energy = 270 exotic_gases = 10 }
+        produces = { physics_research = 110 engineering_research = 110 society_research = 110 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/researchers_add AMOUNT = 1500 }
+    inline_script = { script = jobs/fe_automation JOB = physicist GESTALT_JOB = calculator_physicist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = biologist GESTALT_JOB = calculator_biologist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = engineer GESTALT_JOB = calculator_engineer TIER = specialist_2 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_lab_1 has_building = building_bl_lab_2 has_building = building_bl_lab_3 has_building = building_bl_lab_4 has_building = building_bl_lab_5 has_building = building_bl_lab_6 has_building = building_bl_lab_7 has_building = building_bl_lab_8 has_building = building_bl_lab_9 has_building = building_bl_lab_10 } }
+        planet_jobs_physics_research_produces_mult = 0.05 planet_jobs_engineering_research_produces_mult = 0.05 planet_jobs_society_research_produces_mult = 0.05
+    }
+}
+
+building_bl_felab_10 = {
+    icon = building_bl_felab_10
+    category = research
+    building_sets = { fallen_empire research physics society engineering }
+    can_build = no
+    base_buildtime = 1260
+    prerequisites = { "tech_bl_felab_10" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 30000 exotic_gases = 800 }
+        upkeep = { energy = 300 exotic_gases = 11 }
+        produces = { physics_research = 120 engineering_research = 120 society_research = 120 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/researchers_add AMOUNT = 1600 }
+    inline_script = { script = jobs/fe_automation JOB = physicist GESTALT_JOB = calculator_physicist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = biologist GESTALT_JOB = calculator_biologist TIER = specialist_2 }
+    inline_script = { script = jobs/fe_automation JOB = engineer GESTALT_JOB = calculator_engineer TIER = specialist_2 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_lab_1 has_building = building_bl_lab_2 has_building = building_bl_lab_3 has_building = building_bl_lab_4 has_building = building_bl_lab_5 has_building = building_bl_lab_6 has_building = building_bl_lab_7 has_building = building_bl_lab_8 has_building = building_bl_lab_9 has_building = building_bl_lab_10 } }
+        planet_jobs_physics_research_produces_mult = 0.05 planet_jobs_engineering_research_produces_mult = 0.05 planet_jobs_society_research_produces_mult = 0.05
+    }
+}
+
+building_bl_feforge_1 = {
+    icon = building_bl_feforge_1
+    category = manufacturing
+    building_sets = { fallen_empire industrial foundry }
+    can_build = no
+    base_buildtime = 450
+    prerequisites = { "tech_bl_feforge_1" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_feforge_2 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 3000 sr_living_metal = 80 }
+        upkeep = { energy = 30 sr_living_metal = 2 }
+        produces = { alloys = 40 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/foundry_add AMOUNT = 800 }
+    inline_script = { script = jobs/fe_automation JOB = foundry GESTALT_JOB = fabricator TIER = specialist_2 }
+    planet_modifier = { planet_structures_upkeep_mult = -0.05 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_forge_1 has_building = building_bl_forge_2 has_building = building_bl_forge_3 has_building = building_bl_forge_4 has_building = building_bl_forge_5 has_building = building_bl_forge_6 has_building = building_bl_forge_7 has_building = building_bl_forge_8 has_building = building_bl_forge_9 has_building = building_bl_forge_10 } }
+        planet_jobs_alloys_produces_mult = 0.05
+    }
+}
+
+building_bl_feforge_2 = {
+    icon = building_bl_feforge_2
+    category = manufacturing
+    building_sets = { fallen_empire industrial foundry }
+    can_build = no
+    base_buildtime = 540
+    prerequisites = { "tech_bl_feforge_2" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_feforge_3 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 6000 sr_living_metal = 160 }
+        upkeep = { energy = 60 sr_living_metal = 3 }
+        produces = { alloys = 55 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/foundry_add AMOUNT = 1000 }
+    inline_script = { script = jobs/fe_automation JOB = foundry GESTALT_JOB = fabricator TIER = specialist_2 }
+    planet_modifier = { planet_structures_upkeep_mult = -0.05 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_forge_1 has_building = building_bl_forge_2 has_building = building_bl_forge_3 has_building = building_bl_forge_4 has_building = building_bl_forge_5 has_building = building_bl_forge_6 has_building = building_bl_forge_7 has_building = building_bl_forge_8 has_building = building_bl_forge_9 has_building = building_bl_forge_10 } }
+        planet_jobs_alloys_produces_mult = 0.05
+    }
+}
+
+building_bl_feforge_3 = {
+    icon = building_bl_feforge_3
+    category = manufacturing
+    building_sets = { fallen_empire industrial foundry }
+    can_build = no
+    base_buildtime = 630
+    prerequisites = { "tech_bl_feforge_3" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_feforge_4 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 9000 sr_living_metal = 240 }
+        upkeep = { energy = 90 sr_living_metal = 4 }
+        produces = { alloys = 70 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/foundry_add AMOUNT = 1200 }
+    inline_script = { script = jobs/fe_automation JOB = foundry GESTALT_JOB = fabricator TIER = specialist_2 }
+    planet_modifier = { planet_structures_upkeep_mult = -0.05 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_forge_1 has_building = building_bl_forge_2 has_building = building_bl_forge_3 has_building = building_bl_forge_4 has_building = building_bl_forge_5 has_building = building_bl_forge_6 has_building = building_bl_forge_7 has_building = building_bl_forge_8 has_building = building_bl_forge_9 has_building = building_bl_forge_10 } }
+        planet_jobs_alloys_produces_mult = 0.05
+    }
+}
+
+building_bl_feforge_4 = {
+    icon = building_bl_feforge_4
+    category = manufacturing
+    building_sets = { fallen_empire industrial foundry }
+    can_build = no
+    base_buildtime = 720
+    prerequisites = { "tech_bl_feforge_4" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_feforge_5 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 12000 sr_living_metal = 320 }
+        upkeep = { energy = 120 sr_living_metal = 5 }
+        produces = { alloys = 85 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/foundry_add AMOUNT = 1400 }
+    inline_script = { script = jobs/fe_automation JOB = foundry GESTALT_JOB = fabricator TIER = specialist_2 }
+    planet_modifier = { planet_structures_upkeep_mult = -0.05 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_forge_1 has_building = building_bl_forge_2 has_building = building_bl_forge_3 has_building = building_bl_forge_4 has_building = building_bl_forge_5 has_building = building_bl_forge_6 has_building = building_bl_forge_7 has_building = building_bl_forge_8 has_building = building_bl_forge_9 has_building = building_bl_forge_10 } }
+        planet_jobs_alloys_produces_mult = 0.05
+    }
+}
+
+building_bl_feforge_5 = {
+    icon = building_bl_feforge_5
+    category = manufacturing
+    building_sets = { fallen_empire industrial foundry }
+    can_build = no
+    base_buildtime = 810
+    prerequisites = { "tech_bl_feforge_5" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_feforge_6 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 15000 sr_living_metal = 400 }
+        upkeep = { energy = 150 sr_living_metal = 6 }
+        produces = { alloys = 100 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/foundry_add AMOUNT = 1600 }
+    inline_script = { script = jobs/fe_automation JOB = foundry GESTALT_JOB = fabricator TIER = specialist_2 }
+    planet_modifier = { planet_structures_upkeep_mult = -0.05 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_forge_1 has_building = building_bl_forge_2 has_building = building_bl_forge_3 has_building = building_bl_forge_4 has_building = building_bl_forge_5 has_building = building_bl_forge_6 has_building = building_bl_forge_7 has_building = building_bl_forge_8 has_building = building_bl_forge_9 has_building = building_bl_forge_10 } }
+        planet_jobs_alloys_produces_mult = 0.05
+    }
+}
+
+building_bl_feforge_6 = {
+    icon = building_bl_feforge_6
+    category = manufacturing
+    building_sets = { fallen_empire industrial foundry }
+    can_build = no
+    base_buildtime = 900
+    prerequisites = { "tech_bl_feforge_6" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_feforge_7 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 18000 sr_living_metal = 480 }
+        upkeep = { energy = 180 sr_living_metal = 7 }
+        produces = { alloys = 115 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/foundry_add AMOUNT = 1800 }
+    inline_script = { script = jobs/fe_automation JOB = foundry GESTALT_JOB = fabricator TIER = specialist_2 }
+    planet_modifier = { planet_structures_upkeep_mult = -0.05 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_forge_1 has_building = building_bl_forge_2 has_building = building_bl_forge_3 has_building = building_bl_forge_4 has_building = building_bl_forge_5 has_building = building_bl_forge_6 has_building = building_bl_forge_7 has_building = building_bl_forge_8 has_building = building_bl_forge_9 has_building = building_bl_forge_10 } }
+        planet_jobs_alloys_produces_mult = 0.05
+    }
+}
+
+building_bl_feforge_7 = {
+    icon = building_bl_feforge_7
+    category = manufacturing
+    building_sets = { fallen_empire industrial foundry }
+    can_build = no
+    base_buildtime = 990
+    prerequisites = { "tech_bl_feforge_7" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_feforge_8 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 21000 sr_living_metal = 560 }
+        upkeep = { energy = 210 sr_living_metal = 8 }
+        produces = { alloys = 130 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/foundry_add AMOUNT = 2000 }
+    inline_script = { script = jobs/fe_automation JOB = foundry GESTALT_JOB = fabricator TIER = specialist_2 }
+    planet_modifier = { planet_structures_upkeep_mult = -0.05 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_forge_1 has_building = building_bl_forge_2 has_building = building_bl_forge_3 has_building = building_bl_forge_4 has_building = building_bl_forge_5 has_building = building_bl_forge_6 has_building = building_bl_forge_7 has_building = building_bl_forge_8 has_building = building_bl_forge_9 has_building = building_bl_forge_10 } }
+        planet_jobs_alloys_produces_mult = 0.05
+    }
+}
+
+building_bl_feforge_8 = {
+    icon = building_bl_feforge_8
+    category = manufacturing
+    building_sets = { fallen_empire industrial foundry }
+    can_build = no
+    base_buildtime = 1080
+    prerequisites = { "tech_bl_feforge_8" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_feforge_9 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 24000 sr_living_metal = 640 }
+        upkeep = { energy = 240 sr_living_metal = 9 }
+        produces = { alloys = 145 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/foundry_add AMOUNT = 2200 }
+    inline_script = { script = jobs/fe_automation JOB = foundry GESTALT_JOB = fabricator TIER = specialist_2 }
+    planet_modifier = { planet_structures_upkeep_mult = -0.05 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_forge_1 has_building = building_bl_forge_2 has_building = building_bl_forge_3 has_building = building_bl_forge_4 has_building = building_bl_forge_5 has_building = building_bl_forge_6 has_building = building_bl_forge_7 has_building = building_bl_forge_8 has_building = building_bl_forge_9 has_building = building_bl_forge_10 } }
+        planet_jobs_alloys_produces_mult = 0.05
+    }
+}
+
+building_bl_feforge_9 = {
+    icon = building_bl_feforge_9
+    category = manufacturing
+    building_sets = { fallen_empire industrial foundry }
+    can_build = no
+    base_buildtime = 1170
+    prerequisites = { "tech_bl_feforge_9" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    upgrades = { building_bl_feforge_10 }
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 27000 sr_living_metal = 720 }
+        upkeep = { energy = 270 sr_living_metal = 10 }
+        produces = { alloys = 160 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/foundry_add AMOUNT = 2400 }
+    inline_script = { script = jobs/fe_automation JOB = foundry GESTALT_JOB = fabricator TIER = specialist_2 }
+    planet_modifier = { planet_structures_upkeep_mult = -0.05 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_forge_1 has_building = building_bl_forge_2 has_building = building_bl_forge_3 has_building = building_bl_forge_4 has_building = building_bl_forge_5 has_building = building_bl_forge_6 has_building = building_bl_forge_7 has_building = building_bl_forge_8 has_building = building_bl_forge_9 has_building = building_bl_forge_10 } }
+        planet_jobs_alloys_produces_mult = 0.05
+    }
+}
+
+building_bl_feforge_10 = {
+    icon = building_bl_feforge_10
+    category = manufacturing
+    building_sets = { fallen_empire industrial foundry }
+    can_build = no
+    base_buildtime = 1260
+    prerequisites = { "tech_bl_feforge_10" }
+    potential = { owner? = { is_wilderness_empire = no } }
+    
+    resources = {
+        category = planet_buildings
+        cost = { alloys = 30000 sr_living_metal = 800 }
+        upkeep = { energy = 300 sr_living_metal = 11 }
+        produces = { alloys = 175 }
+    }
+    planet_limit = 1
+    inline_script = { script = jobs/foundry_add AMOUNT = 2600 }
+    inline_script = { script = jobs/fe_automation JOB = foundry GESTALT_JOB = fabricator TIER = specialist_2 }
+    planet_modifier = { planet_structures_upkeep_mult = -0.05 }
+    triggered_planet_modifier = {
+        potential = { OR = { has_building = building_bl_forge_1 has_building = building_bl_forge_2 has_building = building_bl_forge_3 has_building = building_bl_forge_4 has_building = building_bl_forge_5 has_building = building_bl_forge_6 has_building = building_bl_forge_7 has_building = building_bl_forge_8 has_building = building_bl_forge_9 has_building = building_bl_forge_10 } }
+        planet_jobs_alloys_produces_mult = 0.05
+    }
+}

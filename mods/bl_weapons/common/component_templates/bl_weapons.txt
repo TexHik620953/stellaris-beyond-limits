@@ -1,0 +1,4059 @@
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_ARC_1"
+    size = extra_large
+    icon = "GFX_ship_part_bl_arc_1"
+    icon_frame = 1
+    component_set = "BL_ARC_1"
+    prerequisites = { "tech_bl_arc_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_ARC_2"
+    power = -325
+    damage = { min = 3 max = 2197 }
+    total_fire_time = 71
+    range = 150 tracking = 0
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "focused_arc_emitter" firing_arc = 35 min_range = 10
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 422  }
+        upkeep = { energy = 4.220 alloys = 0.422 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_ARC_2"
+    size = extra_large
+    icon = "GFX_ship_part_bl_arc_2"
+    icon_frame = 1
+    component_set = "BL_ARC_2"
+    prerequisites = { "tech_bl_arc_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_ARC_3"
+    power = -406
+    damage = { min = 3 max = 2856 }
+    total_fire_time = 71
+    range = 150 tracking = 0
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "focused_arc_emitter" firing_arc = 35 min_range = 10
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 549  }
+        upkeep = { energy = 5.490 alloys = 0.549 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_ARC_3"
+    size = extra_large
+    icon = "GFX_ship_part_bl_arc_3"
+    icon_frame = 1
+    component_set = "BL_ARC_3"
+    prerequisites = { "tech_bl_arc_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_ARC_4"
+    power = -508
+    damage = { min = 4 max = 3713 }
+    total_fire_time = 71
+    range = 150 tracking = 0
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "focused_arc_emitter" firing_arc = 35 min_range = 10
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 714  }
+        upkeep = { energy = 7.140 alloys = 0.714 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_ARC_4"
+    size = extra_large
+    icon = "GFX_ship_part_bl_arc_4"
+    icon_frame = 1
+    component_set = "BL_ARC_4"
+    prerequisites = { "tech_bl_arc_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_ARC_5"
+    power = -635
+    damage = { min = 6 max = 4827 }
+    total_fire_time = 71
+    range = 150 tracking = 0
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "focused_arc_emitter" firing_arc = 35 min_range = 10
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 928  }
+        upkeep = { energy = 9.280 alloys = 0.928 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_ARC_5"
+    size = extra_large
+    icon = "GFX_ship_part_bl_arc_5"
+    icon_frame = 1
+    component_set = "BL_ARC_5"
+    prerequisites = { "tech_bl_arc_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_ARC_6"
+    power = -793
+    damage = { min = 7 max = 6275 }
+    total_fire_time = 71
+    range = 150 tracking = 0
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "focused_arc_emitter" firing_arc = 35 min_range = 10
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1207  }
+        upkeep = { energy = 12.070 alloys = 1.207 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_ARC_6"
+    size = extra_large
+    icon = "GFX_ship_part_bl_arc_6"
+    icon_frame = 1
+    component_set = "BL_ARC_6"
+    prerequisites = { "tech_bl_arc_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_ARC_7"
+    power = -992
+    damage = { min = 10 max = 8157 }
+    total_fire_time = 71
+    range = 150 tracking = 0
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "focused_arc_emitter" firing_arc = 35 min_range = 10
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1569  }
+        upkeep = { energy = 15.690 alloys = 1.569 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_ARC_7"
+    size = extra_large
+    icon = "GFX_ship_part_bl_arc_7"
+    icon_frame = 1
+    component_set = "BL_ARC_7"
+    prerequisites = { "tech_bl_arc_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_ARC_8"
+    power = -1240
+    damage = { min = 13 max = 10604 }
+    total_fire_time = 71
+    range = 150 tracking = 0
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "focused_arc_emitter" firing_arc = 35 min_range = 10
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2039  }
+        upkeep = { energy = 20.390 alloys = 2.039 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_ARC_8"
+    size = extra_large
+    icon = "GFX_ship_part_bl_arc_8"
+    icon_frame = 1
+    component_set = "BL_ARC_8"
+    prerequisites = { "tech_bl_arc_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_ARC_9"
+    power = -1550
+    damage = { min = 16 max = 13786 }
+    total_fire_time = 71
+    range = 150 tracking = 0
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "focused_arc_emitter" firing_arc = 35 min_range = 10
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2651  }
+        upkeep = { energy = 26.510 alloys = 2.651 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_ARC_9"
+    size = extra_large
+    icon = "GFX_ship_part_bl_arc_9"
+    icon_frame = 1
+    component_set = "BL_ARC_9"
+    prerequisites = { "tech_bl_arc_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_ARC_10"
+    power = -1937
+    damage = { min = 21 max = 17922 }
+    total_fire_time = 71
+    range = 150 tracking = 0
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "focused_arc_emitter" firing_arc = 35 min_range = 10
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 3446  }
+        upkeep = { energy = 34.460 alloys = 3.446 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_ARC_10"
+    size = extra_large
+    icon = "GFX_ship_part_bl_arc_10"
+    icon_frame = 1
+    component_set = "BL_ARC_10"
+    prerequisites = { "tech_bl_arc_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -2421
+    damage = { min = 28 max = 23298 }
+    total_fire_time = 71
+    range = 150 tracking = 0
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "focused_arc_emitter" firing_arc = 35 min_range = 10
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 4480  }
+        upkeep = { energy = 44.800 alloys = 4.480 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_PSIARC_1"
+    size = large
+    icon = "GFX_ship_part_bl_psiarc_1"
+    icon_frame = 1
+    component_set = "BL_PSIARC_1"
+    prerequisites = { "tech_bl_psiarc_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSIARC_2"
+    power = -88
+    damage = { min = 1 max = 181 }
+    total_fire_time = 23.5
+    range = 70 tracking = 0.3
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "psionic_arc_emitter" target_focus = spread
+    tags = { weapon_type_energy weapon_type_psionic l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 88 sr_zro = 1 }
+        upkeep = { energy = 0.880 alloys = 0.088 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_PSIARC_2"
+    size = large
+    icon = "GFX_ship_part_bl_psiarc_2"
+    icon_frame = 1
+    component_set = "BL_PSIARC_2"
+    prerequisites = { "tech_bl_psiarc_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSIARC_3"
+    power = -109
+    damage = { min = 2 max = 235 }
+    total_fire_time = 23.5
+    range = 70 tracking = 0.3
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "psionic_arc_emitter" target_focus = spread
+    tags = { weapon_type_energy weapon_type_psionic l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 115 sr_zro = 1 }
+        upkeep = { energy = 1.150 alloys = 0.115 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_PSIARC_3"
+    size = large
+    icon = "GFX_ship_part_bl_psiarc_3"
+    icon_frame = 1
+    component_set = "BL_PSIARC_3"
+    prerequisites = { "tech_bl_psiarc_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSIARC_4"
+    power = -137
+    damage = { min = 2 max = 305 }
+    total_fire_time = 23.5
+    range = 70 tracking = 0.3
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "psionic_arc_emitter" target_focus = spread
+    tags = { weapon_type_energy weapon_type_psionic l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 149 sr_zro = 1 }
+        upkeep = { energy = 1.490 alloys = 0.149 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_PSIARC_4"
+    size = large
+    icon = "GFX_ship_part_bl_psiarc_4"
+    icon_frame = 1
+    component_set = "BL_PSIARC_4"
+    prerequisites = { "tech_bl_psiarc_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSIARC_5"
+    power = -171
+    damage = { min = 3 max = 397 }
+    total_fire_time = 23.5
+    range = 70 tracking = 0.3
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "psionic_arc_emitter" target_focus = spread
+    tags = { weapon_type_energy weapon_type_psionic l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 194 sr_zro = 1 }
+        upkeep = { energy = 1.940 alloys = 0.194 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_PSIARC_5"
+    size = large
+    icon = "GFX_ship_part_bl_psiarc_5"
+    icon_frame = 1
+    component_set = "BL_PSIARC_5"
+    prerequisites = { "tech_bl_psiarc_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSIARC_6"
+    power = -214
+    damage = { min = 4 max = 516 }
+    total_fire_time = 23.5
+    range = 70 tracking = 0.3
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "psionic_arc_emitter" target_focus = spread
+    tags = { weapon_type_energy weapon_type_psionic l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 252 sr_zro = 1 }
+        upkeep = { energy = 2.520 alloys = 0.252 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_PSIARC_6"
+    size = large
+    icon = "GFX_ship_part_bl_psiarc_6"
+    icon_frame = 1
+    component_set = "BL_PSIARC_6"
+    prerequisites = { "tech_bl_psiarc_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSIARC_7"
+    power = -267
+    damage = { min = 5 max = 671 }
+    total_fire_time = 23.5
+    range = 70 tracking = 0.3
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "psionic_arc_emitter" target_focus = spread
+    tags = { weapon_type_energy weapon_type_psionic l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 328 sr_zro = 1 }
+        upkeep = { energy = 3.280 alloys = 0.328 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_PSIARC_7"
+    size = large
+    icon = "GFX_ship_part_bl_psiarc_7"
+    icon_frame = 1
+    component_set = "BL_PSIARC_7"
+    prerequisites = { "tech_bl_psiarc_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSIARC_8"
+    power = -334
+    damage = { min = 6 max = 872 }
+    total_fire_time = 23.5
+    range = 70 tracking = 0.3
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "psionic_arc_emitter" target_focus = spread
+    tags = { weapon_type_energy weapon_type_psionic l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 427 sr_zro = 1 }
+        upkeep = { energy = 4.270 alloys = 0.427 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_PSIARC_8"
+    size = large
+    icon = "GFX_ship_part_bl_psiarc_8"
+    icon_frame = 1
+    component_set = "BL_PSIARC_8"
+    prerequisites = { "tech_bl_psiarc_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSIARC_9"
+    power = -417
+    damage = { min = 8 max = 1134 }
+    total_fire_time = 23.5
+    range = 70 tracking = 0.3
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "psionic_arc_emitter" target_focus = spread
+    tags = { weapon_type_energy weapon_type_psionic l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 555 sr_zro = 1 }
+        upkeep = { energy = 5.550 alloys = 0.555 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_PSIARC_9"
+    size = large
+    icon = "GFX_ship_part_bl_psiarc_9"
+    icon_frame = 1
+    component_set = "BL_PSIARC_9"
+    prerequisites = { "tech_bl_psiarc_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSIARC_10"
+    power = -522
+    damage = { min = 11 max = 1474 }
+    total_fire_time = 23.5
+    range = 70 tracking = 0.3
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "psionic_arc_emitter" target_focus = spread
+    tags = { weapon_type_energy weapon_type_psionic l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 721 sr_zro = 1 }
+        upkeep = { energy = 7.210 alloys = 0.721 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_PSIARC_10"
+    size = large
+    icon = "GFX_ship_part_bl_psiarc_10"
+    icon_frame = 1
+    component_set = "BL_PSIARC_10"
+    prerequisites = { "tech_bl_psiarc_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -652
+    damage = { min = 14 max = 1916 }
+    total_fire_time = 23.5
+    range = 70 tracking = 0.3
+    type = instant accuracy = 1 armor_penetration = 1 shield_penetration = 1
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "psionic_arc_emitter" target_focus = spread
+    tags = { weapon_type_energy weapon_type_psionic l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 937 sr_zro = 1 }
+        upkeep = { energy = 9.370 alloys = 0.937 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_PSITORP_1"
+    size = torpedo
+    icon = "GFX_ship_part_bl_psitorp_1"
+    icon_frame = 1
+    component_set = "BL_PSITORP_1"
+    prerequisites = { "tech_bl_psitorp_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_PSITORP_2"
+    power = -148
+    damage = { min = 169 max = 364 }
+    total_fire_time = 150
+    range = 120 tracking = 0
+    type = instant accuracy = 0.75 firing_arc = 25 min_range = 45
+    projectile_gfx = "psionic_torpedoes" shield_penetration = 0.5 armor_penetration = 0.5
+    hull_damage = 1.75 shield_damage = 0.5 armor_damage = 1.5 size_damage_factor = 0.2
+    tags = { weapon_type_energy weapon_type_psionic g_slot }
+    ai_tags = { weapon_role_artillery artillery energy_torpedoes }
+    resources = {
+        category = ship_components
+        cost = { alloys = 192 sr_zro = 1 }
+        upkeep = { energy = 1.920 alloys = 0.192 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_PSITORP_2"
+    size = torpedo
+    icon = "GFX_ship_part_bl_psitorp_2"
+    icon_frame = 1
+    component_set = "BL_PSITORP_2"
+    prerequisites = { "tech_bl_psitorp_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_PSITORP_3"
+    power = -184
+    damage = { min = 220 max = 473 }
+    total_fire_time = 150
+    range = 120 tracking = 0
+    type = instant accuracy = 0.75 firing_arc = 25 min_range = 45
+    projectile_gfx = "psionic_torpedoes" shield_penetration = 0.5 armor_penetration = 0.5
+    hull_damage = 1.75 shield_damage = 0.5 armor_damage = 1.5 size_damage_factor = 0.2
+    tags = { weapon_type_energy weapon_type_psionic g_slot }
+    ai_tags = { weapon_role_artillery artillery energy_torpedoes }
+    resources = {
+        category = ship_components
+        cost = { alloys = 250 sr_zro = 1 }
+        upkeep = { energy = 2.500 alloys = 0.250 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_PSITORP_3"
+    size = torpedo
+    icon = "GFX_ship_part_bl_psitorp_3"
+    icon_frame = 1
+    component_set = "BL_PSITORP_3"
+    prerequisites = { "tech_bl_psitorp_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_PSITORP_4"
+    power = -230
+    damage = { min = 286 max = 615 }
+    total_fire_time = 150
+    range = 120 tracking = 0
+    type = instant accuracy = 0.75 firing_arc = 25 min_range = 45
+    projectile_gfx = "psionic_torpedoes" shield_penetration = 0.5 armor_penetration = 0.5
+    hull_damage = 1.75 shield_damage = 0.5 armor_damage = 1.5 size_damage_factor = 0.2
+    tags = { weapon_type_energy weapon_type_psionic g_slot }
+    ai_tags = { weapon_role_artillery artillery energy_torpedoes }
+    resources = {
+        category = ship_components
+        cost = { alloys = 325 sr_zro = 1 }
+        upkeep = { energy = 3.250 alloys = 0.325 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_PSITORP_4"
+    size = torpedo
+    icon = "GFX_ship_part_bl_psitorp_4"
+    icon_frame = 1
+    component_set = "BL_PSITORP_4"
+    prerequisites = { "tech_bl_psitorp_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_PSITORP_5"
+    power = -288
+    damage = { min = 371 max = 800 }
+    total_fire_time = 150
+    range = 120 tracking = 0
+    type = instant accuracy = 0.75 firing_arc = 25 min_range = 45
+    projectile_gfx = "psionic_torpedoes" shield_penetration = 0.5 armor_penetration = 0.5
+    hull_damage = 1.75 shield_damage = 0.5 armor_damage = 1.5 size_damage_factor = 0.2
+    tags = { weapon_type_energy weapon_type_psionic g_slot }
+    ai_tags = { weapon_role_artillery artillery energy_torpedoes }
+    resources = {
+        category = ship_components
+        cost = { alloys = 423 sr_zro = 1 }
+        upkeep = { energy = 4.230 alloys = 0.423 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_PSITORP_5"
+    size = torpedo
+    icon = "GFX_ship_part_bl_psitorp_5"
+    icon_frame = 1
+    component_set = "BL_PSITORP_5"
+    prerequisites = { "tech_bl_psitorp_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_PSITORP_6"
+    power = -360
+    damage = { min = 483 max = 1040 }
+    total_fire_time = 150
+    range = 120 tracking = 0
+    type = instant accuracy = 0.75 firing_arc = 25 min_range = 45
+    projectile_gfx = "psionic_torpedoes" shield_penetration = 0.5 armor_penetration = 0.5
+    hull_damage = 1.75 shield_damage = 0.5 armor_damage = 1.5 size_damage_factor = 0.2
+    tags = { weapon_type_energy weapon_type_psionic g_slot }
+    ai_tags = { weapon_role_artillery artillery energy_torpedoes }
+    resources = {
+        category = ship_components
+        cost = { alloys = 550 sr_zro = 1 }
+        upkeep = { energy = 5.500 alloys = 0.550 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_PSITORP_6"
+    size = torpedo
+    icon = "GFX_ship_part_bl_psitorp_6"
+    icon_frame = 1
+    component_set = "BL_PSITORP_6"
+    prerequisites = { "tech_bl_psitorp_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_PSITORP_7"
+    power = -450
+    damage = { min = 627 max = 1352 }
+    total_fire_time = 150
+    range = 120 tracking = 0
+    type = instant accuracy = 0.75 firing_arc = 25 min_range = 45
+    projectile_gfx = "psionic_torpedoes" shield_penetration = 0.5 armor_penetration = 0.5
+    hull_damage = 1.75 shield_damage = 0.5 armor_damage = 1.5 size_damage_factor = 0.2
+    tags = { weapon_type_energy weapon_type_psionic g_slot }
+    ai_tags = { weapon_role_artillery artillery energy_torpedoes }
+    resources = {
+        category = ship_components
+        cost = { alloys = 714 sr_zro = 1 }
+        upkeep = { energy = 7.140 alloys = 0.714 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_PSITORP_7"
+    size = torpedo
+    icon = "GFX_ship_part_bl_psitorp_7"
+    icon_frame = 1
+    component_set = "BL_PSITORP_7"
+    prerequisites = { "tech_bl_psitorp_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_PSITORP_8"
+    power = -563
+    damage = { min = 816 max = 1757 }
+    total_fire_time = 150
+    range = 120 tracking = 0
+    type = instant accuracy = 0.75 firing_arc = 25 min_range = 45
+    projectile_gfx = "psionic_torpedoes" shield_penetration = 0.5 armor_penetration = 0.5
+    hull_damage = 1.75 shield_damage = 0.5 armor_damage = 1.5 size_damage_factor = 0.2
+    tags = { weapon_type_energy weapon_type_psionic g_slot }
+    ai_tags = { weapon_role_artillery artillery energy_torpedoes }
+    resources = {
+        category = ship_components
+        cost = { alloys = 929 sr_zro = 1 }
+        upkeep = { energy = 9.290 alloys = 0.929 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_PSITORP_8"
+    size = torpedo
+    icon = "GFX_ship_part_bl_psitorp_8"
+    icon_frame = 1
+    component_set = "BL_PSITORP_8"
+    prerequisites = { "tech_bl_psitorp_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_PSITORP_9"
+    power = -703
+    damage = { min = 1060 max = 2284 }
+    total_fire_time = 150
+    range = 120 tracking = 0
+    type = instant accuracy = 0.75 firing_arc = 25 min_range = 45
+    projectile_gfx = "psionic_torpedoes" shield_penetration = 0.5 armor_penetration = 0.5
+    hull_damage = 1.75 shield_damage = 0.5 armor_damage = 1.5 size_damage_factor = 0.2
+    tags = { weapon_type_energy weapon_type_psionic g_slot }
+    ai_tags = { weapon_role_artillery artillery energy_torpedoes }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1207 sr_zro = 1 }
+        upkeep = { energy = 12.070 alloys = 1.207 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_PSITORP_9"
+    size = torpedo
+    icon = "GFX_ship_part_bl_psitorp_9"
+    icon_frame = 1
+    component_set = "BL_PSITORP_9"
+    prerequisites = { "tech_bl_psitorp_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_PSITORP_10"
+    power = -879
+    damage = { min = 1379 max = 2969 }
+    total_fire_time = 150
+    range = 120 tracking = 0
+    type = instant accuracy = 0.75 firing_arc = 25 min_range = 45
+    projectile_gfx = "psionic_torpedoes" shield_penetration = 0.5 armor_penetration = 0.5
+    hull_damage = 1.75 shield_damage = 0.5 armor_damage = 1.5 size_damage_factor = 0.2
+    tags = { weapon_type_energy weapon_type_psionic g_slot }
+    ai_tags = { weapon_role_artillery artillery energy_torpedoes }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1569 sr_zro = 1 }
+        upkeep = { energy = 15.690 alloys = 1.569 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_PSITORP_10"
+    size = torpedo
+    icon = "GFX_ship_part_bl_psitorp_10"
+    icon_frame = 1
+    component_set = "BL_PSITORP_10"
+    prerequisites = { "tech_bl_psitorp_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -1099
+    damage = { min = 1792 max = 3860 }
+    total_fire_time = 150
+    range = 120 tracking = 0
+    type = instant accuracy = 0.75 firing_arc = 25 min_range = 45
+    projectile_gfx = "psionic_torpedoes" shield_penetration = 0.5 armor_penetration = 0.5
+    hull_damage = 1.75 shield_damage = 0.5 armor_damage = 1.5 size_damage_factor = 0.2
+    tags = { weapon_type_energy weapon_type_psionic g_slot }
+    ai_tags = { weapon_role_artillery artillery energy_torpedoes }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2040 sr_zro = 1 }
+        upkeep = { energy = 20.400 alloys = 2.040 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_LASER_1"
+    size = small
+    icon = "GFX_ship_part_bl_laser_1"
+    icon_frame = 1
+    component_set = "BL_LASER_1"
+    prerequisites = { "tech_bl_laser_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_LASER_2"
+    power = -21
+    damage = { min = 22 max = 60 }
+    total_fire_time = 30
+    range = 40 tracking = 0.5
+    type = instant
+    projectile_gfx = "blue_laser_s"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 39  }
+        upkeep = { energy = 0.390 alloys = 0.039 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_LASER_1"
+    size = medium
+    icon = "GFX_ship_part_bl_laser_1"
+    icon_frame = 1
+    component_set = "BL_LASER_1"
+    prerequisites = { "tech_bl_laser_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_LASER_2"
+    power = -49
+    damage = { min = 56 max = 150 }
+    total_fire_time = 35
+    range = 60 tracking = 0.3
+    type = instant
+    projectile_gfx = "blue_laser_m"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 95  }
+        upkeep = { energy = 0.950 alloys = 0.095 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_LASER_1"
+    size = large
+    icon = "GFX_ship_part_bl_laser_1"
+    icon_frame = 1
+    component_set = "BL_LASER_1"
+    prerequisites = { "tech_bl_laser_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_LASER_2"
+    power = -110
+    damage = { min = 133 max = 359 }
+    total_fire_time = 40
+    range = 80 tracking = 0.05
+    type = instant
+    projectile_gfx = "blue_laser_l"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 225  }
+        upkeep = { energy = 2.250 alloys = 0.225 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_LASER_2"
+    size = small
+    icon = "GFX_ship_part_bl_laser_2"
+    icon_frame = 1
+    component_set = "BL_LASER_2"
+    prerequisites = { "tech_bl_laser_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_LASER_3"
+    power = -27
+    damage = { min = 29 max = 78 }
+    total_fire_time = 30
+    range = 40 tracking = 0.5
+    type = instant
+    projectile_gfx = "uv_laser_s"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 51  }
+        upkeep = { energy = 0.510 alloys = 0.051 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_LASER_2"
+    size = medium
+    icon = "GFX_ship_part_bl_laser_2"
+    icon_frame = 1
+    component_set = "BL_LASER_2"
+    prerequisites = { "tech_bl_laser_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_LASER_3"
+    power = -61
+    damage = { min = 73 max = 194 }
+    total_fire_time = 35
+    range = 60 tracking = 0.3
+    type = instant
+    projectile_gfx = "uv_laser_m"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 123  }
+        upkeep = { energy = 1.230 alloys = 0.123 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_LASER_2"
+    size = large
+    icon = "GFX_ship_part_bl_laser_2"
+    icon_frame = 1
+    component_set = "BL_LASER_2"
+    prerequisites = { "tech_bl_laser_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_LASER_3"
+    power = -138
+    damage = { min = 172 max = 466 }
+    total_fire_time = 40
+    range = 80 tracking = 0.05
+    type = instant
+    projectile_gfx = "uv_laser_l"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 292  }
+        upkeep = { energy = 2.920 alloys = 0.292 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_LASER_3"
+    size = small
+    icon = "GFX_ship_part_bl_laser_3"
+    icon_frame = 1
+    component_set = "BL_LASER_3"
+    prerequisites = { "tech_bl_laser_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_LASER_4"
+    power = -33
+    damage = { min = 37 max = 101 }
+    total_fire_time = 30
+    range = 40 tracking = 0.5
+    type = instant
+    projectile_gfx = "xray_laser_s"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 66  }
+        upkeep = { energy = 0.660 alloys = 0.066 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_LASER_3"
+    size = medium
+    icon = "GFX_ship_part_bl_laser_3"
+    icon_frame = 1
+    component_set = "BL_LASER_3"
+    prerequisites = { "tech_bl_laser_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_LASER_4"
+    power = -76
+    damage = { min = 94 max = 253 }
+    total_fire_time = 35
+    range = 60 tracking = 0.3
+    type = instant
+    projectile_gfx = "xray_laser_m"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 160  }
+        upkeep = { energy = 1.600 alloys = 0.160 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_LASER_3"
+    size = large
+    icon = "GFX_ship_part_bl_laser_3"
+    icon_frame = 1
+    component_set = "BL_LASER_3"
+    prerequisites = { "tech_bl_laser_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_LASER_4"
+    power = -172
+    damage = { min = 224 max = 606 }
+    total_fire_time = 40
+    range = 80 tracking = 0.05
+    type = instant
+    projectile_gfx = "xray_laser_l"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 380  }
+        upkeep = { energy = 3.800 alloys = 0.380 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_LASER_4"
+    size = small
+    icon = "GFX_ship_part_bl_laser_4"
+    icon_frame = 1
+    component_set = "BL_LASER_4"
+    prerequisites = { "tech_bl_laser_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_LASER_5"
+    power = -42
+    damage = { min = 49 max = 131 }
+    total_fire_time = 30
+    range = 40 tracking = 0.5
+    type = instant
+    projectile_gfx = "infrared_laser_s"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 86  }
+        upkeep = { energy = 0.860 alloys = 0.086 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_LASER_4"
+    size = medium
+    icon = "GFX_ship_part_bl_laser_4"
+    icon_frame = 1
+    component_set = "BL_LASER_4"
+    prerequisites = { "tech_bl_laser_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_LASER_5"
+    power = -95
+    damage = { min = 123 max = 328 }
+    total_fire_time = 35
+    range = 60 tracking = 0.3
+    type = instant
+    projectile_gfx = "infrared_laser_m"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 208  }
+        upkeep = { energy = 2.080 alloys = 0.208 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_LASER_4"
+    size = large
+    icon = "GFX_ship_part_bl_laser_4"
+    icon_frame = 1
+    component_set = "BL_LASER_4"
+    prerequisites = { "tech_bl_laser_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_LASER_5"
+    power = -215
+    damage = { min = 291 max = 788 }
+    total_fire_time = 40
+    range = 80 tracking = 0.05
+    type = instant
+    projectile_gfx = "infrared_laser_l"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 494  }
+        upkeep = { energy = 4.940 alloys = 0.494 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_LASER_5"
+    size = small
+    icon = "GFX_ship_part_bl_laser_5"
+    icon_frame = 1
+    component_set = "BL_LASER_5"
+    prerequisites = { "tech_bl_laser_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_LASER_6"
+    power = -52
+    damage = { min = 63 max = 171 }
+    total_fire_time = 30
+    range = 40 tracking = 0.5
+    type = instant
+    projectile_gfx = "dark_matter_laser_s"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 111  }
+        upkeep = { energy = 1.110 alloys = 0.111 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_LASER_5"
+    size = medium
+    icon = "GFX_ship_part_bl_laser_5"
+    icon_frame = 1
+    component_set = "BL_LASER_5"
+    prerequisites = { "tech_bl_laser_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_LASER_6"
+    power = -119
+    damage = { min = 160 max = 427 }
+    total_fire_time = 35
+    range = 60 tracking = 0.3
+    type = instant
+    projectile_gfx = "dark_matter_laser_m"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 271  }
+        upkeep = { energy = 2.710 alloys = 0.271 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_LASER_5"
+    size = large
+    icon = "GFX_ship_part_bl_laser_5"
+    icon_frame = 1
+    component_set = "BL_LASER_5"
+    prerequisites = { "tech_bl_laser_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_LASER_6"
+    power = -269
+    damage = { min = 379 max = 1025 }
+    total_fire_time = 40
+    range = 80 tracking = 0.05
+    type = instant
+    projectile_gfx = "dark_matter_laser_l"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 642  }
+        upkeep = { energy = 6.420 alloys = 0.642 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_LASER_6"
+    size = small
+    icon = "GFX_ship_part_bl_laser_6"
+    icon_frame = 1
+    component_set = "BL_LASER_6"
+    prerequisites = { "tech_bl_laser_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_LASER_7"
+    power = -65
+    damage = { min = 82 max = 222 }
+    total_fire_time = 30
+    range = 40 tracking = 0.5
+    type = instant
+    projectile_gfx = "gamma_laser_s"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 145  }
+        upkeep = { energy = 1.450 alloys = 0.145 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_LASER_6"
+    size = medium
+    icon = "GFX_ship_part_bl_laser_6"
+    icon_frame = 1
+    component_set = "BL_LASER_6"
+    prerequisites = { "tech_bl_laser_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_LASER_7"
+    power = -149
+    damage = { min = 208 max = 555 }
+    total_fire_time = 35
+    range = 60 tracking = 0.3
+    type = instant
+    projectile_gfx = "gamma_laser_m"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 352  }
+        upkeep = { energy = 3.520 alloys = 0.352 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_LASER_6"
+    size = large
+    icon = "GFX_ship_part_bl_laser_6"
+    icon_frame = 1
+    component_set = "BL_LASER_6"
+    prerequisites = { "tech_bl_laser_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_LASER_7"
+    power = -336
+    damage = { min = 492 max = 1332 }
+    total_fire_time = 40
+    range = 80 tracking = 0.05
+    type = instant
+    projectile_gfx = "gamma_laser_l"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 835  }
+        upkeep = { energy = 8.350 alloys = 0.835 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_LASER_7"
+    size = small
+    icon = "GFX_ship_part_bl_laser_7"
+    icon_frame = 1
+    component_set = "BL_LASER_7"
+    prerequisites = { "tech_bl_laser_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_LASER_8"
+    power = -81
+    damage = { min = 107 max = 289 }
+    total_fire_time = 30
+    range = 40 tracking = 0.5
+    type = instant
+    projectile_gfx = "blue_laser_s"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 188  }
+        upkeep = { energy = 1.880 alloys = 0.188 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_LASER_7"
+    size = medium
+    icon = "GFX_ship_part_bl_laser_7"
+    icon_frame = 1
+    component_set = "BL_LASER_7"
+    prerequisites = { "tech_bl_laser_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_LASER_8"
+    power = -186
+    damage = { min = 270 max = 722 }
+    total_fire_time = 35
+    range = 60 tracking = 0.3
+    type = instant
+    projectile_gfx = "blue_laser_m"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 458  }
+        upkeep = { energy = 4.580 alloys = 0.458 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_LASER_7"
+    size = large
+    icon = "GFX_ship_part_bl_laser_7"
+    icon_frame = 1
+    component_set = "BL_LASER_7"
+    prerequisites = { "tech_bl_laser_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_LASER_8"
+    power = -420
+    damage = { min = 640 max = 1732 }
+    total_fire_time = 40
+    range = 80 tracking = 0.05
+    type = instant
+    projectile_gfx = "blue_laser_l"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1086  }
+        upkeep = { energy = 10.860 alloys = 1.086 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_LASER_8"
+    size = small
+    icon = "GFX_ship_part_bl_laser_8"
+    icon_frame = 1
+    component_set = "BL_LASER_8"
+    prerequisites = { "tech_bl_laser_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_LASER_9"
+    power = -101
+    damage = { min = 139 max = 375 }
+    total_fire_time = 30
+    range = 40 tracking = 0.5
+    type = instant
+    projectile_gfx = "uv_laser_s"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 245  }
+        upkeep = { energy = 2.450 alloys = 0.245 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_LASER_8"
+    size = medium
+    icon = "GFX_ship_part_bl_laser_8"
+    icon_frame = 1
+    component_set = "BL_LASER_8"
+    prerequisites = { "tech_bl_laser_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_LASER_9"
+    power = -232
+    damage = { min = 351 max = 938 }
+    total_fire_time = 35
+    range = 60 tracking = 0.3
+    type = instant
+    projectile_gfx = "uv_laser_m"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 595  }
+        upkeep = { energy = 5.950 alloys = 0.595 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_LASER_8"
+    size = large
+    icon = "GFX_ship_part_bl_laser_8"
+    icon_frame = 1
+    component_set = "BL_LASER_8"
+    prerequisites = { "tech_bl_laser_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_LASER_9"
+    power = -525
+    damage = { min = 832 max = 2251 }
+    total_fire_time = 40
+    range = 80 tracking = 0.05
+    type = instant
+    projectile_gfx = "uv_laser_l"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1411  }
+        upkeep = { energy = 14.110 alloys = 1.411 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_LASER_9"
+    size = small
+    icon = "GFX_ship_part_bl_laser_9"
+    icon_frame = 1
+    component_set = "BL_LASER_9"
+    prerequisites = { "tech_bl_laser_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_LASER_10"
+    power = -127
+    damage = { min = 180 max = 488 }
+    total_fire_time = 30
+    range = 40 tracking = 0.5
+    type = instant
+    projectile_gfx = "xray_laser_s"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 318  }
+        upkeep = { energy = 3.180 alloys = 0.318 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_LASER_9"
+    size = medium
+    icon = "GFX_ship_part_bl_laser_9"
+    icon_frame = 1
+    component_set = "BL_LASER_9"
+    prerequisites = { "tech_bl_laser_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_LASER_10"
+    power = -291
+    damage = { min = 456 max = 1220 }
+    total_fire_time = 35
+    range = 60 tracking = 0.3
+    type = instant
+    projectile_gfx = "xray_laser_m"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 774  }
+        upkeep = { energy = 7.740 alloys = 0.774 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_LASER_9"
+    size = large
+    icon = "GFX_ship_part_bl_laser_9"
+    icon_frame = 1
+    component_set = "BL_LASER_9"
+    prerequisites = { "tech_bl_laser_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_LASER_10"
+    power = -656
+    damage = { min = 1082 max = 2927 }
+    total_fire_time = 40
+    range = 80 tracking = 0.05
+    type = instant
+    projectile_gfx = "xray_laser_l"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1835  }
+        upkeep = { energy = 18.350 alloys = 1.835 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_LASER_10"
+    size = small
+    icon = "GFX_ship_part_bl_laser_10"
+    icon_frame = 1
+    component_set = "BL_LASER_10"
+    prerequisites = { "tech_bl_laser_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -158
+    damage = { min = 234 max = 634 }
+    total_fire_time = 30
+    range = 40 tracking = 0.5
+    type = instant
+    projectile_gfx = "infrared_laser_s"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 414  }
+        upkeep = { energy = 4.140 alloys = 0.414 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_LASER_10"
+    size = medium
+    icon = "GFX_ship_part_bl_laser_10"
+    icon_frame = 1
+    component_set = "BL_LASER_10"
+    prerequisites = { "tech_bl_laser_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -363
+    damage = { min = 593 max = 1585 }
+    total_fire_time = 35
+    range = 60 tracking = 0.3
+    type = instant
+    projectile_gfx = "infrared_laser_m"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1006  }
+        upkeep = { energy = 10.060 alloys = 1.006 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_LASER_10"
+    size = large
+    icon = "GFX_ship_part_bl_laser_10"
+    icon_frame = 1
+    component_set = "BL_LASER_10"
+    prerequisites = { "tech_bl_laser_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -820
+    damage = { min = 1406 max = 3805 }
+    total_fire_time = 40
+    range = 80 tracking = 0.05
+    type = instant
+    projectile_gfx = "infrared_laser_l"
+    accuracy = 0.9
+    hull_damage = 1.25
+    armor_damage = 1.5 shield_damage = 0.5
+    tags = { weapon_type_energy l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2385  }
+        upkeep = { energy = 23.850 alloys = 2.385 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_GAUSS_1"
+    size = small
+    icon = "GFX_ship_part_bl_gauss_1"
+    icon_frame = 1
+    component_set = "BL_GAUSS_1"
+    prerequisites = { "tech_bl_gauss_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_GAUSS_2"
+    power = -21
+    damage = { min = 21 max = 60 }
+    total_fire_time = 20
+    range = 50 tracking = 0.5
+    type = instant
+    projectile_gfx = "gauss_cannon_s"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 39  }
+        upkeep = { energy = 0.390 alloys = 0.039 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_GAUSS_1"
+    size = medium
+    icon = "GFX_ship_part_bl_gauss_1"
+    icon_frame = 1
+    component_set = "BL_GAUSS_1"
+    prerequisites = { "tech_bl_gauss_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_GAUSS_2"
+    power = -49
+    damage = { min = 52 max = 150 }
+    total_fire_time = 25
+    range = 75 tracking = 0.3
+    type = instant
+    projectile_gfx = "gauss_cannon_m"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 95  }
+        upkeep = { energy = 0.950 alloys = 0.095 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_GAUSS_1"
+    size = large
+    icon = "GFX_ship_part_bl_gauss_1"
+    icon_frame = 1
+    component_set = "BL_GAUSS_1"
+    prerequisites = { "tech_bl_gauss_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_GAUSS_2"
+    power = -110
+    damage = { min = 125 max = 359 }
+    total_fire_time = 30
+    range = 100 tracking = 0.05
+    type = instant
+    projectile_gfx = "gauss_cannon_l"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 225  }
+        upkeep = { energy = 2.250 alloys = 0.225 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_GAUSS_2"
+    size = small
+    icon = "GFX_ship_part_bl_gauss_2"
+    icon_frame = 1
+    component_set = "BL_GAUSS_2"
+    prerequisites = { "tech_bl_gauss_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_GAUSS_3"
+    power = -27
+    damage = { min = 27 max = 78 }
+    total_fire_time = 20
+    range = 50 tracking = 0.5
+    type = instant
+    projectile_gfx = "gauss_cannon_s"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 51  }
+        upkeep = { energy = 0.510 alloys = 0.051 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_GAUSS_2"
+    size = medium
+    icon = "GFX_ship_part_bl_gauss_2"
+    icon_frame = 1
+    component_set = "BL_GAUSS_2"
+    prerequisites = { "tech_bl_gauss_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_GAUSS_3"
+    power = -61
+    damage = { min = 68 max = 194 }
+    total_fire_time = 25
+    range = 75 tracking = 0.3
+    type = instant
+    projectile_gfx = "gauss_cannon_m"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 123  }
+        upkeep = { energy = 1.230 alloys = 0.123 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_GAUSS_2"
+    size = large
+    icon = "GFX_ship_part_bl_gauss_2"
+    icon_frame = 1
+    component_set = "BL_GAUSS_2"
+    prerequisites = { "tech_bl_gauss_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_GAUSS_3"
+    power = -138
+    damage = { min = 162 max = 466 }
+    total_fire_time = 30
+    range = 100 tracking = 0.05
+    type = instant
+    projectile_gfx = "gauss_cannon_l"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 292  }
+        upkeep = { energy = 2.920 alloys = 0.292 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_GAUSS_3"
+    size = small
+    icon = "GFX_ship_part_bl_gauss_3"
+    icon_frame = 1
+    component_set = "BL_GAUSS_3"
+    prerequisites = { "tech_bl_gauss_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_GAUSS_4"
+    power = -33
+    damage = { min = 35 max = 101 }
+    total_fire_time = 20
+    range = 50 tracking = 0.5
+    type = instant
+    projectile_gfx = "gauss_cannon_s"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 66  }
+        upkeep = { energy = 0.660 alloys = 0.066 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_GAUSS_3"
+    size = medium
+    icon = "GFX_ship_part_bl_gauss_3"
+    icon_frame = 1
+    component_set = "BL_GAUSS_3"
+    prerequisites = { "tech_bl_gauss_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_GAUSS_4"
+    power = -76
+    damage = { min = 88 max = 253 }
+    total_fire_time = 25
+    range = 75 tracking = 0.3
+    type = instant
+    projectile_gfx = "gauss_cannon_m"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 160  }
+        upkeep = { energy = 1.600 alloys = 0.160 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_GAUSS_3"
+    size = large
+    icon = "GFX_ship_part_bl_gauss_3"
+    icon_frame = 1
+    component_set = "BL_GAUSS_3"
+    prerequisites = { "tech_bl_gauss_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_GAUSS_4"
+    power = -172
+    damage = { min = 211 max = 606 }
+    total_fire_time = 30
+    range = 100 tracking = 0.05
+    type = instant
+    projectile_gfx = "gauss_cannon_l"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 380  }
+        upkeep = { energy = 3.800 alloys = 0.380 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_GAUSS_4"
+    size = small
+    icon = "GFX_ship_part_bl_gauss_4"
+    icon_frame = 1
+    component_set = "BL_GAUSS_4"
+    prerequisites = { "tech_bl_gauss_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_GAUSS_5"
+    power = -42
+    damage = { min = 46 max = 131 }
+    total_fire_time = 20
+    range = 50 tracking = 0.5
+    type = instant
+    projectile_gfx = "gauss_cannon_s"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 86  }
+        upkeep = { energy = 0.860 alloys = 0.086 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_GAUSS_4"
+    size = medium
+    icon = "GFX_ship_part_bl_gauss_4"
+    icon_frame = 1
+    component_set = "BL_GAUSS_4"
+    prerequisites = { "tech_bl_gauss_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_GAUSS_5"
+    power = -95
+    damage = { min = 114 max = 328 }
+    total_fire_time = 25
+    range = 75 tracking = 0.3
+    type = instant
+    projectile_gfx = "gauss_cannon_m"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 208  }
+        upkeep = { energy = 2.080 alloys = 0.208 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_GAUSS_4"
+    size = large
+    icon = "GFX_ship_part_bl_gauss_4"
+    icon_frame = 1
+    component_set = "BL_GAUSS_4"
+    prerequisites = { "tech_bl_gauss_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_GAUSS_5"
+    power = -215
+    damage = { min = 274 max = 788 }
+    total_fire_time = 30
+    range = 100 tracking = 0.05
+    type = instant
+    projectile_gfx = "gauss_cannon_l"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 494  }
+        upkeep = { energy = 4.940 alloys = 0.494 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_GAUSS_5"
+    size = small
+    icon = "GFX_ship_part_bl_gauss_5"
+    icon_frame = 1
+    component_set = "BL_GAUSS_5"
+    prerequisites = { "tech_bl_gauss_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_GAUSS_6"
+    power = -52
+    damage = { min = 59 max = 171 }
+    total_fire_time = 20
+    range = 50 tracking = 0.5
+    type = instant
+    projectile_gfx = "gauss_cannon_s"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 111  }
+        upkeep = { energy = 1.110 alloys = 0.111 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_GAUSS_5"
+    size = medium
+    icon = "GFX_ship_part_bl_gauss_5"
+    icon_frame = 1
+    component_set = "BL_GAUSS_5"
+    prerequisites = { "tech_bl_gauss_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_GAUSS_6"
+    power = -119
+    damage = { min = 149 max = 427 }
+    total_fire_time = 25
+    range = 75 tracking = 0.3
+    type = instant
+    projectile_gfx = "gauss_cannon_m"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 271  }
+        upkeep = { energy = 2.710 alloys = 0.271 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_GAUSS_5"
+    size = large
+    icon = "GFX_ship_part_bl_gauss_5"
+    icon_frame = 1
+    component_set = "BL_GAUSS_5"
+    prerequisites = { "tech_bl_gauss_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_GAUSS_6"
+    power = -269
+    damage = { min = 356 max = 1025 }
+    total_fire_time = 30
+    range = 100 tracking = 0.05
+    type = instant
+    projectile_gfx = "gauss_cannon_l"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 642  }
+        upkeep = { energy = 6.420 alloys = 0.642 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_GAUSS_6"
+    size = small
+    icon = "GFX_ship_part_bl_gauss_6"
+    icon_frame = 1
+    component_set = "BL_GAUSS_6"
+    prerequisites = { "tech_bl_gauss_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_GAUSS_7"
+    power = -65
+    damage = { min = 77 max = 222 }
+    total_fire_time = 20
+    range = 50 tracking = 0.5
+    type = instant
+    projectile_gfx = "gauss_cannon_s"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 145  }
+        upkeep = { energy = 1.450 alloys = 0.145 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_GAUSS_6"
+    size = medium
+    icon = "GFX_ship_part_bl_gauss_6"
+    icon_frame = 1
+    component_set = "BL_GAUSS_6"
+    prerequisites = { "tech_bl_gauss_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_GAUSS_7"
+    power = -149
+    damage = { min = 193 max = 555 }
+    total_fire_time = 25
+    range = 75 tracking = 0.3
+    type = instant
+    projectile_gfx = "gauss_cannon_m"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 352  }
+        upkeep = { energy = 3.520 alloys = 0.352 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_GAUSS_6"
+    size = large
+    icon = "GFX_ship_part_bl_gauss_6"
+    icon_frame = 1
+    component_set = "BL_GAUSS_6"
+    prerequisites = { "tech_bl_gauss_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_GAUSS_7"
+    power = -336
+    damage = { min = 463 max = 1332 }
+    total_fire_time = 30
+    range = 100 tracking = 0.05
+    type = instant
+    projectile_gfx = "gauss_cannon_l"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 835  }
+        upkeep = { energy = 8.350 alloys = 0.835 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_GAUSS_7"
+    size = small
+    icon = "GFX_ship_part_bl_gauss_7"
+    icon_frame = 1
+    component_set = "BL_GAUSS_7"
+    prerequisites = { "tech_bl_gauss_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_GAUSS_8"
+    power = -81
+    damage = { min = 100 max = 289 }
+    total_fire_time = 20
+    range = 50 tracking = 0.5
+    type = instant
+    projectile_gfx = "gauss_cannon_s"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 188  }
+        upkeep = { energy = 1.880 alloys = 0.188 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_GAUSS_7"
+    size = medium
+    icon = "GFX_ship_part_bl_gauss_7"
+    icon_frame = 1
+    component_set = "BL_GAUSS_7"
+    prerequisites = { "tech_bl_gauss_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_GAUSS_8"
+    power = -186
+    damage = { min = 251 max = 722 }
+    total_fire_time = 25
+    range = 75 tracking = 0.3
+    type = instant
+    projectile_gfx = "gauss_cannon_m"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 458  }
+        upkeep = { energy = 4.580 alloys = 0.458 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_GAUSS_7"
+    size = large
+    icon = "GFX_ship_part_bl_gauss_7"
+    icon_frame = 1
+    component_set = "BL_GAUSS_7"
+    prerequisites = { "tech_bl_gauss_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_GAUSS_8"
+    power = -420
+    damage = { min = 602 max = 1732 }
+    total_fire_time = 30
+    range = 100 tracking = 0.05
+    type = instant
+    projectile_gfx = "gauss_cannon_l"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1086  }
+        upkeep = { energy = 10.860 alloys = 1.086 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_GAUSS_8"
+    size = small
+    icon = "GFX_ship_part_bl_gauss_8"
+    icon_frame = 1
+    component_set = "BL_GAUSS_8"
+    prerequisites = { "tech_bl_gauss_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_GAUSS_9"
+    power = -101
+    damage = { min = 131 max = 375 }
+    total_fire_time = 20
+    range = 50 tracking = 0.5
+    type = instant
+    projectile_gfx = "gauss_cannon_s"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 245  }
+        upkeep = { energy = 2.450 alloys = 0.245 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_GAUSS_8"
+    size = medium
+    icon = "GFX_ship_part_bl_gauss_8"
+    icon_frame = 1
+    component_set = "BL_GAUSS_8"
+    prerequisites = { "tech_bl_gauss_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_GAUSS_9"
+    power = -232
+    damage = { min = 326 max = 938 }
+    total_fire_time = 25
+    range = 75 tracking = 0.3
+    type = instant
+    projectile_gfx = "gauss_cannon_m"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 595  }
+        upkeep = { energy = 5.950 alloys = 0.595 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_GAUSS_8"
+    size = large
+    icon = "GFX_ship_part_bl_gauss_8"
+    icon_frame = 1
+    component_set = "BL_GAUSS_8"
+    prerequisites = { "tech_bl_gauss_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_GAUSS_9"
+    power = -525
+    damage = { min = 783 max = 2251 }
+    total_fire_time = 30
+    range = 100 tracking = 0.05
+    type = instant
+    projectile_gfx = "gauss_cannon_l"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1411  }
+        upkeep = { energy = 14.110 alloys = 1.411 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_GAUSS_9"
+    size = small
+    icon = "GFX_ship_part_bl_gauss_9"
+    icon_frame = 1
+    component_set = "BL_GAUSS_9"
+    prerequisites = { "tech_bl_gauss_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_GAUSS_10"
+    power = -127
+    damage = { min = 170 max = 488 }
+    total_fire_time = 20
+    range = 50 tracking = 0.5
+    type = instant
+    projectile_gfx = "gauss_cannon_s"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 318  }
+        upkeep = { energy = 3.180 alloys = 0.318 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_GAUSS_9"
+    size = medium
+    icon = "GFX_ship_part_bl_gauss_9"
+    icon_frame = 1
+    component_set = "BL_GAUSS_9"
+    prerequisites = { "tech_bl_gauss_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_GAUSS_10"
+    power = -291
+    damage = { min = 424 max = 1220 }
+    total_fire_time = 25
+    range = 75 tracking = 0.3
+    type = instant
+    projectile_gfx = "gauss_cannon_m"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 774  }
+        upkeep = { energy = 7.740 alloys = 0.774 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_GAUSS_9"
+    size = large
+    icon = "GFX_ship_part_bl_gauss_9"
+    icon_frame = 1
+    component_set = "BL_GAUSS_9"
+    prerequisites = { "tech_bl_gauss_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_GAUSS_10"
+    power = -656
+    damage = { min = 1018 max = 2927 }
+    total_fire_time = 30
+    range = 100 tracking = 0.05
+    type = instant
+    projectile_gfx = "gauss_cannon_l"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1835  }
+        upkeep = { energy = 18.350 alloys = 1.835 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_GAUSS_10"
+    size = small
+    icon = "GFX_ship_part_bl_gauss_10"
+    icon_frame = 1
+    component_set = "BL_GAUSS_10"
+    prerequisites = { "tech_bl_gauss_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -158
+    damage = { min = 221 max = 634 }
+    total_fire_time = 20
+    range = 50 tracking = 0.5
+    type = instant
+    projectile_gfx = "gauss_cannon_s"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic s_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 414  }
+        upkeep = { energy = 4.140 alloys = 0.414 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_MEDIUM_GAUSS_10"
+    size = medium
+    icon = "GFX_ship_part_bl_gauss_10"
+    icon_frame = 1
+    component_set = "BL_GAUSS_10"
+    prerequisites = { "tech_bl_gauss_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -363
+    damage = { min = 551 max = 1585 }
+    total_fire_time = 25
+    range = 75 tracking = 0.3
+    type = instant
+    projectile_gfx = "gauss_cannon_m"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic m_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1006  }
+        upkeep = { energy = 10.060 alloys = 1.006 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_GAUSS_10"
+    size = large
+    icon = "GFX_ship_part_bl_gauss_10"
+    icon_frame = 1
+    component_set = "BL_GAUSS_10"
+    prerequisites = { "tech_bl_gauss_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -820
+    damage = { min = 1323 max = 3805 }
+    total_fire_time = 30
+    range = 100 tracking = 0.05
+    type = instant
+    projectile_gfx = "gauss_cannon_l"
+    accuracy = 0.75
+    hull_damage = 1
+    armor_damage = 0.5 shield_damage = 1.5
+    tags = { weapon_type_kinetic l_slot }
+    ai_tags = { gunship }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2385  }
+        upkeep = { energy = 23.850 alloys = 2.385 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_LANCE_1"
+    size = extra_large
+    icon = "GFX_ship_part_bl_lance_1"
+    icon_frame = 1
+    component_set = "BL_LANCE_1"
+    prerequisites = { "tech_bl_lance_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_LANCE_2"
+    power = -325
+    damage = { min = 1014 max = 2535 }
+    total_fire_time = 70
+    range = 150 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "tachyon_lance" firing_arc = 25 accuracy = 0.85
+    hull_damage = 1.5 armor_damage = 2 shield_damage = 0.5
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 422  }
+        upkeep = { energy = 4.220 alloys = 0.422 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_LANCE_2"
+    size = extra_large
+    icon = "GFX_ship_part_bl_lance_2"
+    icon_frame = 1
+    component_set = "BL_LANCE_2"
+    prerequisites = { "tech_bl_lance_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_LANCE_3"
+    power = -406
+    damage = { min = 1318 max = 3296 }
+    total_fire_time = 70
+    range = 150 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "tachyon_lance" firing_arc = 25 accuracy = 0.85
+    hull_damage = 1.5 armor_damage = 2 shield_damage = 0.5
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 549  }
+        upkeep = { energy = 5.490 alloys = 0.549 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_LANCE_3"
+    size = extra_large
+    icon = "GFX_ship_part_bl_lance_3"
+    icon_frame = 1
+    component_set = "BL_LANCE_3"
+    prerequisites = { "tech_bl_lance_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_LANCE_4"
+    power = -508
+    damage = { min = 1714 max = 4284 }
+    total_fire_time = 70
+    range = 150 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "tachyon_lance" firing_arc = 25 accuracy = 0.85
+    hull_damage = 1.5 armor_damage = 2 shield_damage = 0.5
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 714  }
+        upkeep = { energy = 7.140 alloys = 0.714 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_LANCE_4"
+    size = extra_large
+    icon = "GFX_ship_part_bl_lance_4"
+    icon_frame = 1
+    component_set = "BL_LANCE_4"
+    prerequisites = { "tech_bl_lance_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_LANCE_5"
+    power = -635
+    damage = { min = 2228 max = 5569 }
+    total_fire_time = 70
+    range = 150 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "tachyon_lance" firing_arc = 25 accuracy = 0.85
+    hull_damage = 1.5 armor_damage = 2 shield_damage = 0.5
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 928  }
+        upkeep = { energy = 9.280 alloys = 0.928 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_LANCE_5"
+    size = extra_large
+    icon = "GFX_ship_part_bl_lance_5"
+    icon_frame = 1
+    component_set = "BL_LANCE_5"
+    prerequisites = { "tech_bl_lance_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_LANCE_6"
+    power = -793
+    damage = { min = 2896 max = 7240 }
+    total_fire_time = 70
+    range = 150 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "tachyon_lance" firing_arc = 25 accuracy = 0.85
+    hull_damage = 1.5 armor_damage = 2 shield_damage = 0.5
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1207  }
+        upkeep = { energy = 12.070 alloys = 1.207 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_LANCE_6"
+    size = extra_large
+    icon = "GFX_ship_part_bl_lance_6"
+    icon_frame = 1
+    component_set = "BL_LANCE_6"
+    prerequisites = { "tech_bl_lance_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_LANCE_7"
+    power = -992
+    damage = { min = 3765 max = 9412 }
+    total_fire_time = 70
+    range = 150 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "tachyon_lance" firing_arc = 25 accuracy = 0.85
+    hull_damage = 1.5 armor_damage = 2 shield_damage = 0.5
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1569  }
+        upkeep = { energy = 15.690 alloys = 1.569 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_LANCE_7"
+    size = extra_large
+    icon = "GFX_ship_part_bl_lance_7"
+    icon_frame = 1
+    component_set = "BL_LANCE_7"
+    prerequisites = { "tech_bl_lance_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_LANCE_8"
+    power = -1240
+    damage = { min = 4894 max = 12236 }
+    total_fire_time = 70
+    range = 150 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "tachyon_lance" firing_arc = 25 accuracy = 0.85
+    hull_damage = 1.5 armor_damage = 2 shield_damage = 0.5
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2039  }
+        upkeep = { energy = 20.390 alloys = 2.039 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_LANCE_8"
+    size = extra_large
+    icon = "GFX_ship_part_bl_lance_8"
+    icon_frame = 1
+    component_set = "BL_LANCE_8"
+    prerequisites = { "tech_bl_lance_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_LANCE_9"
+    power = -1550
+    damage = { min = 6363 max = 15907 }
+    total_fire_time = 70
+    range = 150 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "tachyon_lance" firing_arc = 25 accuracy = 0.85
+    hull_damage = 1.5 armor_damage = 2 shield_damage = 0.5
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2651  }
+        upkeep = { energy = 26.510 alloys = 2.651 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_LANCE_9"
+    size = extra_large
+    icon = "GFX_ship_part_bl_lance_9"
+    icon_frame = 1
+    component_set = "BL_LANCE_9"
+    prerequisites = { "tech_bl_lance_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_EXTRA_LARGE_LANCE_10"
+    power = -1937
+    damage = { min = 8272 max = 20679 }
+    total_fire_time = 70
+    range = 150 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "tachyon_lance" firing_arc = 25 accuracy = 0.85
+    hull_damage = 1.5 armor_damage = 2 shield_damage = 0.5
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 3446  }
+        upkeep = { energy = 34.460 alloys = 3.446 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_EXTRA_LARGE_LANCE_10"
+    size = extra_large
+    icon = "GFX_ship_part_bl_lance_10"
+    icon_frame = 1
+    component_set = "BL_LANCE_10"
+    prerequisites = { "tech_bl_lance_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -2421
+    damage = { min = 10753 max = 26882 }
+    total_fire_time = 70
+    range = 150 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "tachyon_lance" firing_arc = 25 accuracy = 0.85
+    hull_damage = 1.5 armor_damage = 2 shield_damage = 0.5
+    tags = { weapon_type_energy weapon_role_artillery x_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 4480  }
+        upkeep = { energy = 44.800 alloys = 4.480 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_ARTILLERY_1"
+    size = large
+    icon = "GFX_ship_part_bl_artillery_1"
+    icon_frame = 1
+    component_set = "BL_ARTILLERY_1"
+    prerequisites = { "tech_bl_artillery_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARTILLERY_2"
+    power = -114
+    damage = { min = 254 max = 760 }
+    total_fire_time = 50
+    range = 120 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "adv_kinetic_artillery" min_range = 45 accuracy = 0.75
+    armor_damage = 0.5 shield_damage = 2
+    tags = { weapon_type_kinetic weapon_role_artillery l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 203  }
+        upkeep = { energy = 2.030 alloys = 0.203 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_ARTILLERY_2"
+    size = large
+    icon = "GFX_ship_part_bl_artillery_2"
+    icon_frame = 1
+    component_set = "BL_ARTILLERY_2"
+    prerequisites = { "tech_bl_artillery_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARTILLERY_3"
+    power = -142
+    damage = { min = 330 max = 989 }
+    total_fire_time = 50
+    range = 120 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "adv_kinetic_artillery" min_range = 45 accuracy = 0.75
+    armor_damage = 0.5 shield_damage = 2
+    tags = { weapon_type_kinetic weapon_role_artillery l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 264  }
+        upkeep = { energy = 2.640 alloys = 0.264 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_ARTILLERY_3"
+    size = large
+    icon = "GFX_ship_part_bl_artillery_3"
+    icon_frame = 1
+    component_set = "BL_ARTILLERY_3"
+    prerequisites = { "tech_bl_artillery_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARTILLERY_4"
+    power = -178
+    damage = { min = 428 max = 1285 }
+    total_fire_time = 50
+    range = 120 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "adv_kinetic_artillery" min_range = 45 accuracy = 0.75
+    armor_damage = 0.5 shield_damage = 2
+    tags = { weapon_type_kinetic weapon_role_artillery l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 343  }
+        upkeep = { energy = 3.430 alloys = 0.343 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_ARTILLERY_4"
+    size = large
+    icon = "GFX_ship_part_bl_artillery_4"
+    icon_frame = 1
+    component_set = "BL_ARTILLERY_4"
+    prerequisites = { "tech_bl_artillery_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARTILLERY_5"
+    power = -222
+    damage = { min = 557 max = 1671 }
+    total_fire_time = 50
+    range = 120 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "adv_kinetic_artillery" min_range = 45 accuracy = 0.75
+    armor_damage = 0.5 shield_damage = 2
+    tags = { weapon_type_kinetic weapon_role_artillery l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 446  }
+        upkeep = { energy = 4.460 alloys = 0.446 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_ARTILLERY_5"
+    size = large
+    icon = "GFX_ship_part_bl_artillery_5"
+    icon_frame = 1
+    component_set = "BL_ARTILLERY_5"
+    prerequisites = { "tech_bl_artillery_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARTILLERY_6"
+    power = -278
+    damage = { min = 724 max = 2172 }
+    total_fire_time = 50
+    range = 120 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "adv_kinetic_artillery" min_range = 45 accuracy = 0.75
+    armor_damage = 0.5 shield_damage = 2
+    tags = { weapon_type_kinetic weapon_role_artillery l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 579  }
+        upkeep = { energy = 5.790 alloys = 0.579 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_ARTILLERY_6"
+    size = large
+    icon = "GFX_ship_part_bl_artillery_6"
+    icon_frame = 1
+    component_set = "BL_ARTILLERY_6"
+    prerequisites = { "tech_bl_artillery_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARTILLERY_7"
+    power = -347
+    damage = { min = 941 max = 2824 }
+    total_fire_time = 50
+    range = 120 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "adv_kinetic_artillery" min_range = 45 accuracy = 0.75
+    armor_damage = 0.5 shield_damage = 2
+    tags = { weapon_type_kinetic weapon_role_artillery l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 753  }
+        upkeep = { energy = 7.530 alloys = 0.753 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_ARTILLERY_7"
+    size = large
+    icon = "GFX_ship_part_bl_artillery_7"
+    icon_frame = 1
+    component_set = "BL_ARTILLERY_7"
+    prerequisites = { "tech_bl_artillery_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARTILLERY_8"
+    power = -434
+    damage = { min = 1224 max = 3671 }
+    total_fire_time = 50
+    range = 120 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "adv_kinetic_artillery" min_range = 45 accuracy = 0.75
+    armor_damage = 0.5 shield_damage = 2
+    tags = { weapon_type_kinetic weapon_role_artillery l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 979  }
+        upkeep = { energy = 9.790 alloys = 0.979 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_ARTILLERY_8"
+    size = large
+    icon = "GFX_ship_part_bl_artillery_8"
+    icon_frame = 1
+    component_set = "BL_ARTILLERY_8"
+    prerequisites = { "tech_bl_artillery_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARTILLERY_9"
+    power = -542
+    damage = { min = 1591 max = 4772 }
+    total_fire_time = 50
+    range = 120 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "adv_kinetic_artillery" min_range = 45 accuracy = 0.75
+    armor_damage = 0.5 shield_damage = 2
+    tags = { weapon_type_kinetic weapon_role_artillery l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1273  }
+        upkeep = { energy = 12.730 alloys = 1.273 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_ARTILLERY_9"
+    size = large
+    icon = "GFX_ship_part_bl_artillery_9"
+    icon_frame = 1
+    component_set = "BL_ARTILLERY_9"
+    prerequisites = { "tech_bl_artillery_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARTILLERY_10"
+    power = -678
+    damage = { min = 2068 max = 6204 }
+    total_fire_time = 50
+    range = 120 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "adv_kinetic_artillery" min_range = 45 accuracy = 0.75
+    armor_damage = 0.5 shield_damage = 2
+    tags = { weapon_type_kinetic weapon_role_artillery l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1654  }
+        upkeep = { energy = 16.540 alloys = 1.654 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_LARGE_ARTILLERY_10"
+    size = large
+    icon = "GFX_ship_part_bl_artillery_10"
+    icon_frame = 1
+    component_set = "BL_ARTILLERY_10"
+    prerequisites = { "tech_bl_artillery_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -848
+    damage = { min = 2688 max = 8065 }
+    total_fire_time = 50
+    range = 120 tracking = 0
+    type = instant
+    ai_tags = { weapon_role_artillery artillery }
+    projectile_gfx = "adv_kinetic_artillery" min_range = 45 accuracy = 0.75
+    armor_damage = 0.5 shield_damage = 2
+    tags = { weapon_type_kinetic weapon_role_artillery l_slot }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2151  }
+        upkeep = { energy = 21.510 alloys = 2.151 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_MISSILE_1"
+    size = small
+    icon = "GFX_ship_part_bl_missile_1"
+    icon_frame = 1
+    component_set = "BL_MISSILE_1"
+    prerequisites = { "tech_bl_missile_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_MISSILE_2"
+    power = -21
+    damage = { min = 64 max = 94 }
+    total_fire_time = 60
+    range = 100 tracking = 0.25
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "small_missile"
+    missile_speed = 400 missile_health = 9 missile_armor = 9
+    missile_evasion = 0.4 missile_retarget_range = 100
+    tags = { weapon_type_explosive s_slot }
+    ai_tags = { artillery }
+    resources = {
+        category = ship_components
+        cost = { alloys = 39  }
+        upkeep = { energy = 0.390 alloys = 0.039 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_MISSILE_2"
+    size = small
+    icon = "GFX_ship_part_bl_missile_2"
+    icon_frame = 1
+    component_set = "BL_MISSILE_2"
+    prerequisites = { "tech_bl_missile_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_MISSILE_3"
+    power = -27
+    damage = { min = 83 max = 122 }
+    total_fire_time = 60
+    range = 100 tracking = 0.25
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "small_missile"
+    missile_speed = 400 missile_health = 12 missile_armor = 12
+    missile_evasion = 0.4 missile_retarget_range = 100
+    tags = { weapon_type_explosive s_slot }
+    ai_tags = { artillery }
+    resources = {
+        category = ship_components
+        cost = { alloys = 51  }
+        upkeep = { energy = 0.510 alloys = 0.051 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_MISSILE_3"
+    size = small
+    icon = "GFX_ship_part_bl_missile_3"
+    icon_frame = 1
+    component_set = "BL_MISSILE_3"
+    prerequisites = { "tech_bl_missile_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_MISSILE_4"
+    power = -33
+    damage = { min = 108 max = 158 }
+    total_fire_time = 60
+    range = 100 tracking = 0.25
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "small_missile"
+    missile_speed = 400 missile_health = 15 missile_armor = 15
+    missile_evasion = 0.4 missile_retarget_range = 100
+    tags = { weapon_type_explosive s_slot }
+    ai_tags = { artillery }
+    resources = {
+        category = ship_components
+        cost = { alloys = 66  }
+        upkeep = { energy = 0.660 alloys = 0.066 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_MISSILE_4"
+    size = small
+    icon = "GFX_ship_part_bl_missile_4"
+    icon_frame = 1
+    component_set = "BL_MISSILE_4"
+    prerequisites = { "tech_bl_missile_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_MISSILE_5"
+    power = -42
+    damage = { min = 140 max = 206 }
+    total_fire_time = 60
+    range = 100 tracking = 0.25
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "small_missile"
+    missile_speed = 400 missile_health = 20 missile_armor = 20
+    missile_evasion = 0.4 missile_retarget_range = 100
+    tags = { weapon_type_explosive s_slot }
+    ai_tags = { artillery }
+    resources = {
+        category = ship_components
+        cost = { alloys = 86  }
+        upkeep = { energy = 0.860 alloys = 0.086 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_MISSILE_5"
+    size = small
+    icon = "GFX_ship_part_bl_missile_5"
+    icon_frame = 1
+    component_set = "BL_MISSILE_5"
+    prerequisites = { "tech_bl_missile_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_MISSILE_6"
+    power = -52
+    damage = { min = 182 max = 267 }
+    total_fire_time = 60
+    range = 100 tracking = 0.25
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "small_missile"
+    missile_speed = 400 missile_health = 26 missile_armor = 26
+    missile_evasion = 0.4 missile_retarget_range = 100
+    tags = { weapon_type_explosive s_slot }
+    ai_tags = { artillery }
+    resources = {
+        category = ship_components
+        cost = { alloys = 111  }
+        upkeep = { energy = 1.110 alloys = 0.111 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_MISSILE_6"
+    size = small
+    icon = "GFX_ship_part_bl_missile_6"
+    icon_frame = 1
+    component_set = "BL_MISSILE_6"
+    prerequisites = { "tech_bl_missile_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_MISSILE_7"
+    power = -65
+    damage = { min = 237 max = 348 }
+    total_fire_time = 60
+    range = 100 tracking = 0.25
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "small_missile"
+    missile_speed = 400 missile_health = 34 missile_armor = 34
+    missile_evasion = 0.4 missile_retarget_range = 100
+    tags = { weapon_type_explosive s_slot }
+    ai_tags = { artillery }
+    resources = {
+        category = ship_components
+        cost = { alloys = 145  }
+        upkeep = { energy = 1.450 alloys = 0.145 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_MISSILE_7"
+    size = small
+    icon = "GFX_ship_part_bl_missile_7"
+    icon_frame = 1
+    component_set = "BL_MISSILE_7"
+    prerequisites = { "tech_bl_missile_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_MISSILE_8"
+    power = -81
+    damage = { min = 307 max = 452 }
+    total_fire_time = 60
+    range = 100 tracking = 0.25
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "small_missile"
+    missile_speed = 400 missile_health = 44 missile_armor = 44
+    missile_evasion = 0.4 missile_retarget_range = 100
+    tags = { weapon_type_explosive s_slot }
+    ai_tags = { artillery }
+    resources = {
+        category = ship_components
+        cost = { alloys = 188  }
+        upkeep = { energy = 1.880 alloys = 0.188 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_MISSILE_8"
+    size = small
+    icon = "GFX_ship_part_bl_missile_8"
+    icon_frame = 1
+    component_set = "BL_MISSILE_8"
+    prerequisites = { "tech_bl_missile_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_MISSILE_9"
+    power = -101
+    damage = { min = 400 max = 587 }
+    total_fire_time = 60
+    range = 100 tracking = 0.25
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "small_missile"
+    missile_speed = 400 missile_health = 57 missile_armor = 57
+    missile_evasion = 0.4 missile_retarget_range = 100
+    tags = { weapon_type_explosive s_slot }
+    ai_tags = { artillery }
+    resources = {
+        category = ship_components
+        cost = { alloys = 245  }
+        upkeep = { energy = 2.450 alloys = 0.245 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_MISSILE_9"
+    size = small
+    icon = "GFX_ship_part_bl_missile_9"
+    icon_frame = 1
+    component_set = "BL_MISSILE_9"
+    prerequisites = { "tech_bl_missile_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_MISSILE_10"
+    power = -127
+    damage = { min = 520 max = 764 }
+    total_fire_time = 60
+    range = 100 tracking = 0.25
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "small_missile"
+    missile_speed = 400 missile_health = 74 missile_armor = 74
+    missile_evasion = 0.4 missile_retarget_range = 100
+    tags = { weapon_type_explosive s_slot }
+    ai_tags = { artillery }
+    resources = {
+        category = ship_components
+        cost = { alloys = 318  }
+        upkeep = { energy = 3.180 alloys = 0.318 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_SMALL_MISSILE_10"
+    size = small
+    icon = "GFX_ship_part_bl_missile_10"
+    icon_frame = 1
+    component_set = "BL_MISSILE_10"
+    prerequisites = { "tech_bl_missile_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -158
+    damage = { min = 676 max = 993 }
+    total_fire_time = 60
+    range = 100 tracking = 0.25
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "small_missile"
+    missile_speed = 400 missile_health = 97 missile_armor = 97
+    missile_evasion = 0.4 missile_retarget_range = 100
+    tags = { weapon_type_explosive s_slot }
+    ai_tags = { artillery }
+    resources = {
+        category = ship_components
+        cost = { alloys = 414  }
+        upkeep = { energy = 4.140 alloys = 0.414 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_TORPEDO_1"
+    size = torpedo
+    icon = "GFX_ship_part_bl_torpedo_1"
+    icon_frame = 1
+    component_set = "BL_TORPEDO_1"
+    prerequisites = { "tech_bl_torpedo_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_TORPEDO_2"
+    power = -80
+    damage = { min = 220 max = 330 }
+    total_fire_time = 200
+    range = 30 tracking = 0.1
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "large_torpedo_03"
+    missile_speed = 250 missile_health = 13 missile_armor = 13
+    missile_evasion = 0 missile_retarget_range = 100
+    tags = { weapon_type_explosive g_slot }
+    ai_tags = { explosive }
+    entity = "turret_torpedo_entity" firing_arc = 25 size_damage_factor = 0.2 armor_damage = 1.5
+    resources = {
+        category = ship_components
+        cost = { alloys = 88  }
+        upkeep = { energy = 0.880 alloys = 0.088 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_TORPEDO_2"
+    size = torpedo
+    icon = "GFX_ship_part_bl_torpedo_2"
+    icon_frame = 1
+    component_set = "BL_TORPEDO_2"
+    prerequisites = { "tech_bl_torpedo_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_TORPEDO_3"
+    power = -100
+    damage = { min = 286 max = 429 }
+    total_fire_time = 200
+    range = 30 tracking = 0.1
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "large_torpedo_03"
+    missile_speed = 250 missile_health = 17 missile_armor = 17
+    missile_evasion = 0 missile_retarget_range = 100
+    tags = { weapon_type_explosive g_slot }
+    ai_tags = { explosive }
+    entity = "turret_torpedo_entity" firing_arc = 25 size_damage_factor = 0.2 armor_damage = 1.5
+    resources = {
+        category = ship_components
+        cost = { alloys = 115  }
+        upkeep = { energy = 1.150 alloys = 0.115 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_TORPEDO_3"
+    size = torpedo
+    icon = "GFX_ship_part_bl_torpedo_3"
+    icon_frame = 1
+    component_set = "BL_TORPEDO_3"
+    prerequisites = { "tech_bl_torpedo_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_TORPEDO_4"
+    power = -125
+    damage = { min = 371 max = 558 }
+    total_fire_time = 200
+    range = 30 tracking = 0.1
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "large_torpedo_03"
+    missile_speed = 250 missile_health = 22 missile_armor = 22
+    missile_evasion = 0 missile_retarget_range = 100
+    tags = { weapon_type_explosive g_slot }
+    ai_tags = { explosive }
+    entity = "turret_torpedo_entity" firing_arc = 25 size_damage_factor = 0.2 armor_damage = 1.5
+    resources = {
+        category = ship_components
+        cost = { alloys = 149  }
+        upkeep = { energy = 1.490 alloys = 0.149 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_TORPEDO_4"
+    size = torpedo
+    icon = "GFX_ship_part_bl_torpedo_4"
+    icon_frame = 1
+    component_set = "BL_TORPEDO_4"
+    prerequisites = { "tech_bl_torpedo_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_TORPEDO_5"
+    power = -156
+    damage = { min = 483 max = 725 }
+    total_fire_time = 200
+    range = 30 tracking = 0.1
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "large_torpedo_03"
+    missile_speed = 250 missile_health = 29 missile_armor = 29
+    missile_evasion = 0 missile_retarget_range = 100
+    tags = { weapon_type_explosive g_slot }
+    ai_tags = { explosive }
+    entity = "turret_torpedo_entity" firing_arc = 25 size_damage_factor = 0.2 armor_damage = 1.5
+    resources = {
+        category = ship_components
+        cost = { alloys = 194  }
+        upkeep = { energy = 1.940 alloys = 0.194 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_TORPEDO_5"
+    size = torpedo
+    icon = "GFX_ship_part_bl_torpedo_5"
+    icon_frame = 1
+    component_set = "BL_TORPEDO_5"
+    prerequisites = { "tech_bl_torpedo_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_TORPEDO_6"
+    power = -195
+    damage = { min = 627 max = 943 }
+    total_fire_time = 200
+    range = 30 tracking = 0.1
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "large_torpedo_03"
+    missile_speed = 250 missile_health = 37 missile_armor = 37
+    missile_evasion = 0 missile_retarget_range = 100
+    tags = { weapon_type_explosive g_slot }
+    ai_tags = { explosive }
+    entity = "turret_torpedo_entity" firing_arc = 25 size_damage_factor = 0.2 armor_damage = 1.5
+    resources = {
+        category = ship_components
+        cost = { alloys = 252  }
+        upkeep = { energy = 2.520 alloys = 0.252 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_TORPEDO_6"
+    size = torpedo
+    icon = "GFX_ship_part_bl_torpedo_6"
+    icon_frame = 1
+    component_set = "BL_TORPEDO_6"
+    prerequisites = { "tech_bl_torpedo_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_TORPEDO_7"
+    power = -244
+    damage = { min = 816 max = 1226 }
+    total_fire_time = 200
+    range = 30 tracking = 0.1
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "large_torpedo_03"
+    missile_speed = 250 missile_health = 48 missile_armor = 48
+    missile_evasion = 0 missile_retarget_range = 100
+    tags = { weapon_type_explosive g_slot }
+    ai_tags = { explosive }
+    entity = "turret_torpedo_entity" firing_arc = 25 size_damage_factor = 0.2 armor_damage = 1.5
+    resources = {
+        category = ship_components
+        cost = { alloys = 328  }
+        upkeep = { energy = 3.280 alloys = 0.328 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_TORPEDO_7"
+    size = torpedo
+    icon = "GFX_ship_part_bl_torpedo_7"
+    icon_frame = 1
+    component_set = "BL_TORPEDO_7"
+    prerequisites = { "tech_bl_torpedo_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_TORPEDO_8"
+    power = -305
+    damage = { min = 1060 max = 1594 }
+    total_fire_time = 200
+    range = 30 tracking = 0.1
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "large_torpedo_03"
+    missile_speed = 250 missile_health = 63 missile_armor = 63
+    missile_evasion = 0 missile_retarget_range = 100
+    tags = { weapon_type_explosive g_slot }
+    ai_tags = { explosive }
+    entity = "turret_torpedo_entity" firing_arc = 25 size_damage_factor = 0.2 armor_damage = 1.5
+    resources = {
+        category = ship_components
+        cost = { alloys = 427  }
+        upkeep = { energy = 4.270 alloys = 0.427 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_TORPEDO_8"
+    size = torpedo
+    icon = "GFX_ship_part_bl_torpedo_8"
+    icon_frame = 1
+    component_set = "BL_TORPEDO_8"
+    prerequisites = { "tech_bl_torpedo_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_TORPEDO_9"
+    power = -381
+    damage = { min = 1379 max = 2072 }
+    total_fire_time = 200
+    range = 30 tracking = 0.1
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "large_torpedo_03"
+    missile_speed = 250 missile_health = 82 missile_armor = 82
+    missile_evasion = 0 missile_retarget_range = 100
+    tags = { weapon_type_explosive g_slot }
+    ai_tags = { explosive }
+    entity = "turret_torpedo_entity" firing_arc = 25 size_damage_factor = 0.2 armor_damage = 1.5
+    resources = {
+        category = ship_components
+        cost = { alloys = 555  }
+        upkeep = { energy = 5.550 alloys = 0.555 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_TORPEDO_9"
+    size = torpedo
+    icon = "GFX_ship_part_bl_torpedo_9"
+    icon_frame = 1
+    component_set = "BL_TORPEDO_9"
+    prerequisites = { "tech_bl_torpedo_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TORPEDO_TORPEDO_10"
+    power = -477
+    damage = { min = 1792 max = 2694 }
+    total_fire_time = 200
+    range = 30 tracking = 0.1
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "large_torpedo_03"
+    missile_speed = 250 missile_health = 106 missile_armor = 106
+    missile_evasion = 0 missile_retarget_range = 100
+    tags = { weapon_type_explosive g_slot }
+    ai_tags = { explosive }
+    entity = "turret_torpedo_entity" firing_arc = 25 size_damage_factor = 0.2 armor_damage = 1.5
+    resources = {
+        category = ship_components
+        cost = { alloys = 721  }
+        upkeep = { energy = 7.210 alloys = 0.721 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_TORPEDO_TORPEDO_10"
+    size = torpedo
+    icon = "GFX_ship_part_bl_torpedo_10"
+    icon_frame = 1
+    component_set = "BL_TORPEDO_10"
+    prerequisites = { "tech_bl_torpedo_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -596
+    damage = { min = 2330 max = 3502 }
+    total_fire_time = 200
+    range = 30 tracking = 0.1
+    type = missile accuracy = 1 shield_penetration = 1
+    projectile_gfx = "large_torpedo_03"
+    missile_speed = 250 missile_health = 138 missile_armor = 138
+    missile_evasion = 0 missile_retarget_range = 100
+    tags = { weapon_type_explosive g_slot }
+    ai_tags = { explosive }
+    entity = "turret_torpedo_entity" firing_arc = 25 size_damage_factor = 0.2 armor_damage = 1.5
+    resources = {
+        category = ship_components
+        cost = { alloys = 937  }
+        upkeep = { energy = 9.370 alloys = 0.937 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+weapon_component_template = {
+    key = "BL_POINT_DEFENCE_PD_1"
+    size = point_defence
+    icon = "GFX_ship_part_bl_pd_1"
+    icon_frame = 1
+    component_set = "BL_PD_1"
+    prerequisites = { "tech_bl_pd_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_POINT_DEFENCE_PD_2"
+    power = -12
+    damage = { min = 5 max = 10 }
+    total_fire_time = 5
+    range = 30 tracking = 0.3
+    type = point_defence projectile_gfx = "white_laser_pd"
+    accuracy = 0.75 armor_damage = 2 armor_penetration = 0.25 shield_damage = 0.25
+    tags = { weapon_type_point_defense weapon_type_energy }
+    ai_tags = { weapon_role_point_defense }
+    resources = {
+        category = ship_components
+        cost = { alloys = 13  }
+        upkeep = { energy = 0.130 alloys = 0.013 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+weapon_component_template = {
+    key = "BL_POINT_DEFENCE_PD_2"
+    size = point_defence
+    icon = "GFX_ship_part_bl_pd_2"
+    icon_frame = 1
+    component_set = "BL_PD_2"
+    prerequisites = { "tech_bl_pd_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_POINT_DEFENCE_PD_3"
+    power = -16
+    damage = { min = 7 max = 14 }
+    total_fire_time = 5
+    range = 30 tracking = 0.3
+    type = point_defence projectile_gfx = "white_laser_pd"
+    accuracy = 0.75 armor_damage = 2 armor_penetration = 0.25 shield_damage = 0.25
+    tags = { weapon_type_point_defense weapon_type_energy }
+    ai_tags = { weapon_role_point_defense }
+    resources = {
+        category = ship_components
+        cost = { alloys = 17  }
+        upkeep = { energy = 0.170 alloys = 0.017 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+weapon_component_template = {
+    key = "BL_POINT_DEFENCE_PD_3"
+    size = point_defence
+    icon = "GFX_ship_part_bl_pd_3"
+    icon_frame = 1
+    component_set = "BL_PD_3"
+    prerequisites = { "tech_bl_pd_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_POINT_DEFENCE_PD_4"
+    power = -20
+    damage = { min = 9 max = 18 }
+    total_fire_time = 5
+    range = 30 tracking = 0.3
+    type = point_defence projectile_gfx = "white_laser_pd"
+    accuracy = 0.75 armor_damage = 2 armor_penetration = 0.25 shield_damage = 0.25
+    tags = { weapon_type_point_defense weapon_type_energy }
+    ai_tags = { weapon_role_point_defense }
+    resources = {
+        category = ship_components
+        cost = { alloys = 22  }
+        upkeep = { energy = 0.220 alloys = 0.022 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+weapon_component_template = {
+    key = "BL_POINT_DEFENCE_PD_4"
+    size = point_defence
+    icon = "GFX_ship_part_bl_pd_4"
+    icon_frame = 1
+    component_set = "BL_PD_4"
+    prerequisites = { "tech_bl_pd_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_POINT_DEFENCE_PD_5"
+    power = -24
+    damage = { min = 11 max = 23 }
+    total_fire_time = 5
+    range = 30 tracking = 0.3
+    type = point_defence projectile_gfx = "white_laser_pd"
+    accuracy = 0.75 armor_damage = 2 armor_penetration = 0.25 shield_damage = 0.25
+    tags = { weapon_type_point_defense weapon_type_energy }
+    ai_tags = { weapon_role_point_defense }
+    resources = {
+        category = ship_components
+        cost = { alloys = 29  }
+        upkeep = { energy = 0.290 alloys = 0.029 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+weapon_component_template = {
+    key = "BL_POINT_DEFENCE_PD_5"
+    size = point_defence
+    icon = "GFX_ship_part_bl_pd_5"
+    icon_frame = 1
+    component_set = "BL_PD_5"
+    prerequisites = { "tech_bl_pd_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_POINT_DEFENCE_PD_6"
+    power = -31
+    damage = { min = 15 max = 30 }
+    total_fire_time = 5
+    range = 30 tracking = 0.3
+    type = point_defence projectile_gfx = "white_laser_pd"
+    accuracy = 0.75 armor_damage = 2 armor_penetration = 0.25 shield_damage = 0.25
+    tags = { weapon_type_point_defense weapon_type_energy }
+    ai_tags = { weapon_role_point_defense }
+    resources = {
+        category = ship_components
+        cost = { alloys = 37  }
+        upkeep = { energy = 0.370 alloys = 0.037 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+weapon_component_template = {
+    key = "BL_POINT_DEFENCE_PD_6"
+    size = point_defence
+    icon = "GFX_ship_part_bl_pd_6"
+    icon_frame = 1
+    component_set = "BL_PD_6"
+    prerequisites = { "tech_bl_pd_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_POINT_DEFENCE_PD_7"
+    power = -38
+    damage = { min = 19 max = 39 }
+    total_fire_time = 5
+    range = 30 tracking = 0.3
+    type = point_defence projectile_gfx = "white_laser_pd"
+    accuracy = 0.75 armor_damage = 2 armor_penetration = 0.25 shield_damage = 0.25
+    tags = { weapon_type_point_defense weapon_type_energy }
+    ai_tags = { weapon_role_point_defense }
+    resources = {
+        category = ship_components
+        cost = { alloys = 48  }
+        upkeep = { energy = 0.480 alloys = 0.048 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+weapon_component_template = {
+    key = "BL_POINT_DEFENCE_PD_7"
+    size = point_defence
+    icon = "GFX_ship_part_bl_pd_7"
+    icon_frame = 1
+    component_set = "BL_PD_7"
+    prerequisites = { "tech_bl_pd_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_POINT_DEFENCE_PD_8"
+    power = -48
+    damage = { min = 25 max = 50 }
+    total_fire_time = 5
+    range = 30 tracking = 0.3
+    type = point_defence projectile_gfx = "white_laser_pd"
+    accuracy = 0.75 armor_damage = 2 armor_penetration = 0.25 shield_damage = 0.25
+    tags = { weapon_type_point_defense weapon_type_energy }
+    ai_tags = { weapon_role_point_defense }
+    resources = {
+        category = ship_components
+        cost = { alloys = 63  }
+        upkeep = { energy = 0.630 alloys = 0.063 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+weapon_component_template = {
+    key = "BL_POINT_DEFENCE_PD_8"
+    size = point_defence
+    icon = "GFX_ship_part_bl_pd_8"
+    icon_frame = 1
+    component_set = "BL_PD_8"
+    prerequisites = { "tech_bl_pd_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_POINT_DEFENCE_PD_9"
+    power = -60
+    damage = { min = 33 max = 65 }
+    total_fire_time = 5
+    range = 30 tracking = 0.3
+    type = point_defence projectile_gfx = "white_laser_pd"
+    accuracy = 0.75 armor_damage = 2 armor_penetration = 0.25 shield_damage = 0.25
+    tags = { weapon_type_point_defense weapon_type_energy }
+    ai_tags = { weapon_role_point_defense }
+    resources = {
+        category = ship_components
+        cost = { alloys = 82  }
+        upkeep = { energy = 0.820 alloys = 0.082 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+weapon_component_template = {
+    key = "BL_POINT_DEFENCE_PD_9"
+    size = point_defence
+    icon = "GFX_ship_part_bl_pd_9"
+    icon_frame = 1
+    component_set = "BL_PD_9"
+    prerequisites = { "tech_bl_pd_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_POINT_DEFENCE_PD_10"
+    power = -75
+    damage = { min = 42 max = 85 }
+    total_fire_time = 5
+    range = 30 tracking = 0.3
+    type = point_defence projectile_gfx = "white_laser_pd"
+    accuracy = 0.75 armor_damage = 2 armor_penetration = 0.25 shield_damage = 0.25
+    tags = { weapon_type_point_defense weapon_type_energy }
+    ai_tags = { weapon_role_point_defense }
+    resources = {
+        category = ship_components
+        cost = { alloys = 106  }
+        upkeep = { energy = 1.060 alloys = 0.106 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+weapon_component_template = {
+    key = "BL_POINT_DEFENCE_PD_10"
+    size = point_defence
+    icon = "GFX_ship_part_bl_pd_10"
+    icon_frame = 1
+    component_set = "BL_PD_10"
+    prerequisites = { "tech_bl_pd_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -93
+    damage = { min = 55 max = 110 }
+    total_fire_time = 5
+    range = 30 tracking = 0.3
+    type = point_defence projectile_gfx = "white_laser_pd"
+    accuracy = 0.75 armor_damage = 2 armor_penetration = 0.25 shield_damage = 0.25
+    tags = { weapon_type_point_defense weapon_type_energy }
+    ai_tags = { weapon_role_point_defense }
+    resources = {
+        category = ship_components
+        cost = { alloys = 138  }
+        upkeep = { energy = 1.380 alloys = 0.138 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+strike_craft_component_template = {
+    key = "BL_LARGE_HANGAR_1"
+    size = large
+    icon = "GFX_ship_part_bl_hangar_1"
+    icon_frame = 1
+    component_set = "BL_HANGAR_1"
+    prerequisites = { "tech_bl_hangar_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_HANGAR_2"
+    power = -110
+    entity = "bomber_entity"
+    weapon_type = point_defence
+    projectile_gfx = "strike_craft_laser_3"
+    count = 8 regeneration_per_day = 0.5 launch_time = 2
+    damage = { min = 10 max = 23 }
+    cooldown = 2.3 range = 10 engagement_range = 125 accuracy = 1 tracking = 1
+    health = 17 armor = 6 shield = 32 evasion = 0.85
+    speed = 725 rotation_speed = 0.8 acceleration = 1
+    shield_penetration = 1 armor_damage = 1.5
+    ship_behavior = "fighters_behavior"
+    tags = { weapon_type_strike_craft }
+    ai_tags = { weapon_role_point_defense carrier }
+    resources = {
+        category = ship_components
+        cost = { alloys = 225  }
+        upkeep = { energy = 2.250 alloys = 0.225 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+strike_craft_component_template = {
+    key = "BL_LARGE_HANGAR_2"
+    size = large
+    icon = "GFX_ship_part_bl_hangar_2"
+    icon_frame = 1
+    component_set = "BL_HANGAR_2"
+    prerequisites = { "tech_bl_hangar_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_HANGAR_3"
+    power = -138
+    entity = "bomber_entity"
+    weapon_type = point_defence
+    projectile_gfx = "strike_craft_laser_3"
+    count = 8 regeneration_per_day = 0.5 launch_time = 2
+    damage = { min = 14 max = 30 }
+    cooldown = 2.3 range = 10 engagement_range = 125 accuracy = 1 tracking = 1
+    health = 22 armor = 8 shield = 42 evasion = 0.85
+    speed = 725 rotation_speed = 0.8 acceleration = 1
+    shield_penetration = 1 armor_damage = 1.5
+    ship_behavior = "fighters_behavior"
+    tags = { weapon_type_strike_craft }
+    ai_tags = { weapon_role_point_defense carrier }
+    resources = {
+        category = ship_components
+        cost = { alloys = 292  }
+        upkeep = { energy = 2.920 alloys = 0.292 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+strike_craft_component_template = {
+    key = "BL_LARGE_HANGAR_3"
+    size = large
+    icon = "GFX_ship_part_bl_hangar_3"
+    icon_frame = 1
+    component_set = "BL_HANGAR_3"
+    prerequisites = { "tech_bl_hangar_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_HANGAR_4"
+    power = -172
+    entity = "bomber_entity"
+    weapon_type = point_defence
+    projectile_gfx = "strike_craft_laser_3"
+    count = 8 regeneration_per_day = 0.5 launch_time = 2
+    damage = { min = 18 max = 40 }
+    cooldown = 2.3 range = 10 engagement_range = 125 accuracy = 1 tracking = 1
+    health = 29 armor = 11 shield = 55 evasion = 0.85
+    speed = 725 rotation_speed = 0.8 acceleration = 1
+    shield_penetration = 1 armor_damage = 1.5
+    ship_behavior = "fighters_behavior"
+    tags = { weapon_type_strike_craft }
+    ai_tags = { weapon_role_point_defense carrier }
+    resources = {
+        category = ship_components
+        cost = { alloys = 380  }
+        upkeep = { energy = 3.800 alloys = 0.380 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+strike_craft_component_template = {
+    key = "BL_LARGE_HANGAR_4"
+    size = large
+    icon = "GFX_ship_part_bl_hangar_4"
+    icon_frame = 1
+    component_set = "BL_HANGAR_4"
+    prerequisites = { "tech_bl_hangar_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_HANGAR_5"
+    power = -215
+    entity = "bomber_entity"
+    weapon_type = point_defence
+    projectile_gfx = "strike_craft_laser_3"
+    count = 8 regeneration_per_day = 0.5 launch_time = 2
+    damage = { min = 23 max = 51 }
+    cooldown = 2.3 range = 10 engagement_range = 125 accuracy = 1 tracking = 1
+    health = 37 armor = 14 shield = 71 evasion = 0.85
+    speed = 725 rotation_speed = 0.8 acceleration = 1
+    shield_penetration = 1 armor_damage = 1.5
+    ship_behavior = "fighters_behavior"
+    tags = { weapon_type_strike_craft }
+    ai_tags = { weapon_role_point_defense carrier }
+    resources = {
+        category = ship_components
+        cost = { alloys = 494  }
+        upkeep = { energy = 4.940 alloys = 0.494 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+strike_craft_component_template = {
+    key = "BL_LARGE_HANGAR_5"
+    size = large
+    icon = "GFX_ship_part_bl_hangar_5"
+    icon_frame = 1
+    component_set = "BL_HANGAR_5"
+    prerequisites = { "tech_bl_hangar_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_HANGAR_6"
+    power = -269
+    entity = "bomber_entity"
+    weapon_type = point_defence
+    projectile_gfx = "strike_craft_laser_3"
+    count = 8 regeneration_per_day = 0.5 launch_time = 2
+    damage = { min = 30 max = 67 }
+    cooldown = 2.3 range = 10 engagement_range = 125 accuracy = 1 tracking = 1
+    health = 48 armor = 19 shield = 93 evasion = 0.85
+    speed = 725 rotation_speed = 0.8 acceleration = 1
+    shield_penetration = 1 armor_damage = 1.5
+    ship_behavior = "fighters_behavior"
+    tags = { weapon_type_strike_craft }
+    ai_tags = { weapon_role_point_defense carrier }
+    resources = {
+        category = ship_components
+        cost = { alloys = 642  }
+        upkeep = { energy = 6.420 alloys = 0.642 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+strike_craft_component_template = {
+    key = "BL_LARGE_HANGAR_6"
+    size = large
+    icon = "GFX_ship_part_bl_hangar_6"
+    icon_frame = 1
+    component_set = "BL_HANGAR_6"
+    prerequisites = { "tech_bl_hangar_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_HANGAR_7"
+    power = -336
+    entity = "bomber_entity"
+    weapon_type = point_defence
+    projectile_gfx = "strike_craft_laser_3"
+    count = 8 regeneration_per_day = 0.5 launch_time = 2
+    damage = { min = 39 max = 87 }
+    cooldown = 2.3 range = 10 engagement_range = 125 accuracy = 1 tracking = 1
+    health = 63 armor = 24 shield = 121 evasion = 0.85
+    speed = 725 rotation_speed = 0.8 acceleration = 1
+    shield_penetration = 1 armor_damage = 1.5
+    ship_behavior = "fighters_behavior"
+    tags = { weapon_type_strike_craft }
+    ai_tags = { weapon_role_point_defense carrier }
+    resources = {
+        category = ship_components
+        cost = { alloys = 835  }
+        upkeep = { energy = 8.350 alloys = 0.835 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+strike_craft_component_template = {
+    key = "BL_LARGE_HANGAR_7"
+    size = large
+    icon = "GFX_ship_part_bl_hangar_7"
+    icon_frame = 1
+    component_set = "BL_HANGAR_7"
+    prerequisites = { "tech_bl_hangar_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_HANGAR_8"
+    power = -420
+    entity = "bomber_entity"
+    weapon_type = point_defence
+    projectile_gfx = "strike_craft_laser_3"
+    count = 8 regeneration_per_day = 0.5 launch_time = 2
+    damage = { min = 50 max = 113 }
+    cooldown = 2.3 range = 10 engagement_range = 125 accuracy = 1 tracking = 1
+    health = 82 armor = 31 shield = 157 evasion = 0.85
+    speed = 725 rotation_speed = 0.8 acceleration = 1
+    shield_penetration = 1 armor_damage = 1.5
+    ship_behavior = "fighters_behavior"
+    tags = { weapon_type_strike_craft }
+    ai_tags = { weapon_role_point_defense carrier }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1086  }
+        upkeep = { energy = 10.860 alloys = 1.086 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+strike_craft_component_template = {
+    key = "BL_LARGE_HANGAR_8"
+    size = large
+    icon = "GFX_ship_part_bl_hangar_8"
+    icon_frame = 1
+    component_set = "BL_HANGAR_8"
+    prerequisites = { "tech_bl_hangar_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_HANGAR_9"
+    power = -525
+    entity = "bomber_entity"
+    weapon_type = point_defence
+    projectile_gfx = "strike_craft_laser_3"
+    count = 8 regeneration_per_day = 0.5 launch_time = 2
+    damage = { min = 65 max = 147 }
+    cooldown = 2.3 range = 10 engagement_range = 125 accuracy = 1 tracking = 1
+    health = 106 armor = 41 shield = 204 evasion = 0.85
+    speed = 725 rotation_speed = 0.8 acceleration = 1
+    shield_penetration = 1 armor_damage = 1.5
+    ship_behavior = "fighters_behavior"
+    tags = { weapon_type_strike_craft }
+    ai_tags = { weapon_role_point_defense carrier }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1411  }
+        upkeep = { energy = 14.110 alloys = 1.411 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+strike_craft_component_template = {
+    key = "BL_LARGE_HANGAR_9"
+    size = large
+    icon = "GFX_ship_part_bl_hangar_9"
+    icon_frame = 1
+    component_set = "BL_HANGAR_9"
+    prerequisites = { "tech_bl_hangar_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_HANGAR_10"
+    power = -656
+    entity = "bomber_entity"
+    weapon_type = point_defence
+    projectile_gfx = "strike_craft_laser_3"
+    count = 8 regeneration_per_day = 0.5 launch_time = 2
+    damage = { min = 85 max = 191 }
+    cooldown = 2.3 range = 10 engagement_range = 125 accuracy = 1 tracking = 1
+    health = 138 armor = 53 shield = 265 evasion = 0.85
+    speed = 725 rotation_speed = 0.8 acceleration = 1
+    shield_penetration = 1 armor_damage = 1.5
+    ship_behavior = "fighters_behavior"
+    tags = { weapon_type_strike_craft }
+    ai_tags = { weapon_role_point_defense carrier }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1835  }
+        upkeep = { energy = 18.350 alloys = 1.835 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+strike_craft_component_template = {
+    key = "BL_LARGE_HANGAR_10"
+    size = large
+    icon = "GFX_ship_part_bl_hangar_10"
+    icon_frame = 1
+    component_set = "BL_HANGAR_10"
+    prerequisites = { "tech_bl_hangar_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -820
+    entity = "bomber_entity"
+    weapon_type = point_defence
+    projectile_gfx = "strike_craft_laser_3"
+    count = 8 regeneration_per_day = 0.5 launch_time = 2
+    damage = { min = 110 max = 248 }
+    cooldown = 2.3 range = 10 engagement_range = 125 accuracy = 1 tracking = 1
+    health = 179 armor = 69 shield = 345 evasion = 0.85
+    speed = 725 rotation_speed = 0.8 acceleration = 1
+    shield_penetration = 1 armor_damage = 1.5
+    ship_behavior = "fighters_behavior"
+    tags = { weapon_type_strike_craft }
+    ai_tags = { weapon_role_point_defense carrier }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2385  }
+        upkeep = { energy = 23.850 alloys = 2.385 }
+    }
+    ai_weight = { weight = 16 }
+}

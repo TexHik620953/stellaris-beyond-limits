@@ -1,0 +1,12 @@
+"""Create a portable archive without user settings, logs or local launcher paths."""
+from zipfile import ZipFile, ZIP_DEFLATED
+from scaffold import ROOT
+
+
+if __name__ == "__main__":
+    with ZipFile(ROOT / "Beyond-Limits.zip", "w", ZIP_DEFLATED) as archive:
+        for name in ("MODS.MD", "scaffold.py", "build.py", "monitor.py", "check.py", "artwork.py", "covers.py", "building_icons.py"):
+            archive.write(ROOT / name, name)
+        for path in sorted((ROOT / "mods").rglob("*")):
+            if path.is_file() and path.suffix in {".txt", ".mod", ".yml", ".gfx", ".shader", ".png", ".dds"}:
+                archive.write(path, path.relative_to(ROOT))

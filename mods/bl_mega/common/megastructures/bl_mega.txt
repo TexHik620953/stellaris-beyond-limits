@@ -1,0 +1,396 @@
+bl_dyson = {
+    entity = "dyson_sphere_phase_05_entity"
+    construction_entity = "dyson_sphere_part_4_entity"
+    portrait = "GFX_megastructure_dyson_sphere_background"
+    build_time = 3600
+    use_planet_resource = yes
+    upgrade_from = { dyson_sphere_5 dyson_sphere_restored }
+    prerequisites = { "tech_dyson_sphere" "tech_bl_mega_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 25000 unity = 10000 }
+        produces = { energy = 6000 }
+    }
+}
+
+bl_coordination_1 = {
+    entity = "strategic_coordination_center_stage_3_entity"
+    construction_entity = "strategic_coordination_center_stage_3_entity"
+    portrait = "GFX_megastructure_strategic_coordination_center_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3000
+    upgrade_from = { strategic_coordination_center_3 strategic_coordination_center_restored }
+    prerequisites = { "tech_strategic_coordination" "tech_bl_mega_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 20000 unity = 5000 }
+        upkeep = { energy = 120 }
+        
+    }
+    country_modifier = { country_naval_cap_add = 450 country_starbase_capacity_add = 8 starbase_defense_platform_capacity_add = 16 ship_speed_mult = 0.20 }
+    
+}
+
+bl_coordination_2 = {
+    entity = "strategic_coordination_center_stage_3_entity"
+    construction_entity = "strategic_coordination_center_stage_3_entity"
+    portrait = "GFX_megastructure_strategic_coordination_center_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3600
+    upgrade_from = { bl_coordination_1 }
+    prerequisites = { "tech_strategic_coordination" "tech_bl_mega_2" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 25000 unity = 10000 }
+        upkeep = { energy = 150 }
+        
+    }
+    country_modifier = { country_naval_cap_add = 600 country_starbase_capacity_add = 10 starbase_defense_platform_capacity_add = 20 ship_speed_mult = 0.25 }
+    
+}
+
+bl_coordination_3 = {
+    entity = "strategic_coordination_center_stage_3_entity"
+    construction_entity = "strategic_coordination_center_stage_3_entity"
+    portrait = "GFX_megastructure_strategic_coordination_center_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 4200
+    upgrade_from = { bl_coordination_2 }
+    prerequisites = { "tech_strategic_coordination" "tech_bl_mega_3" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 30000 unity = 15000 }
+        upkeep = { energy = 180 }
+        
+    }
+    country_modifier = { country_naval_cap_add = 750 country_starbase_capacity_add = 12 starbase_defense_platform_capacity_add = 24 ship_speed_mult = 0.30 }
+    
+}
+
+bl_art_1 = {
+    entity = "mega_art_institution_stage_3_entity"
+    construction_entity = "mega_art_institution_stage_3_entity"
+    portrait = "GFX_mega_art_installation_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3000
+    upgrade_from = { mega_art_installation_4 mega_art_installation_restored_2 }
+    prerequisites = { "tech_mega_art" "tech_bl_mega_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 20000 unity = 5000 }
+        upkeep = { energy = 120 }
+        produces = { unity = 600 }
+    }
+    country_modifier = { planet_amenities_mult = 0.25 planetary_ascension_cost_mult = -0.23 }
+    station_modifier = { ideological_push_mult = 0.4 }
+}
+
+bl_gallery_1 = {
+    potential = { has_ancrel = no }
+    entity = "mega_art_institution_stage_3_entity"
+    construction_entity = "mega_art_institution_stage_3_entity"
+    portrait = "GFX_mega_art_installation_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3000
+    upgrade_from = { mega_art_installation_3 mega_art_installation_restored }
+    prerequisites = { "tech_mega_art" "tech_bl_mega_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 20000 unity = 5000 }
+        upkeep = { energy = 120 }
+        produces = { unity = 600 }
+    }
+    country_modifier = { planet_amenities_mult = 0.25 planetary_ascension_cost_mult = -0.23 }
+    station_modifier = { ideological_push_mult = 0.4 }
+}
+
+bl_art_2 = {
+    entity = "mega_art_institution_stage_3_entity"
+    construction_entity = "mega_art_institution_stage_3_entity"
+    portrait = "GFX_mega_art_installation_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3600
+    upgrade_from = { bl_art_1 bl_gallery_1 }
+    prerequisites = { "tech_mega_art" "tech_bl_mega_2" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 25000 unity = 10000 }
+        upkeep = { energy = 150 }
+        produces = { unity = 800 }
+    }
+    country_modifier = { planet_amenities_mult = 0.30 planetary_ascension_cost_mult = -0.26 }
+    station_modifier = { ideological_push_mult = 0.4 }
+}
+
+bl_art_3 = {
+    entity = "mega_art_institution_stage_3_entity"
+    construction_entity = "mega_art_institution_stage_3_entity"
+    portrait = "GFX_mega_art_installation_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 4200
+    upgrade_from = { bl_art_2 }
+    prerequisites = { "tech_mega_art" "tech_bl_mega_3" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 30000 unity = 15000 }
+        upkeep = { energy = 180 }
+        produces = { unity = 1000 }
+    }
+    country_modifier = { planet_amenities_mult = 0.35 planetary_ascension_cost_mult = -0.29 }
+    station_modifier = { ideological_push_mult = 0.4 }
+}
+
+bl_assembly_1 = {
+    entity = "interstellar_assembly_stage_4_entity"
+    construction_entity = "interstellar_assembly_stage_4_entity"
+    portrait = "GFX_megastructure_interstellar_assembly_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3000
+    upgrade_from = { interstellar_assembly_4 interstellar_assembly_restored }
+    prerequisites = { "tech_interstellar_assembly" "tech_bl_mega_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 20000 unity = 5000 }
+        upkeep = { energy = 120 }
+        
+    }
+    country_modifier = { diplo_weight_mult = 0.55 empire_size_mult = -0.12 envoys_add = 3 }
+    station_modifier = { ideological_push_mult = 0.4 }
+}
+
+bl_assembly_2 = {
+    entity = "interstellar_assembly_stage_4_entity"
+    construction_entity = "interstellar_assembly_stage_4_entity"
+    portrait = "GFX_megastructure_interstellar_assembly_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3600
+    upgrade_from = { bl_assembly_1 }
+    prerequisites = { "tech_interstellar_assembly" "tech_bl_mega_2" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 25000 unity = 10000 }
+        upkeep = { energy = 150 }
+        
+    }
+    country_modifier = { diplo_weight_mult = 0.70 empire_size_mult = -0.14 envoys_add = 4 }
+    station_modifier = { ideological_push_mult = 0.4 }
+}
+
+bl_assembly_3 = {
+    entity = "interstellar_assembly_stage_4_entity"
+    construction_entity = "interstellar_assembly_stage_4_entity"
+    portrait = "GFX_megastructure_interstellar_assembly_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 4200
+    upgrade_from = { bl_assembly_2 }
+    prerequisites = { "tech_interstellar_assembly" "tech_bl_mega_3" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 30000 unity = 15000 }
+        upkeep = { energy = 180 }
+        
+    }
+    country_modifier = { diplo_weight_mult = 0.85 empire_size_mult = -0.16 envoys_add = 5 }
+    station_modifier = { ideological_push_mult = 0.4 }
+}
+
+bl_nexus_1 = {
+    entity = "thinktank_phase_03_entity"
+    construction_entity = "thinktank_phase_03_entity"
+    portrait = "GFX_megastructure_think_tank_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = 0 y = -20 }
+    build_time = 3000
+    upgrade_from = { think_tank_3 think_tank_4 think_tank_restored }
+    prerequisites = { "tech_science_nexus" "tech_bl_mega_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 20000 unity = 5000 }
+        upkeep = { energy = 120 }
+        produces = { engineering_research = 500 physics_research = 500 society_research = 500 }
+    }
+    country_modifier = { all_technology_research_speed = 0.20 }
+    station_modifier = { ideological_push_mult = 0.15 }
+}
+
+bl_nexus_2 = {
+    entity = "thinktank_phase_03_entity"
+    construction_entity = "thinktank_phase_03_entity"
+    portrait = "GFX_megastructure_think_tank_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = 0 y = -20 }
+    build_time = 3600
+    upgrade_from = { bl_nexus_1 }
+    prerequisites = { "tech_science_nexus" "tech_bl_mega_2" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 25000 unity = 10000 }
+        upkeep = { energy = 150 }
+        produces = { engineering_research = 650 physics_research = 650 society_research = 650 }
+    }
+    country_modifier = { all_technology_research_speed = 0.25 }
+    station_modifier = { ideological_push_mult = 0.15 }
+}
+
+bl_nexus_3 = {
+    entity = "thinktank_phase_03_entity"
+    construction_entity = "thinktank_phase_03_entity"
+    portrait = "GFX_megastructure_think_tank_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = 0 y = -20 }
+    build_time = 4200
+    upgrade_from = { bl_nexus_2 }
+    prerequisites = { "tech_science_nexus" "tech_bl_mega_3" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 30000 unity = 15000 }
+        upkeep = { energy = 180 }
+        produces = { engineering_research = 800 physics_research = 800 society_research = 800 }
+    }
+    country_modifier = { all_technology_research_speed = 0.30 }
+    station_modifier = { ideological_push_mult = 0.15 }
+}
+
+bl_matter_1 = {
+    entity = "matter_decompressor_stage_4_entity"
+    construction_entity = "matter_decompressor_stage_4_entity"
+    portrait = "GFX_megastructure_matter_decompressor_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -20 y = -20 }
+    build_time = 3000
+    upgrade_from = { matter_decompressor_4 matter_decompressor_restored }
+    prerequisites = { "tech_matter_decompressor" "tech_bl_mega_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 20000 unity = 5000 }
+        upkeep = { energy = 120 }
+        produces = { minerals = 3000 }
+    }
+    
+    
+}
+
+bl_matter_2 = {
+    entity = "matter_decompressor_stage_4_entity"
+    construction_entity = "matter_decompressor_stage_4_entity"
+    portrait = "GFX_megastructure_matter_decompressor_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -20 y = -20 }
+    build_time = 3600
+    upgrade_from = { bl_matter_1 }
+    prerequisites = { "tech_matter_decompressor" "tech_bl_mega_2" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 25000 unity = 10000 }
+        upkeep = { energy = 150 }
+        produces = { minerals = 4000 }
+    }
+    
+    
+}
+
+bl_matter_3 = {
+    entity = "matter_decompressor_stage_4_entity"
+    construction_entity = "matter_decompressor_stage_4_entity"
+    portrait = "GFX_megastructure_matter_decompressor_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -20 y = -20 }
+    build_time = 4200
+    upgrade_from = { bl_matter_2 }
+    prerequisites = { "tech_matter_decompressor" "tech_bl_mega_3" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 30000 unity = 15000 }
+        upkeep = { energy = 180 }
+        produces = { minerals = 5000 }
+    }
+    
+    
+}
+
+bl_yard_1 = {
+    entity = "mega_shipyard_01_stage_3_entity"
+    construction_entity = "mega_shipyard_01_stage_3_entity"
+    portrait = "GFX_megastructure_mega_shipyard_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3000
+    upgrade_from = { mega_shipyard_3 mega_shipyard_restored }
+    prerequisites = { "tech_mega_shipyard" "tech_bl_mega_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 20000 unity = 5000 }
+        upkeep = { energy = 120 }
+        
+    }
+    country_modifier = { starbase_shipyard_build_speed_mult = 1.25 }
+    station_modifier = { starbase_shipyard_capacity_add = 30 } ship_modifier = { ship_starting_experience_add = 125 }
+}
+
+bl_yard_2 = {
+    entity = "mega_shipyard_01_stage_3_entity"
+    construction_entity = "mega_shipyard_01_stage_3_entity"
+    portrait = "GFX_megastructure_mega_shipyard_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3600
+    upgrade_from = { bl_yard_1 }
+    prerequisites = { "tech_mega_shipyard" "tech_bl_mega_2" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 25000 unity = 10000 }
+        upkeep = { energy = 150 }
+        
+    }
+    country_modifier = { starbase_shipyard_build_speed_mult = 1.5 }
+    station_modifier = { starbase_shipyard_capacity_add = 40 } ship_modifier = { ship_starting_experience_add = 150 }
+}
+
+bl_yard_3 = {
+    entity = "mega_shipyard_01_stage_3_entity"
+    construction_entity = "mega_shipyard_01_stage_3_entity"
+    portrait = "GFX_megastructure_mega_shipyard_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 4200
+    upgrade_from = { bl_yard_2 }
+    prerequisites = { "tech_mega_shipyard" "tech_bl_mega_3" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 30000 unity = 15000 }
+        upkeep = { energy = 180 }
+        
+    }
+    country_modifier = { starbase_shipyard_build_speed_mult = 1.75 }
+    station_modifier = { starbase_shipyard_capacity_add = 50 } ship_modifier = { ship_starting_experience_add = 175 }
+}

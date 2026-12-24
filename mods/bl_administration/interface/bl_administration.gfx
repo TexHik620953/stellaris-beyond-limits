@@ -1,0 +1,9 @@
+spriteTypes = {
+    spriteType = { name = "GFX_bl_hub_0_build_icon" texturefile = "gfx/interface/icons/technologies/tech_interstellar_assembly.dds" }
+    spriteType = { name = "GFX_bl_hub_0_outliner_icon" texturefile = "gfx/interface/icons/megastructures/interstellar_assembly.dds" }
+    spriteType = { name = "GFX_bl_hub_1_outliner_icon" texturefile = "gfx/interface/icons/megastructures/interstellar_assembly.dds" }
+    spriteType = { name = "GFX_bl_hub_2_outliner_icon" texturefile = "gfx/interface/icons/megastructures/interstellar_assembly.dds" }
+    spriteType = { name = "GFX_bl_hub_3_outliner_icon" texturefile = "gfx/interface/icons/megastructures/interstellar_assembly.dds" }
+    spriteType = { name = "GFX_bl_hub_4_outliner_icon" texturefile = "gfx/interface/icons/megastructures/interstellar_assembly.dds" }
+    spriteType = { name = "GFX_bl_hub_5_outliner_icon" texturefile = "gfx/interface/icons/megastructures/interstellar_assembly.dds" }
+}

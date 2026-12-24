@@ -1,0 +1,59 @@
+component_set = { key = "BL_PSISHIELD_1" icon = "GFX_ship_part_bl_psishield_1" icon_frame = 1 }
+
+component_set = { key = "BL_PSISHIELD_2" icon = "GFX_ship_part_bl_psishield_2" icon_frame = 1 }
+
+component_set = { key = "BL_PSISHIELD_3" icon = "GFX_ship_part_bl_psishield_3" icon_frame = 1 }
+
+component_set = { key = "BL_PSISHIELD_4" icon = "GFX_ship_part_bl_psishield_4" icon_frame = 1 }
+
+component_set = { key = "BL_PSISHIELD_5" icon = "GFX_ship_part_bl_psishield_5" icon_frame = 1 }
+
+component_set = { key = "BL_PSISHIELD_6" icon = "GFX_ship_part_bl_psishield_6" icon_frame = 1 }
+
+component_set = { key = "BL_PSISHIELD_7" icon = "GFX_ship_part_bl_psishield_7" icon_frame = 1 }
+
+component_set = { key = "BL_PSISHIELD_8" icon = "GFX_ship_part_bl_psishield_8" icon_frame = 1 }
+
+component_set = { key = "BL_PSISHIELD_9" icon = "GFX_ship_part_bl_psishield_9" icon_frame = 1 }
+
+component_set = { key = "BL_PSISHIELD_10" icon = "GFX_ship_part_bl_psishield_10" icon_frame = 1 }
+
+component_set = { key = "BL_ARMOR_1" icon = "GFX_ship_part_bl_armor_1" icon_frame = 1 }
+
+component_set = { key = "BL_ARMOR_2" icon = "GFX_ship_part_bl_armor_2" icon_frame = 1 }
+
+component_set = { key = "BL_ARMOR_3" icon = "GFX_ship_part_bl_armor_3" icon_frame = 1 }
+
+component_set = { key = "BL_ARMOR_4" icon = "GFX_ship_part_bl_armor_4" icon_frame = 1 }
+
+component_set = { key = "BL_ARMOR_5" icon = "GFX_ship_part_bl_armor_5" icon_frame = 1 }
+
+component_set = { key = "BL_ARMOR_6" icon = "GFX_ship_part_bl_armor_6" icon_frame = 1 }
+
+component_set = { key = "BL_ARMOR_7" icon = "GFX_ship_part_bl_armor_7" icon_frame = 1 }
+
+component_set = { key = "BL_ARMOR_8" icon = "GFX_ship_part_bl_armor_8" icon_frame = 1 }
+
+component_set = { key = "BL_ARMOR_9" icon = "GFX_ship_part_bl_armor_9" icon_frame = 1 }
+
+component_set = { key = "BL_ARMOR_10" icon = "GFX_ship_part_bl_armor_10" icon_frame = 1 }
+
+component_set = { key = "BL_SHIELD_1" icon = "GFX_ship_part_bl_shield_1" icon_frame = 1 }
+
+component_set = { key = "BL_SHIELD_2" icon = "GFX_ship_part_bl_shield_2" icon_frame = 1 }
+
+component_set = { key = "BL_SHIELD_3" icon = "GFX_ship_part_bl_shield_3" icon_frame = 1 }
+
+component_set = { key = "BL_SHIELD_4" icon = "GFX_ship_part_bl_shield_4" icon_frame = 1 }
+
+component_set = { key = "BL_SHIELD_5" icon = "GFX_ship_part_bl_shield_5" icon_frame = 1 }
+
+component_set = { key = "BL_SHIELD_6" icon = "GFX_ship_part_bl_shield_6" icon_frame = 1 }
+
+component_set = { key = "BL_SHIELD_7" icon = "GFX_ship_part_bl_shield_7" icon_frame = 1 }
+
+component_set = { key = "BL_SHIELD_8" icon = "GFX_ship_part_bl_shield_8" icon_frame = 1 }
+
+component_set = { key = "BL_SHIELD_9" icon = "GFX_ship_part_bl_shield_9" icon_frame = 1 }
+
+component_set = { key = "BL_SHIELD_10" icon = "GFX_ship_part_bl_shield_10" icon_frame = 1 }

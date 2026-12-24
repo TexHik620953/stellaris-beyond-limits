@@ -1,0 +1,219 @@
+component_set = { key = "BL_ARC_1" icon = "GFX_ship_part_bl_arc_1" icon_frame = 1 }
+
+component_set = { key = "BL_ARC_2" icon = "GFX_ship_part_bl_arc_2" icon_frame = 1 }
+
+component_set = { key = "BL_ARC_3" icon = "GFX_ship_part_bl_arc_3" icon_frame = 1 }
+
+component_set = { key = "BL_ARC_4" icon = "GFX_ship_part_bl_arc_4" icon_frame = 1 }
+
+component_set = { key = "BL_ARC_5" icon = "GFX_ship_part_bl_arc_5" icon_frame = 1 }
+
+component_set = { key = "BL_ARC_6" icon = "GFX_ship_part_bl_arc_6" icon_frame = 1 }
+
+component_set = { key = "BL_ARC_7" icon = "GFX_ship_part_bl_arc_7" icon_frame = 1 }
+
+component_set = { key = "BL_ARC_8" icon = "GFX_ship_part_bl_arc_8" icon_frame = 1 }
+
+component_set = { key = "BL_ARC_9" icon = "GFX_ship_part_bl_arc_9" icon_frame = 1 }
+
+component_set = { key = "BL_ARC_10" icon = "GFX_ship_part_bl_arc_10" icon_frame = 1 }
+
+component_set = { key = "BL_PSIARC_1" icon = "GFX_ship_part_bl_psiarc_1" icon_frame = 1 }
+
+component_set = { key = "BL_PSIARC_2" icon = "GFX_ship_part_bl_psiarc_2" icon_frame = 1 }
+
+component_set = { key = "BL_PSIARC_3" icon = "GFX_ship_part_bl_psiarc_3" icon_frame = 1 }
+
+component_set = { key = "BL_PSIARC_4" icon = "GFX_ship_part_bl_psiarc_4" icon_frame = 1 }
+
+component_set = { key = "BL_PSIARC_5" icon = "GFX_ship_part_bl_psiarc_5" icon_frame = 1 }
+
+component_set = { key = "BL_PSIARC_6" icon = "GFX_ship_part_bl_psiarc_6" icon_frame = 1 }
+
+component_set = { key = "BL_PSIARC_7" icon = "GFX_ship_part_bl_psiarc_7" icon_frame = 1 }
+
+component_set = { key = "BL_PSIARC_8" icon = "GFX_ship_part_bl_psiarc_8" icon_frame = 1 }
+
+component_set = { key = "BL_PSIARC_9" icon = "GFX_ship_part_bl_psiarc_9" icon_frame = 1 }
+
+component_set = { key = "BL_PSIARC_10" icon = "GFX_ship_part_bl_psiarc_10" icon_frame = 1 }
+
+component_set = { key = "BL_PSITORP_1" icon = "GFX_ship_part_bl_psitorp_1" icon_frame = 1 }
+
+component_set = { key = "BL_PSITORP_2" icon = "GFX_ship_part_bl_psitorp_2" icon_frame = 1 }
+
+component_set = { key = "BL_PSITORP_3" icon = "GFX_ship_part_bl_psitorp_3" icon_frame = 1 }
+
+component_set = { key = "BL_PSITORP_4" icon = "GFX_ship_part_bl_psitorp_4" icon_frame = 1 }
+
+component_set = { key = "BL_PSITORP_5" icon = "GFX_ship_part_bl_psitorp_5" icon_frame = 1 }
+
+component_set = { key = "BL_PSITORP_6" icon = "GFX_ship_part_bl_psitorp_6" icon_frame = 1 }
+
+component_set = { key = "BL_PSITORP_7" icon = "GFX_ship_part_bl_psitorp_7" icon_frame = 1 }
+
+component_set = { key = "BL_PSITORP_8" icon = "GFX_ship_part_bl_psitorp_8" icon_frame = 1 }
+
+component_set = { key = "BL_PSITORP_9" icon = "GFX_ship_part_bl_psitorp_9" icon_frame = 1 }
+
+component_set = { key = "BL_PSITORP_10" icon = "GFX_ship_part_bl_psitorp_10" icon_frame = 1 }
+
+component_set = { key = "BL_LASER_1" icon = "GFX_ship_part_bl_laser_1" icon_frame = 1 }
+
+component_set = { key = "BL_LASER_2" icon = "GFX_ship_part_bl_laser_2" icon_frame = 1 }
+
+component_set = { key = "BL_LASER_3" icon = "GFX_ship_part_bl_laser_3" icon_frame = 1 }
+
+component_set = { key = "BL_LASER_4" icon = "GFX_ship_part_bl_laser_4" icon_frame = 1 }
+
+component_set = { key = "BL_LASER_5" icon = "GFX_ship_part_bl_laser_5" icon_frame = 1 }
+
+component_set = { key = "BL_LASER_6" icon = "GFX_ship_part_bl_laser_6" icon_frame = 1 }
+
+component_set = { key = "BL_LASER_7" icon = "GFX_ship_part_bl_laser_7" icon_frame = 1 }
+
+component_set = { key = "BL_LASER_8" icon = "GFX_ship_part_bl_laser_8" icon_frame = 1 }
+
+component_set = { key = "BL_LASER_9" icon = "GFX_ship_part_bl_laser_9" icon_frame = 1 }
+
+component_set = { key = "BL_LASER_10" icon = "GFX_ship_part_bl_laser_10" icon_frame = 1 }
+
+component_set = { key = "BL_GAUSS_1" icon = "GFX_ship_part_bl_gauss_1" icon_frame = 1 }
+
+component_set = { key = "BL_GAUSS_2" icon = "GFX_ship_part_bl_gauss_2" icon_frame = 1 }
+
+component_set = { key = "BL_GAUSS_3" icon = "GFX_ship_part_bl_gauss_3" icon_frame = 1 }
+
+component_set = { key = "BL_GAUSS_4" icon = "GFX_ship_part_bl_gauss_4" icon_frame = 1 }
+
+component_set = { key = "BL_GAUSS_5" icon = "GFX_ship_part_bl_gauss_5" icon_frame = 1 }
+
+component_set = { key = "BL_GAUSS_6" icon = "GFX_ship_part_bl_gauss_6" icon_frame = 1 }
+
+component_set = { key = "BL_GAUSS_7" icon = "GFX_ship_part_bl_gauss_7" icon_frame = 1 }
+
+component_set = { key = "BL_GAUSS_8" icon = "GFX_ship_part_bl_gauss_8" icon_frame = 1 }
+
+component_set = { key = "BL_GAUSS_9" icon = "GFX_ship_part_bl_gauss_9" icon_frame = 1 }
+
+component_set = { key = "BL_GAUSS_10" icon = "GFX_ship_part_bl_gauss_10" icon_frame = 1 }
+
+component_set = { key = "BL_LANCE_1" icon = "GFX_ship_part_bl_lance_1" icon_frame = 1 }
+
+component_set = { key = "BL_LANCE_2" icon = "GFX_ship_part_bl_lance_2" icon_frame = 1 }
+
+component_set = { key = "BL_LANCE_3" icon = "GFX_ship_part_bl_lance_3" icon_frame = 1 }
+
+component_set = { key = "BL_LANCE_4" icon = "GFX_ship_part_bl_lance_4" icon_frame = 1 }
+
+component_set = { key = "BL_LANCE_5" icon = "GFX_ship_part_bl_lance_5" icon_frame = 1 }
+
+component_set = { key = "BL_LANCE_6" icon = "GFX_ship_part_bl_lance_6" icon_frame = 1 }
+
+component_set = { key = "BL_LANCE_7" icon = "GFX_ship_part_bl_lance_7" icon_frame = 1 }
+
+component_set = { key = "BL_LANCE_8" icon = "GFX_ship_part_bl_lance_8" icon_frame = 1 }
+
+component_set = { key = "BL_LANCE_9" icon = "GFX_ship_part_bl_lance_9" icon_frame = 1 }
+
+component_set = { key = "BL_LANCE_10" icon = "GFX_ship_part_bl_lance_10" icon_frame = 1 }
+
+component_set = { key = "BL_ARTILLERY_1" icon = "GFX_ship_part_bl_artillery_1" icon_frame = 1 }
+
+component_set = { key = "BL_ARTILLERY_2" icon = "GFX_ship_part_bl_artillery_2" icon_frame = 1 }
+
+component_set = { key = "BL_ARTILLERY_3" icon = "GFX_ship_part_bl_artillery_3" icon_frame = 1 }
+
+component_set = { key = "BL_ARTILLERY_4" icon = "GFX_ship_part_bl_artillery_4" icon_frame = 1 }
+
+component_set = { key = "BL_ARTILLERY_5" icon = "GFX_ship_part_bl_artillery_5" icon_frame = 1 }
+
+component_set = { key = "BL_ARTILLERY_6" icon = "GFX_ship_part_bl_artillery_6" icon_frame = 1 }
+
+component_set = { key = "BL_ARTILLERY_7" icon = "GFX_ship_part_bl_artillery_7" icon_frame = 1 }
+
+component_set = { key = "BL_ARTILLERY_8" icon = "GFX_ship_part_bl_artillery_8" icon_frame = 1 }
+
+component_set = { key = "BL_ARTILLERY_9" icon = "GFX_ship_part_bl_artillery_9" icon_frame = 1 }
+
+component_set = { key = "BL_ARTILLERY_10" icon = "GFX_ship_part_bl_artillery_10" icon_frame = 1 }
+
+component_set = { key = "BL_MISSILE_1" icon = "GFX_ship_part_bl_missile_1" icon_frame = 1 }
+
+component_set = { key = "BL_MISSILE_2" icon = "GFX_ship_part_bl_missile_2" icon_frame = 1 }
+
+component_set = { key = "BL_MISSILE_3" icon = "GFX_ship_part_bl_missile_3" icon_frame = 1 }
+
+component_set = { key = "BL_MISSILE_4" icon = "GFX_ship_part_bl_missile_4" icon_frame = 1 }
+
+component_set = { key = "BL_MISSILE_5" icon = "GFX_ship_part_bl_missile_5" icon_frame = 1 }
+
+component_set = { key = "BL_MISSILE_6" icon = "GFX_ship_part_bl_missile_6" icon_frame = 1 }
+
+component_set = { key = "BL_MISSILE_7" icon = "GFX_ship_part_bl_missile_7" icon_frame = 1 }
+
+component_set = { key = "BL_MISSILE_8" icon = "GFX_ship_part_bl_missile_8" icon_frame = 1 }
+
+component_set = { key = "BL_MISSILE_9" icon = "GFX_ship_part_bl_missile_9" icon_frame = 1 }
+
+component_set = { key = "BL_MISSILE_10" icon = "GFX_ship_part_bl_missile_10" icon_frame = 1 }
+
+component_set = { key = "BL_TORPEDO_1" icon = "GFX_ship_part_bl_torpedo_1" icon_frame = 1 }
+
+component_set = { key = "BL_TORPEDO_2" icon = "GFX_ship_part_bl_torpedo_2" icon_frame = 1 }
+
+component_set = { key = "BL_TORPEDO_3" icon = "GFX_ship_part_bl_torpedo_3" icon_frame = 1 }
+
+component_set = { key = "BL_TORPEDO_4" icon = "GFX_ship_part_bl_torpedo_4" icon_frame = 1 }
+
+component_set = { key = "BL_TORPEDO_5" icon = "GFX_ship_part_bl_torpedo_5" icon_frame = 1 }
+
+component_set = { key = "BL_TORPEDO_6" icon = "GFX_ship_part_bl_torpedo_6" icon_frame = 1 }
+
+component_set = { key = "BL_TORPEDO_7" icon = "GFX_ship_part_bl_torpedo_7" icon_frame = 1 }
+
+component_set = { key = "BL_TORPEDO_8" icon = "GFX_ship_part_bl_torpedo_8" icon_frame = 1 }
+
+component_set = { key = "BL_TORPEDO_9" icon = "GFX_ship_part_bl_torpedo_9" icon_frame = 1 }
+
+component_set = { key = "BL_TORPEDO_10" icon = "GFX_ship_part_bl_torpedo_10" icon_frame = 1 }
+
+component_set = { key = "BL_PD_1" icon = "GFX_ship_part_bl_pd_1" icon_frame = 1 }
+
+component_set = { key = "BL_PD_2" icon = "GFX_ship_part_bl_pd_2" icon_frame = 1 }
+
+component_set = { key = "BL_PD_3" icon = "GFX_ship_part_bl_pd_3" icon_frame = 1 }
+
+component_set = { key = "BL_PD_4" icon = "GFX_ship_part_bl_pd_4" icon_frame = 1 }
+
+component_set = { key = "BL_PD_5" icon = "GFX_ship_part_bl_pd_5" icon_frame = 1 }
+
+component_set = { key = "BL_PD_6" icon = "GFX_ship_part_bl_pd_6" icon_frame = 1 }
+
+component_set = { key = "BL_PD_7" icon = "GFX_ship_part_bl_pd_7" icon_frame = 1 }
+
+component_set = { key = "BL_PD_8" icon = "GFX_ship_part_bl_pd_8" icon_frame = 1 }
+
+component_set = { key = "BL_PD_9" icon = "GFX_ship_part_bl_pd_9" icon_frame = 1 }
+
+component_set = { key = "BL_PD_10" icon = "GFX_ship_part_bl_pd_10" icon_frame = 1 }
+
+component_set = { key = "BL_HANGAR_1" icon = "GFX_ship_part_bl_hangar_1" icon_frame = 1 }
+
+component_set = { key = "BL_HANGAR_2" icon = "GFX_ship_part_bl_hangar_2" icon_frame = 1 }
+
+component_set = { key = "BL_HANGAR_3" icon = "GFX_ship_part_bl_hangar_3" icon_frame = 1 }
+
+component_set = { key = "BL_HANGAR_4" icon = "GFX_ship_part_bl_hangar_4" icon_frame = 1 }
+
+component_set = { key = "BL_HANGAR_5" icon = "GFX_ship_part_bl_hangar_5" icon_frame = 1 }
+
+component_set = { key = "BL_HANGAR_6" icon = "GFX_ship_part_bl_hangar_6" icon_frame = 1 }
+
+component_set = { key = "BL_HANGAR_7" icon = "GFX_ship_part_bl_hangar_7" icon_frame = 1 }
+
+component_set = { key = "BL_HANGAR_8" icon = "GFX_ship_part_bl_hangar_8" icon_frame = 1 }
+
+component_set = { key = "BL_HANGAR_9" icon = "GFX_ship_part_bl_hangar_9" icon_frame = 1 }
+
+component_set = { key = "BL_HANGAR_10" icon = "GFX_ship_part_bl_hangar_10" icon_frame = 1 }

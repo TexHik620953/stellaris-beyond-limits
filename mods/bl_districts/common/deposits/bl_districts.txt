@@ -1,0 +1,23 @@
+d_bl_districts_space_1 = {
+    is_for_colonizable = yes
+    category = deposit_cat_rare
+    icon = d_geothermal_vent
+    planet_modifier = { planet_max_districts_add = 2 }
+    potential = { always = no }
+}
+
+d_bl_districts_space_2 = {
+    is_for_colonizable = yes
+    category = deposit_cat_rare
+    icon = d_geothermal_vent
+    planet_modifier = { planet_max_districts_add = 4 }
+    potential = { always = no }
+}
+
+d_bl_districts_space_3 = {
+    is_for_colonizable = yes
+    category = deposit_cat_rare
+    icon = d_geothermal_vent
+    planet_modifier = { planet_max_districts_add = 6 }
+    potential = { always = no }
+}

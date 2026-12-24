@@ -1,0 +1,179 @@
+tech_bl_mega_1 = {
+    icon = tech_mega_engineering
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_mega_engineering" }
+    potential = {
+        NOT = { has_global_flag = bl_off_mega }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_mega_2 = {
+    icon = tech_mega_engineering
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_mega_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_mega }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_mega_3 = {
+    icon = tech_mega_engineering
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_mega_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_mega }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_mega_4 = {
+    icon = tech_mega_engineering
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_mega_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_mega }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_mega_5 = {
+    icon = tech_mega_engineering
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_mega_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_mega }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_mega_6 = {
+    icon = tech_mega_engineering
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_mega_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_mega }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_mega_7 = {
+    icon = tech_mega_engineering
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_mega_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_mega }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_mega_8 = {
+    icon = tech_mega_engineering
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_mega_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_mega }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_mega_9 = {
+    icon = tech_mega_engineering
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_mega_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_mega }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_mega_10 = {
+    icon = tech_mega_engineering
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_mega_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_mega }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
+    ai_weight = { factor = 1 }
+}

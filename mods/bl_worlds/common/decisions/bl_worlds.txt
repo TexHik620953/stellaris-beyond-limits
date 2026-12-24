@@ -1,0 +1,219 @@
+decision_bl_expand_1 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_1 }
+        NOT = { has_global_flag = bl_off_worlds }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes }
+    }
+    allow = { OR = {
+            planet_size <= 49
+            AND = { NOT = { has_global_flag = bl_small } planet_size <= 79 }
+        } }
+    resources = { category = decisions cost = { trigger = { planet_size < 30 NOT = { has_global_flag = bl_discount } } minerals = 10000 }
+        cost = { trigger = { planet_size < 30 has_global_flag = bl_discount } minerals = 5000 }
+        cost = { trigger = { planet_size >= 30 planet_size < 50 NOT = { has_global_flag = bl_discount } } minerals = 20000 }
+        cost = { trigger = { planet_size >= 30 planet_size < 50 has_global_flag = bl_discount } minerals = 10000 }
+        cost = { trigger = { planet_size >= 50 NOT = { has_global_flag = bl_discount } } minerals = 30000 }
+        cost = { trigger = { planet_size >= 50 has_global_flag = bl_discount } minerals = 15000 } }
+    effect = { change_planet_size = 1 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_ring_1 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_1 }
+        NOT = { has_global_flag = bl_off_worlds }
+        planet_is_ring_world_equivalent = yes
+    }
+    allow = { planet_size <= 19 }
+    resources = { category = decisions cost = { alloys = 10000 } }
+    effect = { change_planet_size = 1 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_expand_2 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_2 }
+        NOT = { has_global_flag = bl_off_worlds }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes }
+    }
+    allow = { OR = {
+            planet_size <= 48
+            AND = { NOT = { has_global_flag = bl_small } planet_size <= 78 }
+        } }
+    resources = { category = decisions cost = { trigger = { planet_size < 30 NOT = { has_global_flag = bl_discount } } alloys = 10000 }
+        cost = { trigger = { planet_size < 30 has_global_flag = bl_discount } alloys = 5000 }
+        cost = { trigger = { planet_size >= 30 planet_size < 50 NOT = { has_global_flag = bl_discount } } alloys = 20000 }
+        cost = { trigger = { planet_size >= 30 planet_size < 50 has_global_flag = bl_discount } alloys = 10000 }
+        cost = { trigger = { planet_size >= 50 NOT = { has_global_flag = bl_discount } } alloys = 30000 }
+        cost = { trigger = { planet_size >= 50 has_global_flag = bl_discount } alloys = 15000 } }
+    effect = { change_planet_size = 2 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_ring_2 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_2 }
+        NOT = { has_global_flag = bl_off_worlds }
+        planet_is_ring_world_equivalent = yes
+    }
+    allow = { planet_size <= 18 }
+    resources = { category = decisions cost = { alloys = 20000 } }
+    effect = { change_planet_size = 2 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_expand_5 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_3 }
+        NOT = { has_global_flag = bl_off_worlds }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes }
+    }
+    allow = { OR = {
+            planet_size <= 45
+            AND = { NOT = { has_global_flag = bl_small } planet_size <= 75 }
+        } }
+    resources = { category = decisions cost = { trigger = { planet_size < 30 NOT = { has_global_flag = bl_discount } } alloys = 30000 }
+        cost = { trigger = { planet_size < 30 has_global_flag = bl_discount } alloys = 15000 }
+        cost = { trigger = { planet_size >= 30 planet_size < 50 NOT = { has_global_flag = bl_discount } } alloys = 60000 }
+        cost = { trigger = { planet_size >= 30 planet_size < 50 has_global_flag = bl_discount } alloys = 30000 }
+        cost = { trigger = { planet_size >= 50 NOT = { has_global_flag = bl_discount } } alloys = 90000 }
+        cost = { trigger = { planet_size >= 50 has_global_flag = bl_discount } alloys = 45000 } }
+    effect = { change_planet_size = 5 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_ring_5 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_3 }
+        NOT = { has_global_flag = bl_off_worlds }
+        planet_is_ring_world_equivalent = yes
+    }
+    allow = { planet_size <= 15 }
+    resources = { category = decisions cost = { alloys = 50000 } }
+    effect = { change_planet_size = 5 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_expand_10 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_4 }
+        NOT = { has_global_flag = bl_off_worlds }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes }
+    }
+    allow = { OR = {
+            planet_size <= 40
+            AND = { NOT = { has_global_flag = bl_small } planet_size <= 70 }
+        } }
+    resources = { category = decisions cost = { trigger = { planet_size < 30 NOT = { has_global_flag = bl_discount } } alloys = 75000 }
+        cost = { trigger = { planet_size < 30 has_global_flag = bl_discount } alloys = 37500 }
+        cost = { trigger = { planet_size >= 30 planet_size < 50 NOT = { has_global_flag = bl_discount } } alloys = 150000 }
+        cost = { trigger = { planet_size >= 30 planet_size < 50 has_global_flag = bl_discount } alloys = 75000 }
+        cost = { trigger = { planet_size >= 50 NOT = { has_global_flag = bl_discount } } alloys = 225000 }
+        cost = { trigger = { planet_size >= 50 has_global_flag = bl_discount } alloys = 112500 } }
+    effect = { change_planet_size = 10 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_ring_10 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_4 }
+        NOT = { has_global_flag = bl_off_worlds }
+        planet_is_ring_world_equivalent = yes
+    }
+    allow = { planet_size <= 10 }
+    resources = { category = decisions cost = { alloys = 100000 } }
+    effect = { change_planet_size = 10 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_expand_25 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_5 }
+        NOT = { has_global_flag = bl_off_worlds }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes }
+    }
+    allow = { OR = {
+            planet_size <= 25
+            AND = { NOT = { has_global_flag = bl_small } planet_size <= 55 }
+        } }
+    resources = { category = decisions cost = { trigger = { planet_size < 30 NOT = { has_global_flag = bl_discount } } alloys = 250000 }
+        cost = { trigger = { planet_size < 30 has_global_flag = bl_discount } alloys = 125000 }
+        cost = { trigger = { planet_size >= 30 planet_size < 50 NOT = { has_global_flag = bl_discount } } alloys = 500000 }
+        cost = { trigger = { planet_size >= 30 planet_size < 50 has_global_flag = bl_discount } alloys = 250000 }
+        cost = { trigger = { planet_size >= 50 NOT = { has_global_flag = bl_discount } } alloys = 750000 }
+        cost = { trigger = { planet_size >= 50 has_global_flag = bl_discount } alloys = 375000 } }
+    effect = { change_planet_size = 25 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_worlds_space_1 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_1 }
+        NOT = { has_global_flag = bl_off_worlds }
+        planet_is_habitat_equivalent = yes NOR = { has_deposit = d_bl_worlds_space_1 has_deposit = d_bl_worlds_space_2 has_deposit = d_bl_worlds_space_3 }
+    }
+    allow = { always = yes }
+    resources = { category = decisions cost = { alloys = 5000 } }
+    effect = {  add_deposit = d_bl_worlds_space_1 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_worlds_space_2 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_2 }
+        NOT = { has_global_flag = bl_off_worlds }
+        planet_is_habitat_equivalent = yes has_deposit = d_bl_worlds_space_1
+    }
+    allow = { always = yes }
+    resources = { category = decisions cost = { alloys = 10000 } }
+    effect = { remove_deposit = d_bl_worlds_space_1 add_deposit = d_bl_worlds_space_2 }
+    ai_weight = { weight = 0 }
+}
+
+decision_bl_worlds_space_3 = {
+    owned_planets_only = yes
+    icon = decision_resources
+    potential = {
+        is_colony = yes
+        owner = { is_ai = no has_technology = tech_bl_worlds_3 }
+        NOT = { has_global_flag = bl_off_worlds }
+        planet_is_habitat_equivalent = yes has_deposit = d_bl_worlds_space_2
+    }
+    allow = { always = yes }
+    resources = { category = decisions cost = { alloys = 15000 } }
+    effect = { remove_deposit = d_bl_worlds_space_2 add_deposit = d_bl_worlds_space_3 }
+    ai_weight = { weight = 0 }
+}

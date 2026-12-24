@@ -1,0 +1,53 @@
+tech_bl_unity_1 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+    levels = -1 cost_per_level = 15000
+    prerequisites = { "tech_galactic_administration" }
+    potential = {
+        NOT = { has_global_flag = bl_off_research }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    modifier = { planet_jobs_unity_produces_mult = 0.05 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_energy_1 = {
+    icon = tech_zero_point_power
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 60000
+    weight = 25
+    levels = -1 cost_per_level = 15000
+    prerequisites = { "tech_zero_point_power" }
+    potential = {
+        NOT = { has_global_flag = bl_off_research }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    modifier = { planet_jobs_energy_produces_mult = 0.05 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_alloys_1 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 60000
+    weight = 25
+    levels = -1 cost_per_level = 15000
+    prerequisites = { "tech_alloys_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_research }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    modifier = { planet_jobs_alloys_produces_mult = 0.05 }
+    ai_weight = { factor = 1 }
+}

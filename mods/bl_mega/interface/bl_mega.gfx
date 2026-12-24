@@ -1,0 +1,22 @@
+spriteTypes = {
+    spriteType = { name = "GFX_bl_dyson_outliner_icon" texturefile = "gfx/interface/icons/megastructures/dyson_sphere.dds" }
+    spriteType = { name = "GFX_bl_coordination_1_outliner_icon" texturefile = "gfx/interface/icons/megastructures/strategic_coordination_center.dds" }
+    spriteType = { name = "GFX_bl_coordination_2_outliner_icon" texturefile = "gfx/interface/icons/megastructures/strategic_coordination_center.dds" }
+    spriteType = { name = "GFX_bl_coordination_3_outliner_icon" texturefile = "gfx/interface/icons/megastructures/strategic_coordination_center.dds" }
+    spriteType = { name = "GFX_bl_art_1_outliner_icon" texturefile = "gfx/interface/icons/megastructures/mega_art_installation.dds" }
+    spriteType = { name = "GFX_bl_gallery_1_outliner_icon" texturefile = "gfx/interface/icons/megastructures/mega_art_installation.dds" }
+    spriteType = { name = "GFX_bl_art_2_outliner_icon" texturefile = "gfx/interface/icons/megastructures/mega_art_installation.dds" }
+    spriteType = { name = "GFX_bl_art_3_outliner_icon" texturefile = "gfx/interface/icons/megastructures/mega_art_installation.dds" }
+    spriteType = { name = "GFX_bl_assembly_1_outliner_icon" texturefile = "gfx/interface/icons/megastructures/interstellar_assembly.dds" }
+    spriteType = { name = "GFX_bl_assembly_2_outliner_icon" texturefile = "gfx/interface/icons/megastructures/interstellar_assembly.dds" }
+    spriteType = { name = "GFX_bl_assembly_3_outliner_icon" texturefile = "gfx/interface/icons/megastructures/interstellar_assembly.dds" }
+    spriteType = { name = "GFX_bl_nexus_1_outliner_icon" texturefile = "gfx/interface/icons/megastructures/think_tank.dds" }
+    spriteType = { name = "GFX_bl_nexus_2_outliner_icon" texturefile = "gfx/interface/icons/megastructures/think_tank.dds" }
+    spriteType = { name = "GFX_bl_nexus_3_outliner_icon" texturefile = "gfx/interface/icons/megastructures/think_tank.dds" }
+    spriteType = { name = "GFX_bl_matter_1_outliner_icon" texturefile = "gfx/interface/icons/megastructures/matter_decompressor.dds" }
+    spriteType = { name = "GFX_bl_matter_2_outliner_icon" texturefile = "gfx/interface/icons/megastructures/matter_decompressor.dds" }
+    spriteType = { name = "GFX_bl_matter_3_outliner_icon" texturefile = "gfx/interface/icons/megastructures/matter_decompressor.dds" }
+    spriteType = { name = "GFX_bl_yard_1_outliner_icon" texturefile = "gfx/interface/icons/megastructures/mega_shipyard.dds" }
+    spriteType = { name = "GFX_bl_yard_2_outliner_icon" texturefile = "gfx/interface/icons/megastructures/mega_shipyard.dds" }
+    spriteType = { name = "GFX_bl_yard_3_outliner_icon" texturefile = "gfx/interface/icons/megastructures/mega_shipyard.dds" }
+}

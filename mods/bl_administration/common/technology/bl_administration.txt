@@ -1,0 +1,71 @@
+tech_bl_sectors_1 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+    levels = 10 cost_per_level = 15000
+    prerequisites = { "tech_galactic_administration" }
+    potential = {
+        NOT = { has_global_flag = bl_off_administration }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    modifier = { empire_size_colonies_mult = -0.02 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_records_1 = {
+    icon = tech_administrative_ai
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 60000
+    weight = 25
+    levels = 10 cost_per_level = 15000
+    prerequisites = { "tech_administrative_ai" }
+    potential = {
+        NOT = { has_global_flag = bl_off_administration }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    modifier = { empire_size_pops_mult = -0.02 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_logistics_1 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 60000
+    weight = 25
+    levels = 10 cost_per_level = 15000
+    prerequisites = { "tech_construction_templates" }
+    potential = {
+        NOT = { has_global_flag = bl_off_administration }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    modifier = { empire_size_systems_mult = -0.02 empire_size_districts_mult = -0.02 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_hub_1 = {
+    icon = tech_galactic_administration
+    area = society
+    category = { statecraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_galactic_administration" }
+    potential = {
+        NOT = { has_global_flag = bl_off_administration }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        has_technology = tech_mega_engineering
+    }
+    
+    ai_weight = { factor = 1 }
+}

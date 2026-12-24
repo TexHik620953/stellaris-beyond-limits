@@ -1,0 +1,5049 @@
+utility_component_template = {
+    key = "BL_SMALL_PSISHIELD_1"
+    size = small
+    icon = "GFX_ship_part_bl_psishield_1"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_1"
+    prerequisites = { "tech_bl_psishield_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_PSISHIELD_2"
+    power = -74
+    modifier = { ship_shield_add = 508 ship_shield_regen_add_static = 2.540 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 64 sr_zro = 1 }
+        upkeep = { energy = 0.640 alloys = 0.064 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_PSISHIELD_1"
+    size = medium
+    icon = "GFX_ship_part_bl_psishield_1"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_1"
+    prerequisites = { "tech_bl_psishield_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_PSISHIELD_2"
+    power = -148
+    modifier = { ship_shield_add = 1524 ship_shield_regen_add_static = 7.620 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 159 sr_zro = 2 }
+        upkeep = { energy = 1.590 alloys = 0.159 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_PSISHIELD_1"
+    size = large
+    icon = "GFX_ship_part_bl_psishield_1"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_1"
+    prerequisites = { "tech_bl_psishield_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSISHIELD_2"
+    power = -295
+    modifier = { ship_shield_add = 4572 ship_shield_regen_add_static = 22.860 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 397 sr_zro = 3 }
+        upkeep = { energy = 3.970 alloys = 0.397 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_PSISHIELD_2"
+    size = small
+    icon = "GFX_ship_part_bl_psishield_2"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_2"
+    prerequisites = { "tech_bl_psishield_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_PSISHIELD_3"
+    power = -91
+    modifier = { ship_shield_add = 645 ship_shield_regen_add_static = 3.225 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 81 sr_zro = 1 }
+        upkeep = { energy = 0.810 alloys = 0.081 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_PSISHIELD_2"
+    size = medium
+    icon = "GFX_ship_part_bl_psishield_2"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_2"
+    prerequisites = { "tech_bl_psishield_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_PSISHIELD_3"
+    power = -182
+    modifier = { ship_shield_add = 1935 ship_shield_regen_add_static = 9.675 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 202 sr_zro = 2 }
+        upkeep = { energy = 2.020 alloys = 0.202 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_PSISHIELD_2"
+    size = large
+    icon = "GFX_ship_part_bl_psishield_2"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_2"
+    prerequisites = { "tech_bl_psishield_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSISHIELD_3"
+    power = -363
+    modifier = { ship_shield_add = 5806 ship_shield_regen_add_static = 29.030 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 504 sr_zro = 3 }
+        upkeep = { energy = 5.040 alloys = 0.504 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_PSISHIELD_3"
+    size = small
+    icon = "GFX_ship_part_bl_psishield_3"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_3"
+    prerequisites = { "tech_bl_psishield_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_PSISHIELD_4"
+    power = -112
+    modifier = { ship_shield_add = 819 ship_shield_regen_add_static = 4.095 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 102 sr_zro = 1 }
+        upkeep = { energy = 1.020 alloys = 0.102 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_PSISHIELD_3"
+    size = medium
+    icon = "GFX_ship_part_bl_psishield_3"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_3"
+    prerequisites = { "tech_bl_psishield_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_PSISHIELD_4"
+    power = -223
+    modifier = { ship_shield_add = 2458 ship_shield_regen_add_static = 12.290 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 256 sr_zro = 2 }
+        upkeep = { energy = 2.560 alloys = 0.256 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_PSISHIELD_3"
+    size = large
+    icon = "GFX_ship_part_bl_psishield_3"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_3"
+    prerequisites = { "tech_bl_psishield_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSISHIELD_4"
+    power = -447
+    modifier = { ship_shield_add = 7374 ship_shield_regen_add_static = 36.870 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 640 sr_zro = 3 }
+        upkeep = { energy = 6.400 alloys = 0.640 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_PSISHIELD_4"
+    size = small
+    icon = "GFX_ship_part_bl_psishield_4"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_4"
+    prerequisites = { "tech_bl_psishield_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_PSISHIELD_5"
+    power = -137
+    modifier = { ship_shield_add = 1041 ship_shield_regen_add_static = 5.205 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 130 sr_zro = 1 }
+        upkeep = { energy = 1.300 alloys = 0.130 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_PSISHIELD_4"
+    size = medium
+    icon = "GFX_ship_part_bl_psishield_4"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_4"
+    prerequisites = { "tech_bl_psishield_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_PSISHIELD_5"
+    power = -275
+    modifier = { ship_shield_add = 3122 ship_shield_regen_add_static = 15.610 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 325 sr_zro = 2 }
+        upkeep = { energy = 3.250 alloys = 0.325 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_PSISHIELD_4"
+    size = large
+    icon = "GFX_ship_part_bl_psishield_4"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_4"
+    prerequisites = { "tech_bl_psishield_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSISHIELD_5"
+    power = -549
+    modifier = { ship_shield_add = 9365 ship_shield_regen_add_static = 46.825 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 813 sr_zro = 3 }
+        upkeep = { energy = 8.130 alloys = 0.813 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_PSISHIELD_5"
+    size = small
+    icon = "GFX_ship_part_bl_psishield_5"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_5"
+    prerequisites = { "tech_bl_psishield_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_PSISHIELD_6"
+    power = -169
+    modifier = { ship_shield_add = 1322 ship_shield_regen_add_static = 6.610 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 165 sr_zro = 1 }
+        upkeep = { energy = 1.650 alloys = 0.165 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_PSISHIELD_5"
+    size = medium
+    icon = "GFX_ship_part_bl_psishield_5"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_5"
+    prerequisites = { "tech_bl_psishield_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_PSISHIELD_6"
+    power = -338
+    modifier = { ship_shield_add = 3965 ship_shield_regen_add_static = 19.825 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 413 sr_zro = 2 }
+        upkeep = { energy = 4.130 alloys = 0.413 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_PSISHIELD_5"
+    size = large
+    icon = "GFX_ship_part_bl_psishield_5"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_5"
+    prerequisites = { "tech_bl_psishield_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSISHIELD_6"
+    power = -676
+    modifier = { ship_shield_add = 11894 ship_shield_regen_add_static = 59.470 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1032 sr_zro = 3 }
+        upkeep = { energy = 10.320 alloys = 1.032 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_PSISHIELD_6"
+    size = small
+    icon = "GFX_ship_part_bl_psishield_6"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_6"
+    prerequisites = { "tech_bl_psishield_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_PSISHIELD_7"
+    power = -208
+    modifier = { ship_shield_add = 1678 ship_shield_regen_add_static = 8.390 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 210 sr_zro = 1 }
+        upkeep = { energy = 2.100 alloys = 0.210 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_PSISHIELD_6"
+    size = medium
+    icon = "GFX_ship_part_bl_psishield_6"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_6"
+    prerequisites = { "tech_bl_psishield_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_PSISHIELD_7"
+    power = -416
+    modifier = { ship_shield_add = 5035 ship_shield_regen_add_static = 25.175 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 524 sr_zro = 2 }
+        upkeep = { energy = 5.240 alloys = 0.524 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_PSISHIELD_6"
+    size = large
+    icon = "GFX_ship_part_bl_psishield_6"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_6"
+    prerequisites = { "tech_bl_psishield_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSISHIELD_7"
+    power = -831
+    modifier = { ship_shield_add = 15105 ship_shield_regen_add_static = 75.525 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1311 sr_zro = 3 }
+        upkeep = { energy = 13.110 alloys = 1.311 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_PSISHIELD_7"
+    size = small
+    icon = "GFX_ship_part_bl_psishield_7"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_7"
+    prerequisites = { "tech_bl_psishield_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_PSISHIELD_8"
+    power = -256
+    modifier = { ship_shield_add = 2132 ship_shield_regen_add_static = 10.660 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 266 sr_zro = 1 }
+        upkeep = { energy = 2.660 alloys = 0.266 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_PSISHIELD_7"
+    size = medium
+    icon = "GFX_ship_part_bl_psishield_7"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_7"
+    prerequisites = { "tech_bl_psishield_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_PSISHIELD_8"
+    power = -511
+    modifier = { ship_shield_add = 6395 ship_shield_regen_add_static = 31.975 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 666 sr_zro = 2 }
+        upkeep = { energy = 6.660 alloys = 0.666 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_PSISHIELD_7"
+    size = large
+    icon = "GFX_ship_part_bl_psishield_7"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_7"
+    prerequisites = { "tech_bl_psishield_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSISHIELD_8"
+    power = -1022
+    modifier = { ship_shield_add = 19184 ship_shield_regen_add_static = 95.920 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1665 sr_zro = 3 }
+        upkeep = { energy = 16.650 alloys = 1.665 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_PSISHIELD_8"
+    size = small
+    icon = "GFX_ship_part_bl_psishield_8"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_8"
+    prerequisites = { "tech_bl_psishield_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_PSISHIELD_9"
+    power = -314
+    modifier = { ship_shield_add = 2707 ship_shield_regen_add_static = 13.535 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 338 sr_zro = 1 }
+        upkeep = { energy = 3.380 alloys = 0.338 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_PSISHIELD_8"
+    size = medium
+    icon = "GFX_ship_part_bl_psishield_8"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_8"
+    prerequisites = { "tech_bl_psishield_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_PSISHIELD_9"
+    power = -629
+    modifier = { ship_shield_add = 8121 ship_shield_regen_add_static = 40.605 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 846 sr_zro = 2 }
+        upkeep = { energy = 8.460 alloys = 0.846 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_PSISHIELD_8"
+    size = large
+    icon = "GFX_ship_part_bl_psishield_8"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_8"
+    prerequisites = { "tech_bl_psishield_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSISHIELD_9"
+    power = -1257
+    modifier = { ship_shield_add = 24363 ship_shield_regen_add_static = 121.815 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2115 sr_zro = 3 }
+        upkeep = { energy = 21.150 alloys = 2.115 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_PSISHIELD_9"
+    size = small
+    icon = "GFX_ship_part_bl_psishield_9"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_9"
+    prerequisites = { "tech_bl_psishield_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_PSISHIELD_10"
+    power = -387
+    modifier = { ship_shield_add = 3438 ship_shield_regen_add_static = 17.190 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 430 sr_zro = 1 }
+        upkeep = { energy = 4.300 alloys = 0.430 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_PSISHIELD_9"
+    size = medium
+    icon = "GFX_ship_part_bl_psishield_9"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_9"
+    prerequisites = { "tech_bl_psishield_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_PSISHIELD_10"
+    power = -773
+    modifier = { ship_shield_add = 10314 ship_shield_regen_add_static = 51.570 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1074 sr_zro = 2 }
+        upkeep = { energy = 10.740 alloys = 1.074 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_PSISHIELD_9"
+    size = large
+    icon = "GFX_ship_part_bl_psishield_9"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_9"
+    prerequisites = { "tech_bl_psishield_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_PSISHIELD_10"
+    power = -1547
+    modifier = { ship_shield_add = 30941 ship_shield_regen_add_static = 154.705 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2686 sr_zro = 3 }
+        upkeep = { energy = 26.860 alloys = 2.686 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_PSISHIELD_10"
+    size = small
+    icon = "GFX_ship_part_bl_psishield_10"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_10"
+    prerequisites = { "tech_bl_psishield_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -476
+    modifier = { ship_shield_add = 4366 ship_shield_regen_add_static = 21.830 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 546 sr_zro = 1 }
+        upkeep = { energy = 5.460 alloys = 0.546 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_PSISHIELD_10"
+    size = medium
+    icon = "GFX_ship_part_bl_psishield_10"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_10"
+    prerequisites = { "tech_bl_psishield_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -951
+    modifier = { ship_shield_add = 13098 ship_shield_regen_add_static = 65.490 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1364 sr_zro = 2 }
+        upkeep = { energy = 13.640 alloys = 1.364 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_PSISHIELD_10"
+    size = large
+    icon = "GFX_ship_part_bl_psishield_10"
+    icon_frame = 1
+    component_set = "BL_PSISHIELD_10"
+    prerequisites = { "tech_bl_psishield_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -1902
+    modifier = { ship_shield_add = 39295 ship_shield_regen_add_static = 196.475 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 3411 sr_zro = 3 }
+        upkeep = { energy = 34.110 alloys = 3.411 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_ARMOR_1"
+    size = small
+    icon = "GFX_ship_part_bl_armor_1"
+    icon_frame = 1
+    component_set = "BL_ARMOR_1"
+    prerequisites = { "tech_bl_armor_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_ARMOR_2"
+    power = 0
+    modifier = { ship_armor_add = 413  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 44  }
+        upkeep = { energy = 0.440 alloys = 0.044 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_ARMOR_1"
+    size = medium
+    icon = "GFX_ship_part_bl_armor_1"
+    icon_frame = 1
+    component_set = "BL_ARMOR_1"
+    prerequisites = { "tech_bl_armor_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_ARMOR_2"
+    power = 0
+    modifier = { ship_armor_add = 1238  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 111  }
+        upkeep = { energy = 1.110 alloys = 0.111 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_ARMOR_1"
+    size = large
+    icon = "GFX_ship_part_bl_armor_1"
+    icon_frame = 1
+    component_set = "BL_ARMOR_1"
+    prerequisites = { "tech_bl_armor_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARMOR_2"
+    power = 0
+    modifier = { ship_armor_add = 3715  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 278  }
+        upkeep = { energy = 2.780 alloys = 0.278 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_ARMOR_2"
+    size = small
+    icon = "GFX_ship_part_bl_armor_2"
+    icon_frame = 1
+    component_set = "BL_ARMOR_2"
+    prerequisites = { "tech_bl_armor_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_ARMOR_3"
+    power = 0
+    modifier = { ship_armor_add = 524  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 56  }
+        upkeep = { energy = 0.560 alloys = 0.056 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_ARMOR_2"
+    size = medium
+    icon = "GFX_ship_part_bl_armor_2"
+    icon_frame = 1
+    component_set = "BL_ARMOR_2"
+    prerequisites = { "tech_bl_armor_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_ARMOR_3"
+    power = 0
+    modifier = { ship_armor_add = 1573  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 141  }
+        upkeep = { energy = 1.410 alloys = 0.141 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_ARMOR_2"
+    size = large
+    icon = "GFX_ship_part_bl_armor_2"
+    icon_frame = 1
+    component_set = "BL_ARMOR_2"
+    prerequisites = { "tech_bl_armor_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARMOR_3"
+    power = 0
+    modifier = { ship_armor_add = 4718  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 353  }
+        upkeep = { energy = 3.530 alloys = 0.353 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_ARMOR_3"
+    size = small
+    icon = "GFX_ship_part_bl_armor_3"
+    icon_frame = 1
+    component_set = "BL_ARMOR_3"
+    prerequisites = { "tech_bl_armor_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_ARMOR_4"
+    power = 0
+    modifier = { ship_armor_add = 666  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 72  }
+        upkeep = { energy = 0.720 alloys = 0.072 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_ARMOR_3"
+    size = medium
+    icon = "GFX_ship_part_bl_armor_3"
+    icon_frame = 1
+    component_set = "BL_ARMOR_3"
+    prerequisites = { "tech_bl_armor_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_ARMOR_4"
+    power = 0
+    modifier = { ship_armor_add = 1997  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 179  }
+        upkeep = { energy = 1.790 alloys = 0.179 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_ARMOR_3"
+    size = large
+    icon = "GFX_ship_part_bl_armor_3"
+    icon_frame = 1
+    component_set = "BL_ARMOR_3"
+    prerequisites = { "tech_bl_armor_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARMOR_4"
+    power = 0
+    modifier = { ship_armor_add = 5992  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 448  }
+        upkeep = { energy = 4.480 alloys = 0.448 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_ARMOR_4"
+    size = small
+    icon = "GFX_ship_part_bl_armor_4"
+    icon_frame = 1
+    component_set = "BL_ARMOR_4"
+    prerequisites = { "tech_bl_armor_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_ARMOR_5"
+    power = 0
+    modifier = { ship_armor_add = 845  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 91  }
+        upkeep = { energy = 0.910 alloys = 0.091 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_ARMOR_4"
+    size = medium
+    icon = "GFX_ship_part_bl_armor_4"
+    icon_frame = 1
+    component_set = "BL_ARMOR_4"
+    prerequisites = { "tech_bl_armor_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_ARMOR_5"
+    power = 0
+    modifier = { ship_armor_add = 2536  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 228  }
+        upkeep = { energy = 2.280 alloys = 0.228 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_ARMOR_4"
+    size = large
+    icon = "GFX_ship_part_bl_armor_4"
+    icon_frame = 1
+    component_set = "BL_ARMOR_4"
+    prerequisites = { "tech_bl_armor_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARMOR_5"
+    power = 0
+    modifier = { ship_armor_add = 7609  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 569  }
+        upkeep = { energy = 5.690 alloys = 0.569 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_ARMOR_5"
+    size = small
+    icon = "GFX_ship_part_bl_armor_5"
+    icon_frame = 1
+    component_set = "BL_ARMOR_5"
+    prerequisites = { "tech_bl_armor_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_ARMOR_6"
+    power = 0
+    modifier = { ship_armor_add = 1074  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 116  }
+        upkeep = { energy = 1.160 alloys = 0.116 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_ARMOR_5"
+    size = medium
+    icon = "GFX_ship_part_bl_armor_5"
+    icon_frame = 1
+    component_set = "BL_ARMOR_5"
+    prerequisites = { "tech_bl_armor_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_ARMOR_6"
+    power = 0
+    modifier = { ship_armor_add = 3221  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 289  }
+        upkeep = { energy = 2.890 alloys = 0.289 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_ARMOR_5"
+    size = large
+    icon = "GFX_ship_part_bl_armor_5"
+    icon_frame = 1
+    component_set = "BL_ARMOR_5"
+    prerequisites = { "tech_bl_armor_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARMOR_6"
+    power = 0
+    modifier = { ship_armor_add = 9664  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 723  }
+        upkeep = { energy = 7.230 alloys = 0.723 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_ARMOR_6"
+    size = small
+    icon = "GFX_ship_part_bl_armor_6"
+    icon_frame = 1
+    component_set = "BL_ARMOR_6"
+    prerequisites = { "tech_bl_armor_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_ARMOR_7"
+    power = 0
+    modifier = { ship_armor_add = 1364  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 147  }
+        upkeep = { energy = 1.470 alloys = 0.147 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_ARMOR_6"
+    size = medium
+    icon = "GFX_ship_part_bl_armor_6"
+    icon_frame = 1
+    component_set = "BL_ARMOR_6"
+    prerequisites = { "tech_bl_armor_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_ARMOR_7"
+    power = 0
+    modifier = { ship_armor_add = 4091  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 367  }
+        upkeep = { energy = 3.670 alloys = 0.367 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_ARMOR_6"
+    size = large
+    icon = "GFX_ship_part_bl_armor_6"
+    icon_frame = 1
+    component_set = "BL_ARMOR_6"
+    prerequisites = { "tech_bl_armor_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARMOR_7"
+    power = 0
+    modifier = { ship_armor_add = 12273  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 918  }
+        upkeep = { energy = 9.180 alloys = 0.918 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_ARMOR_7"
+    size = small
+    icon = "GFX_ship_part_bl_armor_7"
+    icon_frame = 1
+    component_set = "BL_ARMOR_7"
+    prerequisites = { "tech_bl_armor_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_ARMOR_8"
+    power = 0
+    modifier = { ship_armor_add = 1732  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 187  }
+        upkeep = { energy = 1.870 alloys = 0.187 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_ARMOR_7"
+    size = medium
+    icon = "GFX_ship_part_bl_armor_7"
+    icon_frame = 1
+    component_set = "BL_ARMOR_7"
+    prerequisites = { "tech_bl_armor_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_ARMOR_8"
+    power = 0
+    modifier = { ship_armor_add = 5196  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 466  }
+        upkeep = { energy = 4.660 alloys = 0.466 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_ARMOR_7"
+    size = large
+    icon = "GFX_ship_part_bl_armor_7"
+    icon_frame = 1
+    component_set = "BL_ARMOR_7"
+    prerequisites = { "tech_bl_armor_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARMOR_8"
+    power = 0
+    modifier = { ship_armor_add = 15587  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1166  }
+        upkeep = { energy = 11.660 alloys = 1.166 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_ARMOR_8"
+    size = small
+    icon = "GFX_ship_part_bl_armor_8"
+    icon_frame = 1
+    component_set = "BL_ARMOR_8"
+    prerequisites = { "tech_bl_armor_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_ARMOR_9"
+    power = 0
+    modifier = { ship_armor_add = 2199  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 237  }
+        upkeep = { energy = 2.370 alloys = 0.237 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_ARMOR_8"
+    size = medium
+    icon = "GFX_ship_part_bl_armor_8"
+    icon_frame = 1
+    component_set = "BL_ARMOR_8"
+    prerequisites = { "tech_bl_armor_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_ARMOR_9"
+    power = 0
+    modifier = { ship_armor_add = 6598  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 592  }
+        upkeep = { energy = 5.920 alloys = 0.592 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_ARMOR_8"
+    size = large
+    icon = "GFX_ship_part_bl_armor_8"
+    icon_frame = 1
+    component_set = "BL_ARMOR_8"
+    prerequisites = { "tech_bl_armor_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARMOR_9"
+    power = 0
+    modifier = { ship_armor_add = 19795  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1480  }
+        upkeep = { energy = 14.800 alloys = 1.480 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_ARMOR_9"
+    size = small
+    icon = "GFX_ship_part_bl_armor_9"
+    icon_frame = 1
+    component_set = "BL_ARMOR_9"
+    prerequisites = { "tech_bl_armor_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_ARMOR_10"
+    power = 0
+    modifier = { ship_armor_add = 2793  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 301  }
+        upkeep = { energy = 3.010 alloys = 0.301 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_ARMOR_9"
+    size = medium
+    icon = "GFX_ship_part_bl_armor_9"
+    icon_frame = 1
+    component_set = "BL_ARMOR_9"
+    prerequisites = { "tech_bl_armor_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_ARMOR_10"
+    power = 0
+    modifier = { ship_armor_add = 8380  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 752  }
+        upkeep = { energy = 7.520 alloys = 0.752 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_ARMOR_9"
+    size = large
+    icon = "GFX_ship_part_bl_armor_9"
+    icon_frame = 1
+    component_set = "BL_ARMOR_9"
+    prerequisites = { "tech_bl_armor_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_ARMOR_10"
+    power = 0
+    modifier = { ship_armor_add = 25140  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1880  }
+        upkeep = { energy = 18.800 alloys = 1.880 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_ARMOR_10"
+    size = small
+    icon = "GFX_ship_part_bl_armor_10"
+    icon_frame = 1
+    component_set = "BL_ARMOR_10"
+    prerequisites = { "tech_bl_armor_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = 0
+    modifier = { ship_armor_add = 3547  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 382  }
+        upkeep = { energy = 3.820 alloys = 0.382 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_ARMOR_10"
+    size = medium
+    icon = "GFX_ship_part_bl_armor_10"
+    icon_frame = 1
+    component_set = "BL_ARMOR_10"
+    prerequisites = { "tech_bl_armor_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = 0
+    modifier = { ship_armor_add = 10642  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 955  }
+        upkeep = { energy = 9.550 alloys = 0.955 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_ARMOR_10"
+    size = large
+    icon = "GFX_ship_part_bl_armor_10"
+    icon_frame = 1
+    component_set = "BL_ARMOR_10"
+    prerequisites = { "tech_bl_armor_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = 0
+    modifier = { ship_armor_add = 31927  }
+    ship_modifier = { ship_armor_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2388  }
+        upkeep = { energy = 23.880 alloys = 2.388 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_SHIELD_1"
+    size = small
+    icon = "GFX_ship_part_bl_shield_1"
+    icon_frame = 1
+    component_set = "BL_SHIELD_1"
+    prerequisites = { "tech_bl_shield_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_SHIELD_2"
+    power = -68
+    modifier = { ship_shield_add = 413 ship_shield_regen_add_static = 2.065 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 44 sr_dark_matter = 2 }
+        upkeep = { energy = 0.440 alloys = 0.044 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SHIELD_1"
+    size = medium
+    icon = "GFX_ship_part_bl_shield_1"
+    icon_frame = 1
+    component_set = "BL_SHIELD_1"
+    prerequisites = { "tech_bl_shield_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SHIELD_2"
+    power = -135
+    modifier = { ship_shield_add = 1238 ship_shield_regen_add_static = 6.190 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 111 sr_dark_matter = 6 }
+        upkeep = { energy = 1.110 alloys = 0.111 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_SHIELD_1"
+    size = large
+    icon = "GFX_ship_part_bl_shield_1"
+    icon_frame = 1
+    component_set = "BL_SHIELD_1"
+    prerequisites = { "tech_bl_shield_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_SHIELD_2"
+    power = -271
+    modifier = { ship_shield_add = 3715 ship_shield_regen_add_static = 18.575 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 278 sr_dark_matter = 14 }
+        upkeep = { energy = 2.780 alloys = 0.278 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_SHIELD_2"
+    size = small
+    icon = "GFX_ship_part_bl_shield_2"
+    icon_frame = 1
+    component_set = "BL_SHIELD_2"
+    prerequisites = { "tech_bl_shield_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_SHIELD_3"
+    power = -83
+    modifier = { ship_shield_add = 524 ship_shield_regen_add_static = 2.620 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 56 sr_dark_matter = 3 }
+        upkeep = { energy = 0.560 alloys = 0.056 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SHIELD_2"
+    size = medium
+    icon = "GFX_ship_part_bl_shield_2"
+    icon_frame = 1
+    component_set = "BL_SHIELD_2"
+    prerequisites = { "tech_bl_shield_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SHIELD_3"
+    power = -166
+    modifier = { ship_shield_add = 1573 ship_shield_regen_add_static = 7.865 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 141 sr_dark_matter = 7 }
+        upkeep = { energy = 1.410 alloys = 0.141 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_SHIELD_2"
+    size = large
+    icon = "GFX_ship_part_bl_shield_2"
+    icon_frame = 1
+    component_set = "BL_SHIELD_2"
+    prerequisites = { "tech_bl_shield_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_SHIELD_3"
+    power = -333
+    modifier = { ship_shield_add = 4718 ship_shield_regen_add_static = 23.590 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 353 sr_dark_matter = 18 }
+        upkeep = { energy = 3.530 alloys = 0.353 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_SHIELD_3"
+    size = small
+    icon = "GFX_ship_part_bl_shield_3"
+    icon_frame = 1
+    component_set = "BL_SHIELD_3"
+    prerequisites = { "tech_bl_shield_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_SHIELD_4"
+    power = -102
+    modifier = { ship_shield_add = 666 ship_shield_regen_add_static = 3.330 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 72 sr_dark_matter = 4 }
+        upkeep = { energy = 0.720 alloys = 0.072 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SHIELD_3"
+    size = medium
+    icon = "GFX_ship_part_bl_shield_3"
+    icon_frame = 1
+    component_set = "BL_SHIELD_3"
+    prerequisites = { "tech_bl_shield_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SHIELD_4"
+    power = -205
+    modifier = { ship_shield_add = 1997 ship_shield_regen_add_static = 9.985 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 179 sr_dark_matter = 9 }
+        upkeep = { energy = 1.790 alloys = 0.179 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_SHIELD_3"
+    size = large
+    icon = "GFX_ship_part_bl_shield_3"
+    icon_frame = 1
+    component_set = "BL_SHIELD_3"
+    prerequisites = { "tech_bl_shield_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_SHIELD_4"
+    power = -409
+    modifier = { ship_shield_add = 5992 ship_shield_regen_add_static = 29.960 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 448 sr_dark_matter = 22 }
+        upkeep = { energy = 4.480 alloys = 0.448 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_SHIELD_4"
+    size = small
+    icon = "GFX_ship_part_bl_shield_4"
+    icon_frame = 1
+    component_set = "BL_SHIELD_4"
+    prerequisites = { "tech_bl_shield_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_SHIELD_5"
+    power = -126
+    modifier = { ship_shield_add = 845 ship_shield_regen_add_static = 4.225 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 91 sr_dark_matter = 5 }
+        upkeep = { energy = 0.910 alloys = 0.091 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SHIELD_4"
+    size = medium
+    icon = "GFX_ship_part_bl_shield_4"
+    icon_frame = 1
+    component_set = "BL_SHIELD_4"
+    prerequisites = { "tech_bl_shield_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SHIELD_5"
+    power = -252
+    modifier = { ship_shield_add = 2536 ship_shield_regen_add_static = 12.680 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 228 sr_dark_matter = 11 }
+        upkeep = { energy = 2.280 alloys = 0.228 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_SHIELD_4"
+    size = large
+    icon = "GFX_ship_part_bl_shield_4"
+    icon_frame = 1
+    component_set = "BL_SHIELD_4"
+    prerequisites = { "tech_bl_shield_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_SHIELD_5"
+    power = -504
+    modifier = { ship_shield_add = 7609 ship_shield_regen_add_static = 38.045 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 569 sr_dark_matter = 28 }
+        upkeep = { energy = 5.690 alloys = 0.569 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_SHIELD_5"
+    size = small
+    icon = "GFX_ship_part_bl_shield_5"
+    icon_frame = 1
+    component_set = "BL_SHIELD_5"
+    prerequisites = { "tech_bl_shield_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_SHIELD_6"
+    power = -155
+    modifier = { ship_shield_add = 1074 ship_shield_regen_add_static = 5.370 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 116 sr_dark_matter = 6 }
+        upkeep = { energy = 1.160 alloys = 0.116 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SHIELD_5"
+    size = medium
+    icon = "GFX_ship_part_bl_shield_5"
+    icon_frame = 1
+    component_set = "BL_SHIELD_5"
+    prerequisites = { "tech_bl_shield_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SHIELD_6"
+    power = -310
+    modifier = { ship_shield_add = 3221 ship_shield_regen_add_static = 16.105 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 289 sr_dark_matter = 14 }
+        upkeep = { energy = 2.890 alloys = 0.289 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_SHIELD_5"
+    size = large
+    icon = "GFX_ship_part_bl_shield_5"
+    icon_frame = 1
+    component_set = "BL_SHIELD_5"
+    prerequisites = { "tech_bl_shield_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_SHIELD_6"
+    power = -619
+    modifier = { ship_shield_add = 9664 ship_shield_regen_add_static = 48.320 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 723 sr_dark_matter = 36 }
+        upkeep = { energy = 7.230 alloys = 0.723 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_SHIELD_6"
+    size = small
+    icon = "GFX_ship_part_bl_shield_6"
+    icon_frame = 1
+    component_set = "BL_SHIELD_6"
+    prerequisites = { "tech_bl_shield_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_SHIELD_7"
+    power = -190
+    modifier = { ship_shield_add = 1364 ship_shield_regen_add_static = 6.820 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 147 sr_dark_matter = 7 }
+        upkeep = { energy = 1.470 alloys = 0.147 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SHIELD_6"
+    size = medium
+    icon = "GFX_ship_part_bl_shield_6"
+    icon_frame = 1
+    component_set = "BL_SHIELD_6"
+    prerequisites = { "tech_bl_shield_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SHIELD_7"
+    power = -381
+    modifier = { ship_shield_add = 4091 ship_shield_regen_add_static = 20.455 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 367 sr_dark_matter = 18 }
+        upkeep = { energy = 3.670 alloys = 0.367 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_SHIELD_6"
+    size = large
+    icon = "GFX_ship_part_bl_shield_6"
+    icon_frame = 1
+    component_set = "BL_SHIELD_6"
+    prerequisites = { "tech_bl_shield_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_SHIELD_7"
+    power = -762
+    modifier = { ship_shield_add = 12273 ship_shield_regen_add_static = 61.365 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 918 sr_dark_matter = 46 }
+        upkeep = { energy = 9.180 alloys = 0.918 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_SHIELD_7"
+    size = small
+    icon = "GFX_ship_part_bl_shield_7"
+    icon_frame = 1
+    component_set = "BL_SHIELD_7"
+    prerequisites = { "tech_bl_shield_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_SHIELD_8"
+    power = -234
+    modifier = { ship_shield_add = 1732 ship_shield_regen_add_static = 8.660 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 187 sr_dark_matter = 9 }
+        upkeep = { energy = 1.870 alloys = 0.187 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SHIELD_7"
+    size = medium
+    icon = "GFX_ship_part_bl_shield_7"
+    icon_frame = 1
+    component_set = "BL_SHIELD_7"
+    prerequisites = { "tech_bl_shield_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SHIELD_8"
+    power = -469
+    modifier = { ship_shield_add = 5196 ship_shield_regen_add_static = 25.980 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 466 sr_dark_matter = 23 }
+        upkeep = { energy = 4.660 alloys = 0.466 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_SHIELD_7"
+    size = large
+    icon = "GFX_ship_part_bl_shield_7"
+    icon_frame = 1
+    component_set = "BL_SHIELD_7"
+    prerequisites = { "tech_bl_shield_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_SHIELD_8"
+    power = -937
+    modifier = { ship_shield_add = 15587 ship_shield_regen_add_static = 77.935 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1166 sr_dark_matter = 58 }
+        upkeep = { energy = 11.660 alloys = 1.166 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_SHIELD_8"
+    size = small
+    icon = "GFX_ship_part_bl_shield_8"
+    icon_frame = 1
+    component_set = "BL_SHIELD_8"
+    prerequisites = { "tech_bl_shield_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_SHIELD_9"
+    power = -288
+    modifier = { ship_shield_add = 2199 ship_shield_regen_add_static = 10.995 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 237 sr_dark_matter = 12 }
+        upkeep = { energy = 2.370 alloys = 0.237 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SHIELD_8"
+    size = medium
+    icon = "GFX_ship_part_bl_shield_8"
+    icon_frame = 1
+    component_set = "BL_SHIELD_8"
+    prerequisites = { "tech_bl_shield_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SHIELD_9"
+    power = -576
+    modifier = { ship_shield_add = 6598 ship_shield_regen_add_static = 32.990 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 592 sr_dark_matter = 30 }
+        upkeep = { energy = 5.920 alloys = 0.592 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_SHIELD_8"
+    size = large
+    icon = "GFX_ship_part_bl_shield_8"
+    icon_frame = 1
+    component_set = "BL_SHIELD_8"
+    prerequisites = { "tech_bl_shield_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_SHIELD_9"
+    power = -1153
+    modifier = { ship_shield_add = 19795 ship_shield_regen_add_static = 98.975 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1480 sr_dark_matter = 74 }
+        upkeep = { energy = 14.800 alloys = 1.480 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_SHIELD_9"
+    size = small
+    icon = "GFX_ship_part_bl_shield_9"
+    icon_frame = 1
+    component_set = "BL_SHIELD_9"
+    prerequisites = { "tech_bl_shield_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_SMALL_SHIELD_10"
+    power = -354
+    modifier = { ship_shield_add = 2793 ship_shield_regen_add_static = 13.965 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 301 sr_dark_matter = 15 }
+        upkeep = { energy = 3.010 alloys = 0.301 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SHIELD_9"
+    size = medium
+    icon = "GFX_ship_part_bl_shield_9"
+    icon_frame = 1
+    component_set = "BL_SHIELD_9"
+    prerequisites = { "tech_bl_shield_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SHIELD_10"
+    power = -709
+    modifier = { ship_shield_add = 8380 ship_shield_regen_add_static = 41.900 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 752 sr_dark_matter = 38 }
+        upkeep = { energy = 7.520 alloys = 0.752 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_SHIELD_9"
+    size = large
+    icon = "GFX_ship_part_bl_shield_9"
+    icon_frame = 1
+    component_set = "BL_SHIELD_9"
+    prerequisites = { "tech_bl_shield_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_LARGE_SHIELD_10"
+    power = -1418
+    modifier = { ship_shield_add = 25140 ship_shield_regen_add_static = 125.700 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1880 sr_dark_matter = 94 }
+        upkeep = { energy = 18.800 alloys = 1.880 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_SMALL_SHIELD_10"
+    size = small
+    icon = "GFX_ship_part_bl_shield_10"
+    icon_frame = 1
+    component_set = "BL_SHIELD_10"
+    prerequisites = { "tech_bl_shield_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -436
+    modifier = { ship_shield_add = 3547 ship_shield_regen_add_static = 17.735 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 382 sr_dark_matter = 19 }
+        upkeep = { energy = 3.820 alloys = 0.382 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SHIELD_10"
+    size = medium
+    icon = "GFX_ship_part_bl_shield_10"
+    icon_frame = 1
+    component_set = "BL_SHIELD_10"
+    prerequisites = { "tech_bl_shield_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -872
+    modifier = { ship_shield_add = 10642 ship_shield_regen_add_static = 53.210 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 955 sr_dark_matter = 48 }
+        upkeep = { energy = 9.550 alloys = 0.955 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_LARGE_SHIELD_10"
+    size = large
+    icon = "GFX_ship_part_bl_shield_10"
+    icon_frame = 1
+    component_set = "BL_SHIELD_10"
+    prerequisites = { "tech_bl_shield_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -1744
+    modifier = { ship_shield_add = 31927 ship_shield_regen_add_static = 159.635 }
+    ship_modifier = { ship_shield_hardening_add = 0.06 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2388 sr_dark_matter = 119 }
+        upkeep = { energy = 23.880 alloys = 2.388 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SENSOR_1"
+    size = medium
+    icon = "GFX_ship_part_bl_sensor_1"
+    icon_frame = 1
+    component_set = "sensor_components"
+    prerequisites = { "tech_bl_sensor_1" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SENSOR_2"
+    power = -23
+    sensor_range = 5 hyperlane_range = 6 ship_modifier = { ship_tracking_add = 17 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 12  }
+        upkeep = { energy = 0.120 alloys = 0.012 }
+    }
+    ai_weight = { weight = 1001 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SENSOR_2"
+    size = medium
+    icon = "GFX_ship_part_bl_sensor_2"
+    icon_frame = 1
+    component_set = "sensor_components"
+    prerequisites = { "tech_bl_sensor_2" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SENSOR_3"
+    power = -27
+    sensor_range = 6 hyperlane_range = 7 ship_modifier = { ship_tracking_add = 19 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 16  }
+        upkeep = { energy = 0.160 alloys = 0.016 }
+    }
+    ai_weight = { weight = 1002 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SENSOR_3"
+    size = medium
+    icon = "GFX_ship_part_bl_sensor_3"
+    icon_frame = 1
+    component_set = "sensor_components"
+    prerequisites = { "tech_bl_sensor_3" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SENSOR_4"
+    power = -31
+    sensor_range = 7 hyperlane_range = 8 ship_modifier = { ship_tracking_add = 21 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 20  }
+        upkeep = { energy = 0.200 alloys = 0.020 }
+    }
+    ai_weight = { weight = 1003 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SENSOR_4"
+    size = medium
+    icon = "GFX_ship_part_bl_sensor_4"
+    icon_frame = 1
+    component_set = "sensor_components"
+    prerequisites = { "tech_bl_sensor_4" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SENSOR_5"
+    power = -36
+    sensor_range = 8 hyperlane_range = 10 ship_modifier = { ship_tracking_add = 24 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 24  }
+        upkeep = { energy = 0.240 alloys = 0.024 }
+    }
+    ai_weight = { weight = 1004 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SENSOR_5"
+    size = medium
+    icon = "GFX_ship_part_bl_sensor_5"
+    icon_frame = 1
+    component_set = "sensor_components"
+    prerequisites = { "tech_bl_sensor_5" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SENSOR_6"
+    power = -42
+    sensor_range = 9 hyperlane_range = 11 ship_modifier = { ship_tracking_add = 26 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 31  }
+        upkeep = { energy = 0.310 alloys = 0.031 }
+    }
+    ai_weight = { weight = 1005 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SENSOR_6"
+    size = medium
+    icon = "GFX_ship_part_bl_sensor_6"
+    icon_frame = 1
+    component_set = "sensor_components"
+    prerequisites = { "tech_bl_sensor_6" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SENSOR_7"
+    power = -49
+    sensor_range = 11 hyperlane_range = 13 ship_modifier = { ship_tracking_add = 30 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 38  }
+        upkeep = { energy = 0.380 alloys = 0.038 }
+    }
+    ai_weight = { weight = 1006 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SENSOR_7"
+    size = medium
+    icon = "GFX_ship_part_bl_sensor_7"
+    icon_frame = 1
+    component_set = "sensor_components"
+    prerequisites = { "tech_bl_sensor_7" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SENSOR_8"
+    power = -57
+    sensor_range = 13 hyperlane_range = 16 ship_modifier = { ship_tracking_add = 33 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 48  }
+        upkeep = { energy = 0.480 alloys = 0.048 }
+    }
+    ai_weight = { weight = 1007 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SENSOR_8"
+    size = medium
+    icon = "GFX_ship_part_bl_sensor_8"
+    icon_frame = 1
+    component_set = "sensor_components"
+    prerequisites = { "tech_bl_sensor_8" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SENSOR_9"
+    power = -66
+    sensor_range = 15 hyperlane_range = 19 ship_modifier = { ship_tracking_add = 37 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 60  }
+        upkeep = { energy = 0.600 alloys = 0.060 }
+    }
+    ai_weight = { weight = 1008 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SENSOR_9"
+    size = medium
+    icon = "GFX_ship_part_bl_sensor_9"
+    icon_frame = 1
+    component_set = "sensor_components"
+    prerequisites = { "tech_bl_sensor_9" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_MEDIUM_SENSOR_10"
+    power = -76
+    sensor_range = 18 hyperlane_range = 22 ship_modifier = { ship_tracking_add = 42 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 75  }
+        upkeep = { energy = 0.750 alloys = 0.075 }
+    }
+    ai_weight = { weight = 1009 }
+}
+
+utility_component_template = {
+    key = "BL_MEDIUM_SENSOR_10"
+    size = medium
+    icon = "GFX_ship_part_bl_sensor_10"
+    icon_frame = 1
+    component_set = "sensor_components"
+    prerequisites = { "tech_bl_sensor_10" }
+    potential = {  from = { country_uses_bio_ships = no } }
+    
+    power = -88
+    sensor_range = 21 hyperlane_range = 26 ship_modifier = { ship_tracking_add = 47 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 93  }
+        upkeep = { energy = 0.930 alloys = 0.093 }
+    }
+    ai_weight = { weight = 1010 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_DRIVE_1"
+    size = small
+    icon = "GFX_ship_part_bl_drive_1"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_1" }
+    potential = { ship_uses_corvette_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_DRIVE_2"
+    power = -35
+    modifier = { ship_base_speed_mult = 1.520 ship_evasion_add = 22 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 19 sr_dark_matter = 1 }
+        upkeep = { energy = 0.190 alloys = 0.019 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_DRIVE_1"
+    size = small
+    icon = "GFX_ship_part_bl_drive_1"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_1" }
+    potential = { ship_uses_destroyer_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_DRIVE_2"
+    power = -70
+    modifier = { ship_base_speed_mult = 1.520 ship_evasion_add = 17 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 38 sr_dark_matter = 2 }
+        upkeep = { energy = 0.380 alloys = 0.038 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_DRIVE_1"
+    size = small
+    icon = "GFX_ship_part_bl_drive_1"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_1" }
+    potential = { ship_uses_cruiser_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_DRIVE_2"
+    power = -139
+    modifier = { ship_base_speed_mult = 1.520 ship_evasion_add = 13 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 76 sr_dark_matter = 4 }
+        upkeep = { energy = 0.760 alloys = 0.076 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_DRIVE_1"
+    size = small
+    icon = "GFX_ship_part_bl_drive_1"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_1" }
+    potential = { ship_uses_battleship_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_DRIVE_2"
+    power = -278
+    modifier = { ship_base_speed_mult = 1.520 ship_evasion_add = 9 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 152 sr_dark_matter = 8 }
+        upkeep = { energy = 1.520 alloys = 0.152 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_DRIVE_1"
+    size = small
+    icon = "GFX_ship_part_bl_drive_1"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_1" }
+    potential = { ship_uses_titan_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_DRIVE_2"
+    power = -557
+    modifier = { ship_base_speed_mult = 1.520 ship_evasion_add = 5 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 304 sr_dark_matter = 15 }
+        upkeep = { energy = 3.040 alloys = 0.304 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_DRIVE_1"
+    size = small
+    icon = "GFX_ship_part_bl_drive_1"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_1" }
+    potential = { ship_uses_colossus_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_DRIVE_2"
+    power = -696
+    modifier = { ship_base_speed_mult = 1.520 ship_evasion_add = 1 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 608 sr_dark_matter = 30 }
+        upkeep = { energy = 6.080 alloys = 0.608 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_DRIVE_2"
+    size = small
+    icon = "GFX_ship_part_bl_drive_2"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_2" }
+    potential = { ship_uses_corvette_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_DRIVE_3"
+    power = -40
+    modifier = { ship_base_speed_mult = 1.822 ship_evasion_add = 24 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 23 sr_dark_matter = 1 }
+        upkeep = { energy = 0.230 alloys = 0.023 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_DRIVE_2"
+    size = small
+    icon = "GFX_ship_part_bl_drive_2"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_2" }
+    potential = { ship_uses_destroyer_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_DRIVE_3"
+    power = -81
+    modifier = { ship_base_speed_mult = 1.822 ship_evasion_add = 19 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 46 sr_dark_matter = 2 }
+        upkeep = { energy = 0.460 alloys = 0.046 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_DRIVE_2"
+    size = small
+    icon = "GFX_ship_part_bl_drive_2"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_2" }
+    potential = { ship_uses_cruiser_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_DRIVE_3"
+    power = -161
+    modifier = { ship_base_speed_mult = 1.822 ship_evasion_add = 14 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 92 sr_dark_matter = 5 }
+        upkeep = { energy = 0.920 alloys = 0.092 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_DRIVE_2"
+    size = small
+    icon = "GFX_ship_part_bl_drive_2"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_2" }
+    potential = { ship_uses_battleship_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_DRIVE_3"
+    power = -323
+    modifier = { ship_base_speed_mult = 1.822 ship_evasion_add = 10 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 184 sr_dark_matter = 9 }
+        upkeep = { energy = 1.840 alloys = 0.184 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_DRIVE_2"
+    size = small
+    icon = "GFX_ship_part_bl_drive_2"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_2" }
+    potential = { ship_uses_titan_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_DRIVE_3"
+    power = -646
+    modifier = { ship_base_speed_mult = 1.822 ship_evasion_add = 6 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 368 sr_dark_matter = 18 }
+        upkeep = { energy = 3.680 alloys = 0.368 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_DRIVE_2"
+    size = small
+    icon = "GFX_ship_part_bl_drive_2"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_2" }
+    potential = { ship_uses_colossus_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_DRIVE_3"
+    power = -807
+    modifier = { ship_base_speed_mult = 1.822 ship_evasion_add = 2 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 736 sr_dark_matter = 37 }
+        upkeep = { energy = 7.360 alloys = 0.736 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_DRIVE_3"
+    size = small
+    icon = "GFX_ship_part_bl_drive_3"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_3" }
+    potential = { ship_uses_corvette_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_DRIVE_4"
+    power = -47
+    modifier = { ship_base_speed_mult = 2.161 ship_evasion_add = 26 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 29 sr_dark_matter = 1 }
+        upkeep = { energy = 0.290 alloys = 0.029 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_DRIVE_3"
+    size = small
+    icon = "GFX_ship_part_bl_drive_3"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_3" }
+    potential = { ship_uses_destroyer_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_DRIVE_4"
+    power = -94
+    modifier = { ship_base_speed_mult = 2.161 ship_evasion_add = 21 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 58 sr_dark_matter = 3 }
+        upkeep = { energy = 0.580 alloys = 0.058 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_DRIVE_3"
+    size = small
+    icon = "GFX_ship_part_bl_drive_3"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_3" }
+    potential = { ship_uses_cruiser_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_DRIVE_4"
+    power = -187
+    modifier = { ship_base_speed_mult = 2.161 ship_evasion_add = 16 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 116 sr_dark_matter = 6 }
+        upkeep = { energy = 1.160 alloys = 0.116 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_DRIVE_3"
+    size = small
+    icon = "GFX_ship_part_bl_drive_3"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_3" }
+    potential = { ship_uses_battleship_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_DRIVE_4"
+    power = -375
+    modifier = { ship_base_speed_mult = 2.161 ship_evasion_add = 11 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 232 sr_dark_matter = 12 }
+        upkeep = { energy = 2.320 alloys = 0.232 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_DRIVE_3"
+    size = small
+    icon = "GFX_ship_part_bl_drive_3"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_3" }
+    potential = { ship_uses_titan_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_DRIVE_4"
+    power = -749
+    modifier = { ship_base_speed_mult = 2.161 ship_evasion_add = 7 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 464 sr_dark_matter = 23 }
+        upkeep = { energy = 4.640 alloys = 0.464 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_DRIVE_3"
+    size = small
+    icon = "GFX_ship_part_bl_drive_3"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_3" }
+    potential = { ship_uses_colossus_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_DRIVE_4"
+    power = -937
+    modifier = { ship_base_speed_mult = 2.161 ship_evasion_add = 3 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 928 sr_dark_matter = 46 }
+        upkeep = { energy = 9.280 alloys = 0.928 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_DRIVE_4"
+    size = small
+    icon = "GFX_ship_part_bl_drive_4"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_4" }
+    potential = { ship_uses_corvette_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_DRIVE_5"
+    power = -54
+    modifier = { ship_base_speed_mult = 2.540 ship_evasion_add = 28 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 37 sr_dark_matter = 2 }
+        upkeep = { energy = 0.370 alloys = 0.037 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_DRIVE_4"
+    size = small
+    icon = "GFX_ship_part_bl_drive_4"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_4" }
+    potential = { ship_uses_destroyer_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_DRIVE_5"
+    power = -109
+    modifier = { ship_base_speed_mult = 2.540 ship_evasion_add = 23 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 74 sr_dark_matter = 4 }
+        upkeep = { energy = 0.740 alloys = 0.074 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_DRIVE_4"
+    size = small
+    icon = "GFX_ship_part_bl_drive_4"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_4" }
+    potential = { ship_uses_cruiser_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_DRIVE_5"
+    power = -217
+    modifier = { ship_base_speed_mult = 2.540 ship_evasion_add = 17 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 148 sr_dark_matter = 7 }
+        upkeep = { energy = 1.480 alloys = 0.148 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_DRIVE_4"
+    size = small
+    icon = "GFX_ship_part_bl_drive_4"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_4" }
+    potential = { ship_uses_battleship_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_DRIVE_5"
+    power = -435
+    modifier = { ship_base_speed_mult = 2.540 ship_evasion_add = 12 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 296 sr_dark_matter = 15 }
+        upkeep = { energy = 2.960 alloys = 0.296 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_DRIVE_4"
+    size = small
+    icon = "GFX_ship_part_bl_drive_4"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_4" }
+    potential = { ship_uses_titan_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_DRIVE_5"
+    power = -869
+    modifier = { ship_base_speed_mult = 2.540 ship_evasion_add = 8 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 592 sr_dark_matter = 30 }
+        upkeep = { energy = 5.920 alloys = 0.592 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_DRIVE_4"
+    size = small
+    icon = "GFX_ship_part_bl_drive_4"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_4" }
+    potential = { ship_uses_colossus_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_DRIVE_5"
+    power = -1086
+    modifier = { ship_base_speed_mult = 2.540 ship_evasion_add = 4 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1184 sr_dark_matter = 59 }
+        upkeep = { energy = 11.840 alloys = 1.184 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_DRIVE_5"
+    size = small
+    icon = "GFX_ship_part_bl_drive_5"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_5" }
+    potential = { ship_uses_corvette_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_DRIVE_6"
+    power = -63
+    modifier = { ship_base_speed_mult = 2.965 ship_evasion_add = 31 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 46 sr_dark_matter = 2 }
+        upkeep = { energy = 0.460 alloys = 0.046 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_DRIVE_5"
+    size = small
+    icon = "GFX_ship_part_bl_drive_5"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_5" }
+    potential = { ship_uses_destroyer_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_DRIVE_6"
+    power = -126
+    modifier = { ship_base_speed_mult = 2.965 ship_evasion_add = 25 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 92 sr_dark_matter = 5 }
+        upkeep = { energy = 0.920 alloys = 0.092 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_DRIVE_5"
+    size = small
+    icon = "GFX_ship_part_bl_drive_5"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_5" }
+    potential = { ship_uses_cruiser_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_DRIVE_6"
+    power = -252
+    modifier = { ship_base_speed_mult = 2.965 ship_evasion_add = 18 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 184 sr_dark_matter = 9 }
+        upkeep = { energy = 1.840 alloys = 0.184 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_DRIVE_5"
+    size = small
+    icon = "GFX_ship_part_bl_drive_5"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_5" }
+    potential = { ship_uses_battleship_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_DRIVE_6"
+    power = -504
+    modifier = { ship_base_speed_mult = 2.965 ship_evasion_add = 13 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 368 sr_dark_matter = 18 }
+        upkeep = { energy = 3.680 alloys = 0.368 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_DRIVE_5"
+    size = small
+    icon = "GFX_ship_part_bl_drive_5"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_5" }
+    potential = { ship_uses_titan_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_DRIVE_6"
+    power = -1008
+    modifier = { ship_base_speed_mult = 2.965 ship_evasion_add = 9 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 736 sr_dark_matter = 37 }
+        upkeep = { energy = 7.360 alloys = 0.736 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_DRIVE_5"
+    size = small
+    icon = "GFX_ship_part_bl_drive_5"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_5" }
+    potential = { ship_uses_colossus_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_DRIVE_6"
+    power = -1260
+    modifier = { ship_base_speed_mult = 2.965 ship_evasion_add = 5 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1472 sr_dark_matter = 74 }
+        upkeep = { energy = 14.720 alloys = 1.472 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_DRIVE_6"
+    size = small
+    icon = "GFX_ship_part_bl_drive_6"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_6" }
+    potential = { ship_uses_corvette_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_DRIVE_7"
+    power = -73
+    modifier = { ship_base_speed_mult = 3.441 ship_evasion_add = 34 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 57 sr_dark_matter = 3 }
+        upkeep = { energy = 0.570 alloys = 0.057 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_DRIVE_6"
+    size = small
+    icon = "GFX_ship_part_bl_drive_6"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_6" }
+    potential = { ship_uses_destroyer_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_DRIVE_7"
+    power = -146
+    modifier = { ship_base_speed_mult = 3.441 ship_evasion_add = 27 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 114 sr_dark_matter = 6 }
+        upkeep = { energy = 1.140 alloys = 0.114 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_DRIVE_6"
+    size = small
+    icon = "GFX_ship_part_bl_drive_6"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_6" }
+    potential = { ship_uses_cruiser_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_DRIVE_7"
+    power = -292
+    modifier = { ship_base_speed_mult = 3.441 ship_evasion_add = 20 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 228 sr_dark_matter = 11 }
+        upkeep = { energy = 2.280 alloys = 0.228 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_DRIVE_6"
+    size = small
+    icon = "GFX_ship_part_bl_drive_6"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_6" }
+    potential = { ship_uses_battleship_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_DRIVE_7"
+    power = -585
+    modifier = { ship_base_speed_mult = 3.441 ship_evasion_add = 14 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 456 sr_dark_matter = 23 }
+        upkeep = { energy = 4.560 alloys = 0.456 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_DRIVE_6"
+    size = small
+    icon = "GFX_ship_part_bl_drive_6"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_6" }
+    potential = { ship_uses_titan_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_DRIVE_7"
+    power = -1169
+    modifier = { ship_base_speed_mult = 3.441 ship_evasion_add = 10 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 912 sr_dark_matter = 46 }
+        upkeep = { energy = 9.120 alloys = 0.912 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_DRIVE_6"
+    size = small
+    icon = "GFX_ship_part_bl_drive_6"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_6" }
+    potential = { ship_uses_colossus_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_DRIVE_7"
+    power = -1462
+    modifier = { ship_base_speed_mult = 3.441 ship_evasion_add = 6 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1824 sr_dark_matter = 91 }
+        upkeep = { energy = 18.240 alloys = 1.824 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_DRIVE_7"
+    size = small
+    icon = "GFX_ship_part_bl_drive_7"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_7" }
+    potential = { ship_uses_corvette_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_DRIVE_8"
+    power = -85
+    modifier = { ship_base_speed_mult = 3.974 ship_evasion_add = 37 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 72 sr_dark_matter = 4 }
+        upkeep = { energy = 0.720 alloys = 0.072 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_DRIVE_7"
+    size = small
+    icon = "GFX_ship_part_bl_drive_7"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_7" }
+    potential = { ship_uses_destroyer_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_DRIVE_8"
+    power = -170
+    modifier = { ship_base_speed_mult = 3.974 ship_evasion_add = 29 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 144 sr_dark_matter = 7 }
+        upkeep = { energy = 1.440 alloys = 0.144 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_DRIVE_7"
+    size = small
+    icon = "GFX_ship_part_bl_drive_7"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_7" }
+    potential = { ship_uses_cruiser_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_DRIVE_8"
+    power = -339
+    modifier = { ship_base_speed_mult = 3.974 ship_evasion_add = 22 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 288 sr_dark_matter = 14 }
+        upkeep = { energy = 2.880 alloys = 0.288 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_DRIVE_7"
+    size = small
+    icon = "GFX_ship_part_bl_drive_7"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_7" }
+    potential = { ship_uses_battleship_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_DRIVE_8"
+    power = -678
+    modifier = { ship_base_speed_mult = 3.974 ship_evasion_add = 15 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 576 sr_dark_matter = 29 }
+        upkeep = { energy = 5.760 alloys = 0.576 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_DRIVE_7"
+    size = small
+    icon = "GFX_ship_part_bl_drive_7"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_7" }
+    potential = { ship_uses_titan_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_DRIVE_8"
+    power = -1357
+    modifier = { ship_base_speed_mult = 3.974 ship_evasion_add = 11 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1152 sr_dark_matter = 58 }
+        upkeep = { energy = 11.520 alloys = 1.152 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_DRIVE_7"
+    size = small
+    icon = "GFX_ship_part_bl_drive_7"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_7" }
+    potential = { ship_uses_colossus_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_DRIVE_8"
+    power = -1696
+    modifier = { ship_base_speed_mult = 3.974 ship_evasion_add = 7 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2304 sr_dark_matter = 115 }
+        upkeep = { energy = 23.040 alloys = 2.304 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_DRIVE_8"
+    size = small
+    icon = "GFX_ship_part_bl_drive_8"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_8" }
+    potential = { ship_uses_corvette_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_DRIVE_9"
+    power = -98
+    modifier = { ship_base_speed_mult = 4.571 ship_evasion_add = 40 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 89 sr_dark_matter = 4 }
+        upkeep = { energy = 0.890 alloys = 0.089 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_DRIVE_8"
+    size = small
+    icon = "GFX_ship_part_bl_drive_8"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_8" }
+    potential = { ship_uses_destroyer_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_DRIVE_9"
+    power = -197
+    modifier = { ship_base_speed_mult = 4.571 ship_evasion_add = 32 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 178 sr_dark_matter = 9 }
+        upkeep = { energy = 1.780 alloys = 0.178 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_DRIVE_8"
+    size = small
+    icon = "GFX_ship_part_bl_drive_8"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_8" }
+    potential = { ship_uses_cruiser_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_DRIVE_9"
+    power = -393
+    modifier = { ship_base_speed_mult = 4.571 ship_evasion_add = 24 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 356 sr_dark_matter = 18 }
+        upkeep = { energy = 3.560 alloys = 0.356 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_DRIVE_8"
+    size = small
+    icon = "GFX_ship_part_bl_drive_8"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_8" }
+    potential = { ship_uses_battleship_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_DRIVE_9"
+    power = -787
+    modifier = { ship_base_speed_mult = 4.571 ship_evasion_add = 16 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 712 sr_dark_matter = 36 }
+        upkeep = { energy = 7.120 alloys = 0.712 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_DRIVE_8"
+    size = small
+    icon = "GFX_ship_part_bl_drive_8"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_8" }
+    potential = { ship_uses_titan_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_DRIVE_9"
+    power = -1574
+    modifier = { ship_base_speed_mult = 4.571 ship_evasion_add = 12 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1424 sr_dark_matter = 71 }
+        upkeep = { energy = 14.240 alloys = 1.424 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_DRIVE_8"
+    size = small
+    icon = "GFX_ship_part_bl_drive_8"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_8" }
+    potential = { ship_uses_colossus_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_DRIVE_9"
+    power = -1967
+    modifier = { ship_base_speed_mult = 4.571 ship_evasion_add = 8 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2848 sr_dark_matter = 142 }
+        upkeep = { energy = 28.480 alloys = 2.848 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_DRIVE_9"
+    size = small
+    icon = "GFX_ship_part_bl_drive_9"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_9" }
+    potential = { ship_uses_corvette_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_DRIVE_10"
+    power = -114
+    modifier = { ship_base_speed_mult = 5.239 ship_evasion_add = 43 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 112 sr_dark_matter = 6 }
+        upkeep = { energy = 1.120 alloys = 0.112 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_DRIVE_9"
+    size = small
+    icon = "GFX_ship_part_bl_drive_9"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_9" }
+    potential = { ship_uses_destroyer_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_DRIVE_10"
+    power = -228
+    modifier = { ship_base_speed_mult = 5.239 ship_evasion_add = 35 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 224 sr_dark_matter = 11 }
+        upkeep = { energy = 2.240 alloys = 0.224 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_DRIVE_9"
+    size = small
+    icon = "GFX_ship_part_bl_drive_9"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_9" }
+    potential = { ship_uses_cruiser_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_DRIVE_10"
+    power = -456
+    modifier = { ship_base_speed_mult = 5.239 ship_evasion_add = 26 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 448 sr_dark_matter = 22 }
+        upkeep = { energy = 4.480 alloys = 0.448 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_DRIVE_9"
+    size = small
+    icon = "GFX_ship_part_bl_drive_9"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_9" }
+    potential = { ship_uses_battleship_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_DRIVE_10"
+    power = -913
+    modifier = { ship_base_speed_mult = 5.239 ship_evasion_add = 17 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 896 sr_dark_matter = 45 }
+        upkeep = { energy = 8.960 alloys = 0.896 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_DRIVE_9"
+    size = small
+    icon = "GFX_ship_part_bl_drive_9"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_9" }
+    potential = { ship_uses_titan_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_DRIVE_10"
+    power = -1825
+    modifier = { ship_base_speed_mult = 5.239 ship_evasion_add = 13 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1792 sr_dark_matter = 90 }
+        upkeep = { energy = 17.920 alloys = 1.792 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_DRIVE_9"
+    size = small
+    icon = "GFX_ship_part_bl_drive_9"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_9" }
+    potential = { ship_uses_colossus_thrusters = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_DRIVE_10"
+    power = -2282
+    modifier = { ship_base_speed_mult = 5.239 ship_evasion_add = 9 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 3584 sr_dark_matter = 179 }
+        upkeep = { energy = 35.840 alloys = 3.584 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_DRIVE_10"
+    size = small
+    icon = "GFX_ship_part_bl_drive_10"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_10" }
+    potential = { ship_uses_corvette_components = yes from = { country_uses_bio_ships = no } }
+    
+    power = -132
+    modifier = { ship_base_speed_mult = 5.988 ship_evasion_add = 47 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 140 sr_dark_matter = 7 }
+        upkeep = { energy = 1.400 alloys = 0.140 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_DRIVE_10"
+    size = small
+    icon = "GFX_ship_part_bl_drive_10"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_10" }
+    potential = { ship_uses_destroyer_components = yes from = { country_uses_bio_ships = no } }
+    
+    power = -265
+    modifier = { ship_base_speed_mult = 5.988 ship_evasion_add = 38 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 280 sr_dark_matter = 14 }
+        upkeep = { energy = 2.800 alloys = 0.280 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_DRIVE_10"
+    size = small
+    icon = "GFX_ship_part_bl_drive_10"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_10" }
+    potential = { ship_uses_cruiser_components = yes from = { country_uses_bio_ships = no } }
+    
+    power = -529
+    modifier = { ship_base_speed_mult = 5.988 ship_evasion_add = 28 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 560 sr_dark_matter = 28 }
+        upkeep = { energy = 5.600 alloys = 0.560 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_DRIVE_10"
+    size = small
+    icon = "GFX_ship_part_bl_drive_10"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_10" }
+    potential = { ship_uses_battleship_thrusters = yes from = { country_uses_bio_ships = no } }
+    
+    power = -1059
+    modifier = { ship_base_speed_mult = 5.988 ship_evasion_add = 19 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 1120 sr_dark_matter = 56 }
+        upkeep = { energy = 11.200 alloys = 1.120 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_DRIVE_10"
+    size = small
+    icon = "GFX_ship_part_bl_drive_10"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_10" }
+    potential = { ship_uses_titan_thrusters = yes from = { country_uses_bio_ships = no } }
+    
+    power = -2117
+    modifier = { ship_base_speed_mult = 5.988 ship_evasion_add = 14 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 2240 sr_dark_matter = 112 }
+        upkeep = { energy = 22.400 alloys = 2.240 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_DRIVE_10"
+    size = small
+    icon = "GFX_ship_part_bl_drive_10"
+    icon_frame = 1
+    component_set = "thruster_components"
+    prerequisites = { "tech_bl_drive_10" }
+    potential = { ship_uses_colossus_thrusters = yes from = { country_uses_bio_ships = no } }
+    
+    power = -2647
+    modifier = { ship_base_speed_mult = 5.988 ship_evasion_add = 10 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 4480 sr_dark_matter = 224 }
+        upkeep = { energy = 44.800 alloys = 4.480 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_REACTOR_1"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_1"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_1" }
+    potential = { ship_uses_corvette_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_REACTOR_2"
+    power = 370
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 46 sr_dark_matter = 2 }
+        upkeep = { energy = 0.460 alloys = 0.046 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_REACTOR_1"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_1"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_1" }
+    potential = { ship_uses_destroyer_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_REACTOR_2"
+    power = 715
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 89 sr_dark_matter = 4 }
+        upkeep = { energy = 0.890 alloys = 0.089 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_REACTOR_1"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_1"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_1" }
+    potential = { ship_uses_cruiser_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_REACTOR_2"
+    power = 1339
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 167 sr_dark_matter = 8 }
+        upkeep = { energy = 1.670 alloys = 0.167 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_REACTOR_1"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_1"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_1" }
+    potential = { ship_uses_battleship_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_REACTOR_2"
+    power = 2600
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 325 sr_dark_matter = 16 }
+        upkeep = { energy = 3.250 alloys = 0.325 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_REACTOR_1"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_1"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_1" }
+    potential = { ship_uses_titan_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_REACTOR_2"
+    power = 5460
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 682 sr_dark_matter = 34 }
+        upkeep = { energy = 6.820 alloys = 0.682 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_JUGGERNAUT_REACTOR_1"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_1"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_1" }
+    potential = { ship_uses_juggernaut_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_JUGGERNAUT_REACTOR_2"
+    power = 18590
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 2324 sr_dark_matter = 116 }
+        upkeep = { energy = 23.240 alloys = 2.324 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_REACTOR_1"
+    size = large
+    icon = "GFX_ship_part_bl_reactor_1"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_1" }
+    potential = { ship_uses_platform_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_PLATFORM_REACTOR_2"
+    power = 975
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 122 sr_dark_matter = 6 }
+        upkeep = { energy = 1.220 alloys = 0.122 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_REACTOR_1"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_1"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_1" }
+    potential = { ship_uses_colossus_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_REACTOR_2"
+    power = 13000
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1625 sr_dark_matter = 81 }
+        upkeep = { energy = 16.250 alloys = 1.625 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_ION_CANNON_REACTOR_1"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_1"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_1" }
+    potential = { ship_uses_ion_cannon_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_ION_CANNON_REACTOR_2"
+    power = 2600
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 325 sr_dark_matter = 16 }
+        upkeep = { energy = 3.250 alloys = 0.325 }
+    }
+    ai_weight = { weight = 7 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_REACTOR_2"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_2"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_2" }
+    potential = { ship_uses_corvette_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_REACTOR_3"
+    power = 482
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 60 sr_dark_matter = 3 }
+        upkeep = { energy = 0.600 alloys = 0.060 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_REACTOR_2"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_2"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_2" }
+    potential = { ship_uses_destroyer_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_REACTOR_3"
+    power = 930
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 116 sr_dark_matter = 6 }
+        upkeep = { energy = 1.160 alloys = 0.116 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_REACTOR_2"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_2"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_2" }
+    potential = { ship_uses_cruiser_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_REACTOR_3"
+    power = 1741
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 218 sr_dark_matter = 11 }
+        upkeep = { energy = 2.180 alloys = 0.218 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_REACTOR_2"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_2"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_2" }
+    potential = { ship_uses_battleship_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_REACTOR_3"
+    power = 3380
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 422 sr_dark_matter = 21 }
+        upkeep = { energy = 4.220 alloys = 0.422 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_REACTOR_2"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_2"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_2" }
+    potential = { ship_uses_titan_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_REACTOR_3"
+    power = 7098
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 887 sr_dark_matter = 44 }
+        upkeep = { energy = 8.870 alloys = 0.887 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_JUGGERNAUT_REACTOR_2"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_2"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_2" }
+    potential = { ship_uses_juggernaut_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_JUGGERNAUT_REACTOR_3"
+    power = 24167
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 3021 sr_dark_matter = 151 }
+        upkeep = { energy = 30.210 alloys = 3.021 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_REACTOR_2"
+    size = large
+    icon = "GFX_ship_part_bl_reactor_2"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_2" }
+    potential = { ship_uses_platform_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_PLATFORM_REACTOR_3"
+    power = 1268
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 158 sr_dark_matter = 8 }
+        upkeep = { energy = 1.580 alloys = 0.158 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_REACTOR_2"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_2"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_2" }
+    potential = { ship_uses_colossus_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_REACTOR_3"
+    power = 16900
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 2112 sr_dark_matter = 106 }
+        upkeep = { energy = 21.120 alloys = 2.112 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_ION_CANNON_REACTOR_2"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_2"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_2" }
+    potential = { ship_uses_ion_cannon_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_ION_CANNON_REACTOR_3"
+    power = 3380
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 422 sr_dark_matter = 21 }
+        upkeep = { energy = 4.220 alloys = 0.422 }
+    }
+    ai_weight = { weight = 8 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_REACTOR_3"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_3"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_3" }
+    potential = { ship_uses_corvette_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_REACTOR_4"
+    power = 626
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 78 sr_dark_matter = 4 }
+        upkeep = { energy = 0.780 alloys = 0.078 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_REACTOR_3"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_3"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_3" }
+    potential = { ship_uses_destroyer_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_REACTOR_4"
+    power = 1208
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 151 sr_dark_matter = 8 }
+        upkeep = { energy = 1.510 alloys = 0.151 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_REACTOR_3"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_3"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_3" }
+    potential = { ship_uses_cruiser_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_REACTOR_4"
+    power = 2263
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 283 sr_dark_matter = 14 }
+        upkeep = { energy = 2.830 alloys = 0.283 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_REACTOR_3"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_3"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_3" }
+    potential = { ship_uses_battleship_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_REACTOR_4"
+    power = 4394
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 549 sr_dark_matter = 27 }
+        upkeep = { energy = 5.490 alloys = 0.549 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_REACTOR_3"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_3"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_3" }
+    potential = { ship_uses_titan_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_REACTOR_4"
+    power = 9227
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1153 sr_dark_matter = 58 }
+        upkeep = { energy = 11.530 alloys = 1.153 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_JUGGERNAUT_REACTOR_3"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_3"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_3" }
+    potential = { ship_uses_juggernaut_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_JUGGERNAUT_REACTOR_4"
+    power = 31417
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 3927 sr_dark_matter = 196 }
+        upkeep = { energy = 39.270 alloys = 3.927 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_REACTOR_3"
+    size = large
+    icon = "GFX_ship_part_bl_reactor_3"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_3" }
+    potential = { ship_uses_platform_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_PLATFORM_REACTOR_4"
+    power = 1648
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 206 sr_dark_matter = 10 }
+        upkeep = { energy = 2.060 alloys = 0.206 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_REACTOR_3"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_3"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_3" }
+    potential = { ship_uses_colossus_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_REACTOR_4"
+    power = 21970
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 2746 sr_dark_matter = 137 }
+        upkeep = { energy = 27.460 alloys = 2.746 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_ION_CANNON_REACTOR_3"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_3"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_3" }
+    potential = { ship_uses_ion_cannon_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_ION_CANNON_REACTOR_4"
+    power = 4394
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 549 sr_dark_matter = 27 }
+        upkeep = { energy = 5.490 alloys = 0.549 }
+    }
+    ai_weight = { weight = 9 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_REACTOR_4"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_4"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_4" }
+    potential = { ship_uses_corvette_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_REACTOR_5"
+    power = 814
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 102 sr_dark_matter = 5 }
+        upkeep = { energy = 1.020 alloys = 0.102 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_REACTOR_4"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_4"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_4" }
+    potential = { ship_uses_destroyer_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_REACTOR_5"
+    power = 1571
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 196 sr_dark_matter = 10 }
+        upkeep = { energy = 1.960 alloys = 0.196 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_REACTOR_4"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_4"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_4" }
+    potential = { ship_uses_cruiser_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_REACTOR_5"
+    power = 2942
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 368 sr_dark_matter = 18 }
+        upkeep = { energy = 3.680 alloys = 0.368 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_REACTOR_4"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_4"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_4" }
+    potential = { ship_uses_battleship_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_REACTOR_5"
+    power = 5712
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 714 sr_dark_matter = 36 }
+        upkeep = { energy = 7.140 alloys = 0.714 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_REACTOR_4"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_4"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_4" }
+    potential = { ship_uses_titan_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_REACTOR_5"
+    power = 11996
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1500 sr_dark_matter = 75 }
+        upkeep = { energy = 15.000 alloys = 1.500 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_JUGGERNAUT_REACTOR_4"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_4"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_4" }
+    potential = { ship_uses_juggernaut_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_JUGGERNAUT_REACTOR_5"
+    power = 40842
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 5105 sr_dark_matter = 255 }
+        upkeep = { energy = 51.050 alloys = 5.105 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_REACTOR_4"
+    size = large
+    icon = "GFX_ship_part_bl_reactor_4"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_4" }
+    potential = { ship_uses_platform_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_PLATFORM_REACTOR_5"
+    power = 2142
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 268 sr_dark_matter = 13 }
+        upkeep = { energy = 2.680 alloys = 0.268 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_REACTOR_4"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_4"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_4" }
+    potential = { ship_uses_colossus_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_REACTOR_5"
+    power = 28561
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 3570 sr_dark_matter = 178 }
+        upkeep = { energy = 35.700 alloys = 3.570 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_ION_CANNON_REACTOR_4"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_4"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_4" }
+    potential = { ship_uses_ion_cannon_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_ION_CANNON_REACTOR_5"
+    power = 5712
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 714 sr_dark_matter = 36 }
+        upkeep = { energy = 7.140 alloys = 0.714 }
+    }
+    ai_weight = { weight = 10 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_REACTOR_5"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_5"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_5" }
+    potential = { ship_uses_corvette_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_REACTOR_6"
+    power = 1058
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 132 sr_dark_matter = 7 }
+        upkeep = { energy = 1.320 alloys = 0.132 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_REACTOR_5"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_5"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_5" }
+    potential = { ship_uses_destroyer_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_REACTOR_6"
+    power = 2042
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 255 sr_dark_matter = 13 }
+        upkeep = { energy = 2.550 alloys = 0.255 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_REACTOR_5"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_5"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_5" }
+    potential = { ship_uses_cruiser_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_REACTOR_6"
+    power = 3824
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 478 sr_dark_matter = 24 }
+        upkeep = { energy = 4.780 alloys = 0.478 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_REACTOR_5"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_5"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_5" }
+    potential = { ship_uses_battleship_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_REACTOR_6"
+    power = 7426
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 928 sr_dark_matter = 46 }
+        upkeep = { energy = 9.280 alloys = 0.928 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_REACTOR_5"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_5"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_5" }
+    potential = { ship_uses_titan_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_REACTOR_6"
+    power = 15594
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1949 sr_dark_matter = 97 }
+        upkeep = { energy = 19.490 alloys = 1.949 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_JUGGERNAUT_REACTOR_5"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_5"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_5" }
+    potential = { ship_uses_juggernaut_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_JUGGERNAUT_REACTOR_6"
+    power = 53095
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 6637 sr_dark_matter = 332 }
+        upkeep = { energy = 66.370 alloys = 6.637 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_REACTOR_5"
+    size = large
+    icon = "GFX_ship_part_bl_reactor_5"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_5" }
+    potential = { ship_uses_platform_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_PLATFORM_REACTOR_6"
+    power = 2785
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 348 sr_dark_matter = 17 }
+        upkeep = { energy = 3.480 alloys = 0.348 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_REACTOR_5"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_5"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_5" }
+    potential = { ship_uses_colossus_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_REACTOR_6"
+    power = 37129
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 4641 sr_dark_matter = 232 }
+        upkeep = { energy = 46.410 alloys = 4.641 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_ION_CANNON_REACTOR_5"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_5"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_5" }
+    potential = { ship_uses_ion_cannon_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_ION_CANNON_REACTOR_6"
+    power = 7426
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 928 sr_dark_matter = 46 }
+        upkeep = { energy = 9.280 alloys = 0.928 }
+    }
+    ai_weight = { weight = 11 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_REACTOR_6"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_6"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_6" }
+    potential = { ship_uses_corvette_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_REACTOR_7"
+    power = 1376
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 172 sr_dark_matter = 9 }
+        upkeep = { energy = 1.720 alloys = 0.172 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_REACTOR_6"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_6"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_6" }
+    potential = { ship_uses_destroyer_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_REACTOR_7"
+    power = 2655
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 332 sr_dark_matter = 17 }
+        upkeep = { energy = 3.320 alloys = 0.332 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_REACTOR_6"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_6"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_6" }
+    potential = { ship_uses_cruiser_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_REACTOR_7"
+    power = 4972
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 622 sr_dark_matter = 31 }
+        upkeep = { energy = 6.220 alloys = 0.622 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_REACTOR_6"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_6"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_6" }
+    potential = { ship_uses_battleship_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_REACTOR_7"
+    power = 9654
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1207 sr_dark_matter = 60 }
+        upkeep = { energy = 12.070 alloys = 1.207 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_REACTOR_6"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_6"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_6" }
+    potential = { ship_uses_titan_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_REACTOR_7"
+    power = 20273
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 2534 sr_dark_matter = 127 }
+        upkeep = { energy = 25.340 alloys = 2.534 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_JUGGERNAUT_REACTOR_6"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_6"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_6" }
+    potential = { ship_uses_juggernaut_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_JUGGERNAUT_REACTOR_7"
+    power = 69023
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 8628 sr_dark_matter = 431 }
+        upkeep = { energy = 86.280 alloys = 8.628 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_REACTOR_6"
+    size = large
+    icon = "GFX_ship_part_bl_reactor_6"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_6" }
+    potential = { ship_uses_platform_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_PLATFORM_REACTOR_7"
+    power = 3620
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 452 sr_dark_matter = 23 }
+        upkeep = { energy = 4.520 alloys = 0.452 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_REACTOR_6"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_6"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_6" }
+    potential = { ship_uses_colossus_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_REACTOR_7"
+    power = 48268
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 6034 sr_dark_matter = 302 }
+        upkeep = { energy = 60.340 alloys = 6.034 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_ION_CANNON_REACTOR_6"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_6"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_6" }
+    potential = { ship_uses_ion_cannon_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_ION_CANNON_REACTOR_7"
+    power = 9654
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1207 sr_dark_matter = 60 }
+        upkeep = { energy = 12.070 alloys = 1.207 }
+    }
+    ai_weight = { weight = 12 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_REACTOR_7"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_7"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_7" }
+    potential = { ship_uses_corvette_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_REACTOR_8"
+    power = 1788
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 224 sr_dark_matter = 11 }
+        upkeep = { energy = 2.240 alloys = 0.224 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_REACTOR_7"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_7"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_7" }
+    potential = { ship_uses_destroyer_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_REACTOR_8"
+    power = 3451
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 431 sr_dark_matter = 22 }
+        upkeep = { energy = 4.310 alloys = 0.431 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_REACTOR_7"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_7"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_7" }
+    potential = { ship_uses_cruiser_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_REACTOR_8"
+    power = 6463
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 808 sr_dark_matter = 40 }
+        upkeep = { energy = 8.080 alloys = 0.808 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_REACTOR_7"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_7"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_7" }
+    potential = { ship_uses_battleship_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_REACTOR_8"
+    power = 12550
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1569 sr_dark_matter = 78 }
+        upkeep = { energy = 15.690 alloys = 1.569 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_REACTOR_7"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_7"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_7" }
+    potential = { ship_uses_titan_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_REACTOR_8"
+    power = 26354
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 3294 sr_dark_matter = 165 }
+        upkeep = { energy = 32.940 alloys = 3.294 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_JUGGERNAUT_REACTOR_7"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_7"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_7" }
+    potential = { ship_uses_juggernaut_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_JUGGERNAUT_REACTOR_8"
+    power = 89730
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 11216 sr_dark_matter = 561 }
+        upkeep = { energy = 112.160 alloys = 11.216 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_REACTOR_7"
+    size = large
+    icon = "GFX_ship_part_bl_reactor_7"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_7" }
+    potential = { ship_uses_platform_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_PLATFORM_REACTOR_8"
+    power = 4706
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 588 sr_dark_matter = 29 }
+        upkeep = { energy = 5.880 alloys = 0.588 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_REACTOR_7"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_7"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_7" }
+    potential = { ship_uses_colossus_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_REACTOR_8"
+    power = 62749
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 7844 sr_dark_matter = 392 }
+        upkeep = { energy = 78.440 alloys = 7.844 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_ION_CANNON_REACTOR_7"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_7"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_7" }
+    potential = { ship_uses_ion_cannon_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_ION_CANNON_REACTOR_8"
+    power = 12550
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1569 sr_dark_matter = 78 }
+        upkeep = { energy = 15.690 alloys = 1.569 }
+    }
+    ai_weight = { weight = 13 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_REACTOR_8"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_8"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_8" }
+    potential = { ship_uses_corvette_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_REACTOR_9"
+    power = 2325
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 291 sr_dark_matter = 15 }
+        upkeep = { energy = 2.910 alloys = 0.291 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_REACTOR_8"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_8"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_8" }
+    potential = { ship_uses_destroyer_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_REACTOR_9"
+    power = 4487
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 561 sr_dark_matter = 28 }
+        upkeep = { energy = 5.610 alloys = 0.561 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_REACTOR_8"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_8"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_8" }
+    potential = { ship_uses_cruiser_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_REACTOR_9"
+    power = 8402
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1050 sr_dark_matter = 52 }
+        upkeep = { energy = 10.500 alloys = 1.050 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_REACTOR_8"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_8"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_8" }
+    potential = { ship_uses_battleship_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_REACTOR_9"
+    power = 16315
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 2039 sr_dark_matter = 102 }
+        upkeep = { energy = 20.390 alloys = 2.039 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_REACTOR_8"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_8"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_8" }
+    potential = { ship_uses_titan_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_REACTOR_9"
+    power = 34261
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 4283 sr_dark_matter = 214 }
+        upkeep = { energy = 42.830 alloys = 4.283 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_JUGGERNAUT_REACTOR_8"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_8"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_8" }
+    potential = { ship_uses_juggernaut_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_JUGGERNAUT_REACTOR_9"
+    power = 116649
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 14581 sr_dark_matter = 729 }
+        upkeep = { energy = 145.810 alloys = 14.581 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_REACTOR_8"
+    size = large
+    icon = "GFX_ship_part_bl_reactor_8"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_8" }
+    potential = { ship_uses_platform_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_PLATFORM_REACTOR_9"
+    power = 6118
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 765 sr_dark_matter = 38 }
+        upkeep = { energy = 7.650 alloys = 0.765 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_REACTOR_8"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_8"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_8" }
+    potential = { ship_uses_colossus_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_REACTOR_9"
+    power = 81573
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 10197 sr_dark_matter = 510 }
+        upkeep = { energy = 101.970 alloys = 10.197 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_ION_CANNON_REACTOR_8"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_8"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_8" }
+    potential = { ship_uses_ion_cannon_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_ION_CANNON_REACTOR_9"
+    power = 16315
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 2039 sr_dark_matter = 102 }
+        upkeep = { energy = 20.390 alloys = 2.039 }
+    }
+    ai_weight = { weight = 14 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_REACTOR_9"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_9"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_9" }
+    potential = { ship_uses_corvette_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CORVETTE_REACTOR_10"
+    power = 3022
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 378 sr_dark_matter = 19 }
+        upkeep = { energy = 3.780 alloys = 0.378 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_REACTOR_9"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_9"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_9" }
+    potential = { ship_uses_destroyer_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_DESTROYER_REACTOR_10"
+    power = 5832
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 729 sr_dark_matter = 36 }
+        upkeep = { energy = 7.290 alloys = 0.729 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_REACTOR_9"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_9"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_9" }
+    potential = { ship_uses_cruiser_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_CRUISER_REACTOR_10"
+    power = 10923
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1365 sr_dark_matter = 68 }
+        upkeep = { energy = 13.650 alloys = 1.365 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_REACTOR_9"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_9"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_9" }
+    potential = { ship_uses_battleship_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_BATTLESHIP_REACTOR_10"
+    power = 21209
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 2651 sr_dark_matter = 133 }
+        upkeep = { energy = 26.510 alloys = 2.651 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_REACTOR_9"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_9"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_9" }
+    potential = { ship_uses_titan_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_TITAN_REACTOR_10"
+    power = 44539
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 5567 sr_dark_matter = 278 }
+        upkeep = { energy = 55.670 alloys = 5.567 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_JUGGERNAUT_REACTOR_9"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_9"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_9" }
+    potential = { ship_uses_juggernaut_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_JUGGERNAUT_REACTOR_10"
+    power = 151644
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 18956 sr_dark_matter = 948 }
+        upkeep = { energy = 189.560 alloys = 18.956 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_REACTOR_9"
+    size = large
+    icon = "GFX_ship_part_bl_reactor_9"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_9" }
+    potential = { ship_uses_platform_reactors = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_PLATFORM_REACTOR_10"
+    power = 7953
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 994 sr_dark_matter = 50 }
+        upkeep = { energy = 9.940 alloys = 0.994 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_REACTOR_9"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_9"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_9" }
+    potential = { ship_uses_colossus_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_COLOSSUS_REACTOR_10"
+    power = 106045
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 13256 sr_dark_matter = 663 }
+        upkeep = { energy = 132.560 alloys = 13.256 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_ION_CANNON_REACTOR_9"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_9"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_9" }
+    potential = { ship_uses_ion_cannon_components = yes from = { country_uses_bio_ships = no } }
+    upgrades_to = "BL_ION_CANNON_REACTOR_10"
+    power = 21209
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 2651 sr_dark_matter = 133 }
+        upkeep = { energy = 26.510 alloys = 2.651 }
+    }
+    ai_weight = { weight = 15 }
+}
+
+utility_component_template = {
+    key = "BL_CORVETTE_REACTOR_10"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_10"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_10" }
+    potential = { ship_uses_corvette_reactors = yes from = { country_uses_bio_ships = no } }
+    
+    power = 3929
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 491 sr_dark_matter = 25 }
+        upkeep = { energy = 4.910 alloys = 0.491 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_DESTROYER_REACTOR_10"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_10"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_10" }
+    potential = { ship_uses_destroyer_reactors = yes from = { country_uses_bio_ships = no } }
+    
+    power = 7582
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 948 sr_dark_matter = 47 }
+        upkeep = { energy = 9.480 alloys = 0.948 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_CRUISER_REACTOR_10"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_10"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_10" }
+    potential = { ship_uses_cruiser_reactors = yes from = { country_uses_bio_ships = no } }
+    
+    power = 14199
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1775 sr_dark_matter = 89 }
+        upkeep = { energy = 17.750 alloys = 1.775 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_BATTLESHIP_REACTOR_10"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_10"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_10" }
+    potential = { ship_uses_battleship_reactors = yes from = { country_uses_bio_ships = no } }
+    
+    power = 27572
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 3446 sr_dark_matter = 172 }
+        upkeep = { energy = 34.460 alloys = 3.446 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_TITAN_REACTOR_10"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_10"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_10" }
+    potential = { ship_uses_titan_reactors = yes from = { country_uses_bio_ships = no } }
+    
+    power = 57901
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 7238 sr_dark_matter = 362 }
+        upkeep = { energy = 72.380 alloys = 7.238 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_JUGGERNAUT_REACTOR_10"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_10"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_10" }
+    potential = { ship_uses_juggernaut_reactors = yes from = { country_uses_bio_ships = no } }
+    
+    power = 197138
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 24642 sr_dark_matter = 1232 }
+        upkeep = { energy = 246.420 alloys = 24.642 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_REACTOR_10"
+    size = large
+    icon = "GFX_ship_part_bl_reactor_10"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_10" }
+    potential = { ship_uses_platform_reactors = yes from = { country_uses_bio_ships = no } }
+    
+    power = 10339
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 1292 sr_dark_matter = 65 }
+        upkeep = { energy = 12.920 alloys = 1.292 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_COLOSSUS_REACTOR_10"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_10"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_10" }
+    potential = { ship_uses_colossus_components = yes from = { country_uses_bio_ships = no } }
+    
+    power = 137858
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 17232 sr_dark_matter = 862 }
+        upkeep = { energy = 172.320 alloys = 17.232 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_ION_CANNON_REACTOR_10"
+    size = small
+    icon = "GFX_ship_part_bl_reactor_10"
+    icon_frame = 1
+    component_set = "power_core"
+    prerequisites = { "tech_bl_reactor_10" }
+    potential = { ship_uses_ion_cannon_components = yes from = { country_uses_bio_ships = no } }
+    
+    power = 27572
+    
+    resources = {
+        category = ship_components
+        cost = { alloys = 3446 sr_dark_matter = 172 }
+        upkeep = { energy = 34.460 alloys = 3.446 }
+    }
+    ai_weight = { weight = 16 }
+}
+
+utility_component_template = {
+    key = "BL_SWARM_COMPUTER_1"
+    size = small
+    icon = "GFX_ship_part_bl_computer_swarm"
+    icon_frame = 1
+    power = -25
+    component_set = "combat_computers"
+    ship_behavior = "swarm"
+    upgrade_path = swarm
+    
+    potential = { is_arkship_ship = no ship_uses_swarm_role = yes }
+    prerequisites = { "tech_bl_computer_1"  }
+    resources = {
+        category = ship_components
+        cost = { alloys = 40 }
+    }
+    ship_modifier = { ship_fire_rate_mult = 0.22 ship_evasion_mult = 0.3 ship_speed_mult = 0.25 }
+    ai_tags = { brawler gunship }
+    ai_weight = { weight = 6 }
+}
+
+utility_component_template = {
+    key = "BL_TORPEDO_COMPUTER_1"
+    size = small
+    icon = "GFX_ship_part_bl_computer_torpedo"
+    icon_frame = 1
+    power = -25
+    component_set = "combat_computers"
+    ship_behavior = "torpedo"
+    upgrade_path = torpedo
+    
+    potential = { is_arkship_ship = no ship_uses_torpedo_role = yes }
+    prerequisites = { "tech_bl_computer_1" tech_torpedoes_1 }
+    resources = {
+        category = ship_components
+        cost = { alloys = 40 }
+    }
+    ship_modifier = { weapon_type_explosive_weapon_damage_mult = 0.22 ship_damage_against_starbases_mult = 1 ship_orbital_bombardment_mult = 1 ship_evasion_mult = 0.12 ship_tracking_add = 12 }
+    ai_tags = { explosive }
+    ai_weight = { weight = 6 }
+}
+
+utility_component_template = {
+    key = "BL_PICKET_COMPUTER_1"
+    size = small
+    icon = "GFX_ship_part_bl_computer_picket"
+    icon_frame = 1
+    power = -25
+    component_set = "combat_computers"
+    ship_behavior = "picket"
+    upgrade_path = picket
+    
+    potential = { is_arkship_ship = no ship_uses_picket_role = yes }
+    prerequisites = { "tech_bl_computer_1"  }
+    resources = {
+        category = ship_components
+        cost = { alloys = 40 }
+    }
+    ship_modifier = { ship_tracking_add = 45 ship_fire_rate_mult = 0.22 ship_evasion_mult = 0.12 }
+    ai_tags = { screen }
+    ai_weight = { weight = 6 }
+}
+
+utility_component_template = {
+    key = "BL_LINE_COMPUTER_1"
+    size = small
+    icon = "GFX_ship_part_bl_computer_line"
+    icon_frame = 1
+    power = -25
+    component_set = "combat_computers"
+    ship_behavior = "line"
+    upgrade_path = line
+    
+    potential = { is_arkship_ship = no ship_uses_line_role = yes NOT = { is_ship_size = paladin_ship } }
+    prerequisites = { "tech_bl_computer_1"  }
+    resources = {
+        category = ship_components
+        cost = { alloys = 40 }
+    }
+    ship_modifier = { ship_accuracy_add = 22 ship_fire_rate_mult = 0.25 ship_tracking_add = 12 }
+    ai_tags = { gunship }
+    ai_weight = { weight = 6 }
+}
+
+utility_component_template = {
+    key = "BL_ARTILLERY_COMPUTER_1"
+    size = small
+    icon = "GFX_ship_part_bl_computer_artillery"
+    icon_frame = 1
+    power = -25
+    component_set = "combat_computers"
+    ship_behavior = "artillery"
+    upgrade_path = artillery
+    
+    potential = { is_arkship_ship = no ship_uses_artillery_role = yes }
+    prerequisites = { "tech_bl_computer_1"  }
+    resources = {
+        category = ship_components
+        cost = { alloys = 40 }
+    }
+    ship_modifier = { ship_weapon_range_mult = 0.25 ship_fire_rate_mult = 0.25 ship_tracking_add = 12 }
+    ai_tags = { artillery energy_torpedoes }
+    ai_weight = { weight = 6 }
+}
+
+utility_component_template = {
+    key = "BL_CARRIER_COMPUTER_1"
+    size = small
+    icon = "GFX_ship_part_bl_computer_carrier"
+    icon_frame = 1
+    power = -25
+    component_set = "combat_computers"
+    ship_behavior = "carrier"
+    upgrade_path = carrier
+    
+    potential = { is_arkship_ship = no ship_uses_carrier_role = yes }
+    prerequisites = { "tech_bl_computer_1"  }
+    resources = {
+        category = ship_components
+        cost = { alloys = 40 }
+    }
+    ship_modifier = { ship_engagement_range_mult = 1.25 ship_fire_rate_mult = 0.10 ship_tracking_add = 12 }
+    ai_tags = { carrier }
+    ai_weight = { weight = 6 }
+}
+
+utility_component_template = {
+    key = "BL_PLATFORM_COMPUTER_1"
+    size = small
+    icon = "GFX_ship_part_bl_computer_platform"
+    icon_frame = 1
+    power = -25
+    component_set = "combat_computers"
+    ship_behavior = "platform"
+    
+    
+    potential = { is_arkship_ship = no ship_uses_platform_computers = yes }
+    prerequisites = { "tech_bl_computer_1"  }
+    resources = {
+        category = ship_components
+        cost = { alloys = 40 }
+    }
+    ship_modifier = { ship_fire_rate_mult = 0.4 ship_tracking_add = 40 ship_accuracy_add = 12 }
+    ai_tags = {  }
+    ai_weight = { weight = 6 }
+}
+
+utility_component_template = {
+    key = "BL_PALADIN_LINE_COMPUTER_1"
+    size = small
+    icon = "GFX_ship_part_bl_computer_paladin_line"
+    icon_frame = 1
+    power = -25
+    component_set = "combat_computers"
+    ship_behavior = "paladin_line"
+    upgrade_path = line
+    
+    potential = { is_arkship_ship = no is_ship_size = paladin_ship }
+    prerequisites = { "tech_bl_computer_1"  }
+    resources = {
+        category = ship_components
+        cost = { alloys = 40 }
+    }
+    ship_modifier = { ship_accuracy_add = 22 ship_fire_rate_mult = 0.25 ship_tracking_add = 12 }
+    ai_tags = { gunship }
+    ai_weight = { weight = 6 }
+}
+
+utility_component_template = {
+    key = "BL_BUFFER_COMPUTER_1"
+    size = small
+    icon = "GFX_ship_part_bl_computer_buffer"
+    icon_frame = 1
+    power = -25
+    component_set = "combat_computers"
+    ship_behavior = "swarm"
+    upgrade_path = buffer
+    target_type = target_allies
+    potential = { is_arkship_ship = no ship_uses_buffer_role = yes from = { country_uses_bio_ships = yes } }
+    prerequisites = { "tech_bl_computer_1"  }
+    resources = {
+        category = ship_components
+        cost = { food = 160 }
+    }
+    ship_modifier = { ship_evasion_mult = 0.25 buffer_role_weapon_fire_rate_mult = 0.25 }
+    ai_tags = { buffer_role }
+    ai_weight = { weight = 6 }
+}
+
+utility_component_template = {
+    key = "BL_DEBUFFER_COMPUTER_1"
+    size = small
+    icon = "GFX_ship_part_bl_computer_debuffer"
+    icon_frame = 1
+    power = -25
+    component_set = "combat_computers"
+    ship_behavior = "swarm"
+    upgrade_path = debuffer
+    
+    potential = { is_arkship_ship = no ship_uses_debuffer_role = yes from = { country_uses_bio_ships = yes } }
+    prerequisites = { "tech_bl_computer_1"  }
+    resources = {
+        category = ship_components
+        cost = { food = 160 }
+    }
+    ship_modifier = { debuffer_role_weapon_fire_rate_mult = 0.25 ship_accuracy_add = 22 }
+    ai_tags = { debuffer_role }
+    ai_weight = { weight = 6 }
+}

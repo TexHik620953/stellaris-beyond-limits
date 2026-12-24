@@ -1,0 +1,7 @@
+bl_settings = {
+    length = 1
+    icon = "GFX_edict_type_policy"
+    potential = { is_ai = no }
+    effect = { country_event = { id = bl_core.1 } }
+    ai_weight = { weight = 0 }
+}

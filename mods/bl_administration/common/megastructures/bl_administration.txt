@@ -1,0 +1,139 @@
+bl_hub_0 = {
+    entity = "construction_platform_entity"
+    construction_entity = "construction_platform_entity"
+    portrait = "GFX_megastructure_interstellar_assembly_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 1800
+    prerequisites = { "tech_bl_hub_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 5000 unity = 2500 }
+        upkeep = { energy = 10 }
+    }
+    
+    potential = { NOT = { has_global_flag = bl_off_administration } }
+    possible = {
+        exists = starbase
+        is_inside_border = from
+        has_no_non_gate_megastructure = yes
+        custom_tooltip = {
+            fail_text = bl_hub_unique
+            from = {
+                NOT = { has_country_flag = bl_hub_completed_site }
+                NOT = {
+                    any_owned_megastructure = {
+                        OR = { is_megastructure_type = bl_hub_0 is_megastructure_type = bl_hub_1 is_megastructure_type = bl_hub_2 is_megastructure_type = bl_hub_3 is_megastructure_type = bl_hub_4 is_megastructure_type = bl_hub_5 }
+                        solar_system = { NOT = { is_same_value = prevprevprev } }
+                    }
+                }
+            }
+        }
+    }
+    placement_rules = {
+        planet_possible = {
+            is_surveyed = { who = prev.from status = yes }
+            colonizable_planet = no
+            has_anomaly = no
+            is_asteroid = no
+            is_moon = no
+            is_star = no
+            is_ringworld = no
+            is_astral_scar = no
+            NOT = { has_planet_flag = megastructure }
+        }
+    }
+    on_build_complete = { from = { set_country_flag = bl_hub_completed_site } }
+    ai_weight = { factor = 5 }
+}
+
+bl_hub_1 = {
+    entity = "interstellar_assembly_stage_1_entity"
+    construction_entity = "interstellar_assembly_stage_1_entity"
+    portrait = "GFX_megastructure_interstellar_assembly_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 2160
+    prerequisites = { "tech_bl_hub_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 10000 unity = 5000 }
+        upkeep = { energy = 40 }
+    }
+    upgrade_from = { bl_hub_0 }
+    country_modifier = { empire_size_penalty_mult = -0.10 }
+}
+
+bl_hub_2 = {
+    entity = "interstellar_assembly_stage_2_entity"
+    construction_entity = "interstellar_assembly_stage_2_entity"
+    portrait = "GFX_megastructure_interstellar_assembly_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 2520
+    prerequisites = { "tech_bl_hub_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 15000 unity = 7500 }
+        upkeep = { energy = 70 }
+    }
+    upgrade_from = { bl_hub_1 }
+    country_modifier = { empire_size_penalty_mult = -0.20 }
+}
+
+bl_hub_3 = {
+    entity = "interstellar_assembly_stage_3_entity"
+    construction_entity = "interstellar_assembly_stage_3_entity"
+    portrait = "GFX_megastructure_interstellar_assembly_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 2880
+    prerequisites = { "tech_bl_hub_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 20000 unity = 10000 }
+        upkeep = { energy = 100 }
+    }
+    upgrade_from = { bl_hub_2 }
+    country_modifier = { empire_size_penalty_mult = -0.30 }
+}
+
+bl_hub_4 = {
+    entity = "interstellar_assembly_stage_4_entity"
+    construction_entity = "interstellar_assembly_stage_4_entity"
+    portrait = "GFX_megastructure_interstellar_assembly_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3240
+    prerequisites = { "tech_bl_hub_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 25000 unity = 12500 }
+        upkeep = { energy = 130 }
+    }
+    upgrade_from = { bl_hub_3 }
+    country_modifier = { empire_size_penalty_mult = -0.40 }
+}
+
+bl_hub_5 = {
+    entity = "interstellar_assembly_stage_4_entity"
+    construction_entity = "interstellar_assembly_stage_4_entity"
+    portrait = "GFX_megastructure_interstellar_assembly_background"
+    place_entity_on_planet_plane = no
+    entity_offset = { x = -27 y = -27 }
+    build_time = 3600
+    prerequisites = { "tech_bl_hub_1" }
+    show_prereqs = yes
+    resources = {
+        category = megastructures
+        cost = { alloys = 30000 unity = 15000 }
+        upkeep = { energy = 160 }
+    }
+    upgrade_from = { bl_hub_4 }
+    country_modifier = { empire_size_penalty_mult = -0.50 }
+}

@@ -1,0 +1,9 @@
+bl_bastion = {
+    icon = "GFX_starbase_recruitment_office"
+    construction_days = 720
+    category = sm_utility_cat
+    potential = { is_normal_starbase = yes exists = owner owner = { has_technology = tech_bl_stations_1 } }
+    resources = { category = starbase_buildings cost = { alloys = 1500 } upkeep = { energy = 15 } }
+    station_modifier = { starbase_defense_platform_capacity_add = 12 }
+    show_in_tech = "tech_bl_stations_1"
+}

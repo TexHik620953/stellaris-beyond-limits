@@ -1,0 +1,1259 @@
+tech_bl_psishield_1 = {
+    icon = tech_psionic_shield
+    area = society
+    category = { psionics }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_psionic_shield" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_psishield_2 = {
+    icon = tech_psionic_shield
+    area = society
+    category = { psionics }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_psishield_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_psishield_3 = {
+    icon = tech_psionic_shield
+    area = society
+    category = { psionics }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_psishield_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_psishield_4 = {
+    icon = tech_psionic_shield
+    area = society
+    category = { psionics }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_psishield_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_psishield_5 = {
+    icon = tech_psionic_shield
+    area = society
+    category = { psionics }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_psishield_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_psishield_6 = {
+    icon = tech_psionic_shield
+    area = society
+    category = { psionics }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_psishield_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_psishield_7 = {
+    icon = tech_psionic_shield
+    area = society
+    category = { psionics }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_psishield_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_psishield_8 = {
+    icon = tech_psionic_shield
+    area = society
+    category = { psionics }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_psishield_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_psishield_9 = {
+    icon = tech_psionic_shield
+    area = society
+    category = { psionics }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_psishield_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_psishield_10 = {
+    icon = tech_psionic_shield
+    area = society
+    category = { psionics }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_psishield_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_armor_1 = {
+    icon = tech_ship_armor_5
+    area = engineering
+    category = { materials }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_ship_armor_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_armor_2 = {
+    icon = tech_ship_armor_5
+    area = engineering
+    category = { materials }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_armor_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_armor_3 = {
+    icon = tech_ship_armor_5
+    area = engineering
+    category = { materials }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_armor_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_armor_4 = {
+    icon = tech_ship_armor_5
+    area = engineering
+    category = { materials }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_armor_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_armor_5 = {
+    icon = tech_ship_armor_5
+    area = engineering
+    category = { materials }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_armor_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_armor_6 = {
+    icon = tech_ship_armor_5
+    area = engineering
+    category = { materials }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_armor_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_armor_7 = {
+    icon = tech_ship_armor_5
+    area = engineering
+    category = { materials }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_armor_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_armor_8 = {
+    icon = tech_ship_armor_5
+    area = engineering
+    category = { materials }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_armor_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_armor_9 = {
+    icon = tech_ship_armor_5
+    area = engineering
+    category = { materials }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_armor_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_armor_10 = {
+    icon = tech_ship_armor_5
+    area = engineering
+    category = { materials }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_armor_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_shield_1 = {
+    icon = tech_dark_matter_deflector
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_dark_matter_deflector" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_shield_2 = {
+    icon = tech_dark_matter_deflector
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_shield_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_shield_3 = {
+    icon = tech_dark_matter_deflector
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_shield_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_shield_4 = {
+    icon = tech_dark_matter_deflector
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_shield_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_shield_5 = {
+    icon = tech_dark_matter_deflector
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_shield_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_shield_6 = {
+    icon = tech_dark_matter_deflector
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_shield_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_shield_7 = {
+    icon = tech_dark_matter_deflector
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_shield_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_shield_8 = {
+    icon = tech_dark_matter_deflector
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_shield_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_shield_9 = {
+    icon = tech_dark_matter_deflector
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_shield_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_shield_10 = {
+    icon = tech_dark_matter_deflector
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_shield_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_sensor_1 = {
+    icon = tech_sensors_4
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_sensors_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_sensor_2 = {
+    icon = tech_sensors_4
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_sensor_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_sensor_3 = {
+    icon = tech_sensors_4
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_sensor_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_sensor_4 = {
+    icon = tech_sensors_4
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_sensor_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_sensor_5 = {
+    icon = tech_sensors_4
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_sensor_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_sensor_6 = {
+    icon = tech_sensors_4
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_sensor_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_sensor_7 = {
+    icon = tech_sensors_4
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_sensor_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_sensor_8 = {
+    icon = tech_sensors_4
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_sensor_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_sensor_9 = {
+    icon = tech_sensors_4
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_sensor_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_sensor_10 = {
+    icon = tech_sensors_4
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_sensor_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_drive_1 = {
+    icon = tech_dark_matter_propulsion
+    area = engineering
+    category = { propulsion }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_dark_matter_propulsion" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_drive_2 = {
+    icon = tech_dark_matter_propulsion
+    area = engineering
+    category = { propulsion }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_drive_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_drive_3 = {
+    icon = tech_dark_matter_propulsion
+    area = engineering
+    category = { propulsion }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_drive_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_drive_4 = {
+    icon = tech_dark_matter_propulsion
+    area = engineering
+    category = { propulsion }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_drive_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_drive_5 = {
+    icon = tech_dark_matter_propulsion
+    area = engineering
+    category = { propulsion }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_drive_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_drive_6 = {
+    icon = tech_dark_matter_propulsion
+    area = engineering
+    category = { propulsion }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_drive_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_drive_7 = {
+    icon = tech_dark_matter_propulsion
+    area = engineering
+    category = { propulsion }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_drive_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_drive_8 = {
+    icon = tech_dark_matter_propulsion
+    area = engineering
+    category = { propulsion }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_drive_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_drive_9 = {
+    icon = tech_dark_matter_propulsion
+    area = engineering
+    category = { propulsion }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_drive_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_drive_10 = {
+    icon = tech_dark_matter_propulsion
+    area = engineering
+    category = { propulsion }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_drive_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_reactor_1 = {
+    icon = tech_dark_matter_power_core
+    area = physics
+    category = { particles }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_dark_matter_power_core" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_reactor_2 = {
+    icon = tech_dark_matter_power_core
+    area = physics
+    category = { particles }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_reactor_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_reactor_3 = {
+    icon = tech_dark_matter_power_core
+    area = physics
+    category = { particles }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_reactor_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_reactor_4 = {
+    icon = tech_dark_matter_power_core
+    area = physics
+    category = { particles }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_reactor_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_reactor_5 = {
+    icon = tech_dark_matter_power_core
+    area = physics
+    category = { particles }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_reactor_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_parts_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_reactor_6 = {
+    icon = tech_dark_matter_power_core
+    area = physics
+    category = { particles }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_reactor_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_reactor_7 = {
+    icon = tech_dark_matter_power_core
+    area = physics
+    category = { particles }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_reactor_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_reactor_8 = {
+    icon = tech_dark_matter_power_core
+    area = physics
+    category = { particles }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_reactor_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_reactor_9 = {
+    icon = tech_dark_matter_power_core
+    area = physics
+    category = { particles }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_reactor_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_reactor_10 = {
+    icon = tech_dark_matter_power_core
+    area = physics
+    category = { particles }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_reactor_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        country_uses_bio_ships = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_parts } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_parts_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_computer_1 = {
+    icon = tech_combat_computers_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { OR = { tech_combat_computers_3 tech_combat_computers_autonomous tech_precognition_interface } }
+    potential = {
+        NOT = { has_global_flag = bl_off_systems }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    
+    ai_weight = { factor = 1 }
+}

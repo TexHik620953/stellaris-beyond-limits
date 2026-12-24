@@ -1,0 +1,179 @@
+tech_bl_stations_1 = {
+    icon = tech_starbase_5
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_starbase_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_stations }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        
+    }
+    modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_stations_2 = {
+    icon = tech_starbase_5
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_stations_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_stations }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_stations_3 = {
+    icon = tech_starbase_5
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_stations_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_stations }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_stations_4 = {
+    icon = tech_starbase_5
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_stations_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_stations }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_stations_5 = {
+    icon = tech_starbase_5
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_stations_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_stations }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         NOT = { has_global_flag = bl_one_tier }
+    }
+    modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_stations_6 = {
+    icon = tech_starbase_5
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_stations_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_stations }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_stations_7 = {
+    icon = tech_starbase_5
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_stations_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_stations }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_stations_8 = {
+    icon = tech_starbase_5
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_stations_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_stations }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_stations_9 = {
+    icon = tech_starbase_5
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_stations_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_stations }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_stations_10 = {
+    icon = tech_starbase_5
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_stations_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_stations }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+         has_global_flag = bl_ten_tiers
+    }
+    modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
+    ai_weight = { factor = 1 }
+}

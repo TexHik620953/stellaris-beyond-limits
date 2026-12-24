@@ -1,0 +1,1241 @@
+tech_bl_lab_1 = {
+    icon = tech_basic_science_lab_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_basic_science_lab_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_forge_1 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_alloys_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_lab_2 = {
+    icon = tech_basic_science_lab_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_lab_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_forge_2 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_forge_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_lab_3 = {
+    icon = tech_basic_science_lab_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_lab_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_forge_3 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_forge_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_lab_4 = {
+    icon = tech_basic_science_lab_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_lab_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_forge_4 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_forge_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_lab_5 = {
+    icon = tech_basic_science_lab_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_lab_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_forge_5 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_forge_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_lab_6 = {
+    icon = tech_basic_science_lab_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_lab_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_forge_6 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_forge_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_lab_7 = {
+    icon = tech_basic_science_lab_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_lab_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_forge_7 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_forge_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_lab_8 = {
+    icon = tech_basic_science_lab_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_lab_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_forge_8 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_forge_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_lab_9 = {
+    icon = tech_basic_science_lab_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_lab_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_forge_9 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_forge_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_lab_10 = {
+    icon = tech_basic_science_lab_3
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_lab_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_forge_10 = {
+    icon = tech_alloys_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_forge_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_silo_1 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_construction_templates" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_silo_2 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_silo_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_silo_3 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_silo_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_silo_4 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_silo_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_silo_5 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_silo_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_silo_6 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_silo_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_silo_7 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_silo_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_silo_8 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_silo_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_silo_9 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_silo_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_silo_10 = {
+    icon = tech_construction_templates
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_silo_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fesilo_1 = {
+    icon = tech_fe_silo_2
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_fe_silo_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fesilo_2 = {
+    icon = tech_fe_silo_2
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fesilo_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fesilo_3 = {
+    icon = tech_fe_silo_2
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fesilo_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fesilo_4 = {
+    icon = tech_fe_silo_2
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fesilo_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fesilo_5 = {
+    icon = tech_fe_silo_2
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fesilo_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fesilo_6 = {
+    icon = tech_fe_silo_2
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fesilo_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fesilo_7 = {
+    icon = tech_fe_silo_2
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fesilo_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fesilo_8 = {
+    icon = tech_fe_silo_2
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fesilo_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fesilo_9 = {
+    icon = tech_fe_silo_2
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fesilo_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_fesilo_10 = {
+    icon = tech_fe_silo_2
+    area = physics
+    category = { field_manipulation }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_fesilo_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_felab_1 = {
+    icon = tech_fe_lab_2
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_fe_lab_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_felab_2 = {
+    icon = tech_fe_lab_2
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_felab_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_felab_3 = {
+    icon = tech_fe_lab_2
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_felab_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_felab_4 = {
+    icon = tech_fe_lab_2
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_felab_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_felab_5 = {
+    icon = tech_fe_lab_2
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_felab_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_felab_6 = {
+    icon = tech_fe_lab_2
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_felab_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_felab_7 = {
+    icon = tech_fe_lab_2
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_felab_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_felab_8 = {
+    icon = tech_fe_lab_2
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_felab_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_felab_9 = {
+    icon = tech_fe_lab_2
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_felab_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_felab_10 = {
+    icon = tech_fe_lab_2
+    area = physics
+    category = { computing }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_felab_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_feforge_1 = {
+    icon = tech_fe_forge_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 60000
+    weight = 25
+    
+    prerequisites = { "tech_fe_forge_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_feforge_2 = {
+    icon = tech_fe_forge_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 80000
+    weight = 25
+    
+    prerequisites = { "tech_bl_feforge_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_2
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_feforge_3 = {
+    icon = tech_fe_forge_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 100000
+    weight = 25
+    
+    prerequisites = { "tech_bl_feforge_2" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_3
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_feforge_4 = {
+    icon = tech_fe_forge_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 120000
+    weight = 25
+    
+    prerequisites = { "tech_bl_feforge_3" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_4
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_feforge_5 = {
+    icon = tech_fe_forge_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 140000
+    weight = 25
+    
+    prerequisites = { "tech_bl_feforge_4" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_buildings_5
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_feforge_6 = {
+    icon = tech_fe_forge_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 160000
+    weight = 25
+    
+    prerequisites = { "tech_bl_feforge_5" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_6
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_feforge_7 = {
+    icon = tech_fe_forge_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 180000
+    weight = 25
+    
+    prerequisites = { "tech_bl_feforge_6" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_7
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_feforge_8 = {
+    icon = tech_fe_forge_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 200000
+    weight = 25
+    
+    prerequisites = { "tech_bl_feforge_7" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_8
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_feforge_9 = {
+    icon = tech_fe_forge_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 220000
+    weight = 25
+    
+    prerequisites = { "tech_bl_feforge_8" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_9
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_feforge_10 = {
+    icon = tech_fe_forge_2
+    area = engineering
+    category = { industry }
+    tier = 5
+    cost = 240000
+    weight = 25
+    
+    prerequisites = { "tech_bl_feforge_9" }
+    potential = {
+        NOT = { has_global_flag = bl_off_buildings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        is_wilderness_empire = no NOT = { has_country_flag = cosmogenesis_aborted } OR = {
+            AND = { NOT = { has_global_flag = bl_custom_buildings } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_buildings_10
+        }
+    }
+    
+    ai_weight = { factor = 1 }
+}
