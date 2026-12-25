@@ -138,10 +138,10 @@ Housing: +3 districts. Drydock: +2 yards and +25% build speed with a shipyard mo
 
 ## traditions | Традиции
 До 11 деревьев и 13 бонусов стремления. Завершайте традиции и исследуйте «Синтез культур» после теории вознесения. Лимиты задаются при запуске игры.
-Мод изменяет topbar_traditions_view.gui. При 1280×800 загружайте UI Overhaul Dynamic первым, затем BL: Traditions. Откройте F3 и прокрутите вниз до третьего ряда и бонусов. В обратном порядке часть интерфейса обрезается.
+Мод изменяет topbar_traditions_view.gui. Загружайте UI Overhaul Dynamic первым, затем BL: Traditions. Откройте F3 и прокрутите вниз до третьего ряда и бонусов. В обратном порядке при 1280×800 и 1920×1080 третий ряд недоступен.
 EN
 Up to 11 trees and 13 ascension perks. Complete trees and research Cultural Synthesis after Ascension Theory. Limits apply at startup.
-Overrides topbar_traditions_view.gui. At 1280×800 load UI Overhaul Dynamic first, then BL: Traditions. Press F3 and scroll down for the third row and perks. The reverse order clips the interface at this resolution.
+Overrides topbar_traditions_view.gui. Load UI Overhaul Dynamic first, then BL: Traditions. Press F3 and scroll down for the third row and perks. The reverse order hides the third row at 1280×800 and 1920×1080.
 
 ## sections | Секции кораблей
 Пять вариантов: кормовые секции крейсера и линкора, центральные секции «Загадки», «Энигмы» и «Парадокса». Последние три требуют технологий Космогенеза.
