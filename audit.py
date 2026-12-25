@@ -91,6 +91,7 @@ def logs(path):
     missing_mods=0
     for line in path.read_text(errors="replace").splitlines():
         if "already exists" in line and ("zz_bl_links.txt" in line or "zz_bl_market.txt" in line):continue
+        if "zz_bl_yards.txt" in line and re.search(r"key: (titan|colossus|juggernaut)_(potential|possible)_construction already exists, using the one at",line):continue
         if "Could not find item in store backend." in line:continue
         if "Could not find files for mod:" in line and "/workshop/content/281990/" in line:
             missing_mods+=1

@@ -1,0 +1,156 @@
+bl_is_expeditionary_yard = {
+  OR = {
+    is_megastructure_type = bl_yard_1
+    is_megastructure_type = bl_yard_2
+    is_megastructure_type = bl_yard_3
+  }
+}
+
+titan_potential_construction = {
+	OR = {
+		is_scope_type = starbase
+		AND = {
+			is_scope_type = megastructure
+			OR = {
+				is_megastructure_type = mega_shipyard_3
+				is_megastructure_type = mega_shipyard_restored
+				bl_is_expeditionary_yard = yes
+			}
+		}
+	}
+}
+
+titan_possible_construction = {
+	if = {
+		limit = {
+			is_scope_type = megastructure
+		}
+		OR = {
+			is_megastructure_type = mega_shipyard_3
+			is_megastructure_type = mega_shipyard_restored
+			bl_is_expeditionary_yard = yes
+		}
+	}
+	else_if = {
+		limit = {
+			is_arkship_starbase = yes
+		}
+		custom_tooltip = {
+			fail_text = arkship_capital_shipyard_trigger
+			has_starbase_module = arkship_capital_shipyard
+		}
+	}
+	else = {
+		custom_tooltip = {
+			fail_text = starbase_citadel_trigger
+			is_scope_type = starbase
+			has_starbase_size >= starbase_citadel
+		}
+		custom_tooltip = {
+			fail_text = starbase_capital_yards_trigger
+			is_scope_type = starbase
+			has_starbase_building = capital_yards
+		}
+	}
+}
+
+colossus_potential_construction = {
+	OR = {
+		is_scope_type = starbase
+		AND = {
+			is_scope_type = megastructure
+			OR = {
+				is_megastructure_type = mega_shipyard_3
+				is_megastructure_type = mega_shipyard_restored
+				bl_is_expeditionary_yard = yes
+			}
+		}
+	}
+}
+
+colossus_possible_construction = {
+	if = {
+		limit = {
+			is_scope_type = megastructure
+		}
+		OR = {
+			is_megastructure_type = mega_shipyard_3
+			is_megastructure_type = mega_shipyard_restored
+			bl_is_expeditionary_yard = yes
+		}
+	}
+	else_if = {
+		limit = {
+			is_arkship_starbase = yes
+		}
+		custom_tooltip = {
+			fail_text = arkship_capital_shipyard_trigger
+			has_starbase_module = arkship_capital_shipyard
+		}
+	}
+	else = {
+		custom_tooltip = {
+			fail_text = starbase_citadel_trigger
+			is_scope_type = starbase
+			has_starbase_size >= starbase_citadel
+		}
+		custom_tooltip = {
+			fail_text = starbase_capital_yards_trigger
+			is_scope_type = starbase
+			has_starbase_building = capital_yards
+		}
+	}
+}
+
+juggernaut_potential_construction = {
+	OR = {
+		AND = {
+			is_scope_type = starbase
+			NOT = {
+				has_starbase_size = juggernaut
+			}
+		}
+		AND = {
+			is_scope_type = megastructure
+			OR = {
+				is_megastructure_type = mega_shipyard_3
+				is_megastructure_type = mega_shipyard_restored
+				bl_is_expeditionary_yard = yes
+			}
+		}
+	}
+}
+
+juggernaut_possible_construction = {
+	if = {
+		limit = {
+			is_scope_type = megastructure
+		}
+		OR = {
+			is_megastructure_type = mega_shipyard_3
+			is_megastructure_type = mega_shipyard_restored
+			bl_is_expeditionary_yard = yes
+		}
+	}
+	else_if = {
+		limit = {
+			is_arkship_starbase = yes
+		}
+		custom_tooltip = {
+			fail_text = arkship_capital_shipyard_trigger
+			has_starbase_module = arkship_capital_shipyard
+		}
+	}
+	else = {
+		custom_tooltip = {
+			fail_text = starbase_citadel_trigger
+			is_scope_type = starbase
+			has_starbase_size >= starbase_citadel
+		}
+		custom_tooltip = {
+			fail_text = starbase_capital_yards_trigger
+			is_scope_type = starbase
+			has_starbase_building = capital_yards
+		}
+	}
+}

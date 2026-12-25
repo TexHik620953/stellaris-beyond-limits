@@ -104,12 +104,14 @@ The first technology also unlocks the Defense Logistics Hub. This starbase build
 
 ## mega | Мегасооружения
 Стройте несколько мегасооружений одновременно и развивайте уже завершённые проекты.
+Экспедиционная мегаверфь I–III сохраняет возможность строить титаны, колоссы и джаггернауты при выполнении требований к кораблям. Моды, которые меняют те же проверки строительства, могут конфликтовать.
 После мегаинженерии «Параллельная сборка» I–X даёт +1 одновременный проект и +15% скорости строительства мегасооружений за ступень.
 Первые три исследования открывают по три стадии для шести сооружений: центра стратегической координации, художественной композиции, межзвёздной ассамблеи, научного комплекса, декомпрессора материи и мегаверфи. Нужны и исходные технологии.
 На третьей стадии научный комплекс производит по 800 исследований каждого вида, декомпрессор — 5 000 минералов, галерея — 1 000 единства. Остальные ветки усиливают флот, дипломатию и строительство кораблей.
 Внешние коллекторы сферы Дайсона V или восстановленной сферы повышают производство до 6 000 энергии. Стоимость — 25 000 сплавов и 10 000 единства.
 EN
 Build several megastructures at once and extend completed projects.
+Expeditionary Shipyards I–III retain Titan, Colossus and Juggernaut construction. Normal hull requirements apply. Mods overriding the same construction triggers may conflict.
 After Mega-Engineering, Parallel Assembly I–X adds one concurrent megastructure project and 15% build speed per level.
 The first three technologies unlock three upgrades each for the Strategic Coordination Center, Mega Art Installation, Interstellar Assembly, Science Nexus, Matter Decompressor and Mega Shipyard. Vanilla prerequisite technologies still apply.
 At stage three the nexus produces 800 research per field, the decompressor 5,000 minerals and the gallery 1,000 unity. Other lines improve fleets, diplomacy and shipbuilding.
@@ -150,8 +152,10 @@ The separate monitor.py tool in the repository measures elapsed time between mar
 Развивайте командиров, учёных и чиновников до уровня 20. Для локальных профилей 30 и 50 нужна отдельная настройка до запуска игры по инструкции на GitHub.
 Максимальный уровень 20. Дополнительный выбор черт на 12, 14, 16, 18 и 20 уровнях. После индивидуальной подготовки доступны три специализации для командиров, чиновников и учёных и отрицательная черта «Негибкие методы» (−10% опыта).
 Две повторяемые технологии до десяти раз дают +5 лет жизни или по одному месту для учёного, чиновника и командира. Лимит уровня действует при загрузке модуля независимо от запрета новых исследований.
+Значки показывают уровни 1–50 арабскими цифрами. При конфликтах значков загружайте Leaders после модов интерфейса.
 EN
 Develop commanders, scientists and officials up to level 20. Optional local profiles for 30 and 50 require setup before launch. See the GitHub guide.
+Numbered badges cover levels 1–50. Load Leaders after interface mods if badge sprites conflict.
 Level cap 20. Extra trait choices at 12, 14, 16, 18 and 20. Individual Training unlocks three class-specific traits and the negative trait Rigid Methods (−10% experience).
 Two technologies repeat up to ten times: +5 lifespan or +1 capacity each for scientists, officials and commanders. Disabling research leaves the level cap intact.
 
@@ -174,10 +178,10 @@ Complete tradition trees to unlock perk slots. Research Cultural Synthesis after
 Overrides topbar_traditions_view.gui. Load UI Overhaul Dynamic first, then BL: Traditions. Press F3 and scroll down for the third row and perks. The reverse order hides the third row at 1280×800 and 1920×1080.
 
 ## sections | Секции кораблей
-Получите дополнительный вспомогательный слот без изменения вооружения. Доступны две обычные секции и три для кораблей Космогенеза из The Machine Age.
-Пять вариантов: кормовые секции крейсера и линкора, центральные секции «Загадки», «Энигмы» и «Парадокса». Последние три требуют технологий Космогенеза.
-После отдельного исследования выберите секцию в конструкторе. Дополнительная вспомогательная ячейка за +25% сплавов к цене секции. Оружие, модель и точки крепления сохранены.
+Корма крейсера получает две ячейки ПВО (+2P), корма линкора — крупное орудие (+1L).
+Космогенез (The Machine Age): «Загадка» получает две торпедные установки (+2G), «Энигма» — два ангара (+2H), «Парадокс» — сверхкрупное орудие (+1X).
+Каждая секция сохраняет исходное вооружение и получает ещё одну вспомогательную ячейку. Цена секции в сплавах выше на 25%. После исследования откройте F10, выберите секцию BL и заполните новые ячейки. Проверьте старые проекты после обновления.
 EN
-Gain one auxiliary slot while keeping the original weapons. Choose from two standard sections and three Cosmogenesis sections from The Machine Age.
-Five variants: cruiser and battleship sterns plus Riddle, Enigma and Paradox cores. The last three require Cosmogenesis hull technologies.
-Research each variant and choose it in the ship designer. One extra auxiliary slot for 25% more section alloys. Original weapons, models and hardpoints retained.
+Cruiser stern: two extra point-defense slots (+2P). Battleship stern: one extra large weapon (+1L).
+Cosmogenesis (The Machine Age): Riddle adds two torpedo slots (+2G), Enigma two hangars (+2H), and Paradox one extra-large weapon (+1X).
+Each section keeps its original weapons and gains one auxiliary slot. Section alloy cost increases by 25%. After research, open F10, select the BL section and equip the new slots. Review existing designs after updating.

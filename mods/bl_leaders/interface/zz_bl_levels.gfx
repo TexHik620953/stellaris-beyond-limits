@@ -1,0 +1,5 @@
+spriteTypes = {
+    spriteType = { name = "GFX_leader_skill" texturefile = "gfx/interface/bl_levels_51.dds" noOfFrames = 51 }
+    spriteType = { name = "GFX_text_leader_skill" texturefile = "gfx/interface/bl_levels_51.dds" noOfFrames = 51 }
+    spriteType = { name = "GFX_outliner_leader_level" texturefile = "gfx/interface/bl_levels_50.dds" noOfFrames = 50 }
+}

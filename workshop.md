@@ -1,6 +1,6 @@
 # Beyond Limits — Steam Workshop
 
-Stellaris, App ID `281990`. Открытая бета 0.6.0.
+Stellaris, App ID `281990`. Открытая бета 0.6.1.
 
 Версия 0.6.0 расширяет Buildings до 41 ветки.
 В ходе бета-теста проверить в партии выбор черт после уровня 10, кольцо III,
@@ -65,7 +65,7 @@ Available in English and Russian.
 | leaders | Лидеры до 20 уровня, новые черты и исследования. | Level 20 leaders, new traits and research. |
 | rings | Пять зданий для колец III. | Five tier III orbital ring buildings. |
 | traditions | 11 деревьев и 13 бонусов стремления. | 11 trees and 13 ascension perks. |
-| sections | Пять секций кораблей с дополнительным вспомогательным слотом. | Five ship sections with an extra auxiliary slot. |
+| sections | Пять секций с дополнительным вооружением и вспомогательной ячейкой. | Five sections with extra weapons and an auxiliary slot. |
 | districts | Планировка районов: до шести дополнительных мест на подходящих колониях. | District planning adds up to six extra district slots on eligible colonies. |
 | worlds | Решения для расширения планет, сегментов кольца и сред обитания. | Decisions to expand planets, ring segments and habitats. |
 | fleets | Исследования вместимости флота и лимита командования. | Research naval capacity and fleet command limit upgrades. |

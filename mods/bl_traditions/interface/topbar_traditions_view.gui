@@ -19,19 +19,19 @@ guiTypes = {
 	# ASCENSION PERKS ENTRY POSITIONS
 	################################################################
 
-	positionType = { name = "ap_0" position = { x = 8 y = 4 } }
-	positionType = { name = "ap_1" position = { x = 61 y = 4 } }
-	positionType = { name = "ap_2" position = { x = 114 y = 4 } }
-	positionType = { name = "ap_3" position = { x = 167 y = 4 } }
-	positionType = { name = "ap_4" position = { x = 220 y = 4 } }
-	positionType = { name = "ap_5" position = { x = 8 y = 66 } }
-	positionType = { name = "ap_6" position = { x = 61 y = 66 } }
-	positionType = { name = "ap_7" position = { x = 114 y = 66 } }
-	positionType = { name = "ap_8" position = { x = 167 y = 66 } }
-	positionType = { name = "ap_9" position = { x = 220 y = 66 } }
-	positionType = { name = "ap_10" position = { x = 8 y = 128 } }
-	positionType = { name = "ap_11" position = { x = 61 y = 128 } }
-	positionType = { name = "ap_12" position = { x = 114 y = 128 } }
+	positionType = { name = "ap_0" position = { x = 8 y = 44 } }
+	positionType = { name = "ap_1" position = { x = 61 y = 44 } }
+	positionType = { name = "ap_2" position = { x = 114 y = 44 } }
+	positionType = { name = "ap_3" position = { x = 167 y = 44 } }
+	positionType = { name = "ap_4" position = { x = 220 y = 44 } }
+	positionType = { name = "ap_5" position = { x = 8 y = 106 } }
+	positionType = { name = "ap_6" position = { x = 61 y = 106 } }
+	positionType = { name = "ap_7" position = { x = 114 y = 106 } }
+	positionType = { name = "ap_8" position = { x = 167 y = 106 } }
+	positionType = { name = "ap_9" position = { x = 220 y = 106 } }
+	positionType = { name = "ap_10" position = { x = 61 y = 168 } }
+	positionType = { name = "ap_11" position = { x = 114 y = 168 } }
+	positionType = { name = "ap_12" position = { x = 167 y = 168 } }
 
 	containerWindowType = {
 		name = "traditions_ascension_perk_entry"
@@ -237,7 +237,7 @@ guiTypes = {
 			gridBoxType = {
 				name = "tradition_category_gridbox"
 				position = { x = @entries_column1 y = @entries_row1_y }
-				size = { width = 1250 height = 798 }
+				size = { width = 1250 height = 865 }
 				slotSize = { width = 314 height = 266 }
 				max_slots_horizontal = 4
 				format = "UPPER_LEFT"

@@ -23,6 +23,17 @@ ship_section_template = {
 		locatorname = "medium_gun_01"
 	}
 
+	component_slot = {
+		name = "BL_P_01"
+		template = "invisible_point_defence_turret"
+		locatorname = "medium_gun_01"
+	}
+	component_slot = {
+		name = "BL_P_02"
+		template = "invisible_point_defence_turret"
+		locatorname = "medium_gun_01"
+	}
+
 	aux_utility_slots = 3
 
 	resources = {
@@ -53,6 +64,12 @@ ship_section_template = {
 	component_slot = {
 		name = "LARGE_GUN_01"
 		template = "large_turret"
+		locatorname = "large_gun_01"
+	}
+
+	component_slot = {
+		name = "BL_L_01"
+		template = "invisible_large_turret"
 		locatorname = "large_gun_01"
 	}
 
@@ -134,6 +151,17 @@ ship_section_template = {
 	}
 
 	medium_utility_slots = 6
+	component_slot = {
+		name = "BL_G_01"
+		template = "invisible_missile_turret"
+		locatorname = "medium_gun_01"
+	}
+	component_slot = {
+		name = "BL_G_02"
+		template = "invisible_missile_turret"
+		locatorname = "medium_gun_02"
+	}
+
 	aux_utility_slots = 3
 
 	resources = {
@@ -218,6 +246,17 @@ ship_section_template = {
 	}
 
 	large_utility_slots = 8
+	component_slot = {
+		name = "BL_H_01"
+		template = "large_strike_craft"
+		locatorname = "medium_gun_03"
+	}
+	component_slot = {
+		name = "BL_H_02"
+		template = "large_strike_craft"
+		locatorname = "medium_gun_04"
+	}
+
 	aux_utility_slots = 4
 
 	resources = {
@@ -337,6 +376,12 @@ ship_section_template = {
 	}
 
 	large_utility_slots = 20
+	component_slot = {
+		name = "BL_X_01"
+		template = "invisible_extra_large_fixed"
+		locatorname = "root"
+	}
+
 	aux_utility_slots = 5
 
 	resources = {

@@ -1,4 +1,4 @@
-version="0.6.0"
+version="0.6.1"
 picture="thumbnail.png"
 tags={ "Gameplay" }
 name="Beyond Limits: Orbital Infrastructure"

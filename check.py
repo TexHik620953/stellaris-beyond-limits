@@ -210,7 +210,11 @@ def check(game):
         gfx = "\n".join(p.read_text() for p in (folder/"interface").glob("*.gfx"))
         generated = set(re.findall(r'name = "(GFX_\w+)"',gfx))
         for texture in set(re.findall(r'texturefile = "([^"]+)"',gfx)):
-            if '/ship_parts/' in texture:
+            if mod=="leaders" and "bl_levels_" in texture:
+                count=int(Path(texture).stem.split("_")[-1])
+                data=(folder/texture).read_bytes()
+                assert data[:4]==b'DDS ' and struct.unpack_from('<II',data,12)==(22,19*count)
+            elif '/ship_parts/' in texture:
                 data=(folder/texture).read_bytes()
                 assert data[:4]==b'DDS ' and struct.unpack_from('<II',data,12)==(58,58),texture
                 assert len(data)==128+58*58*4 and min(data[131::4])==0 and max(data[131::4])==255,texture
@@ -279,14 +283,27 @@ def check(game):
                 assert struct.unpack_from("<I",data,88)[0]==32 and len(data)==128+78*78*4,path
                 assert data[128:] not in textures, f"Duplicate building icon: {key}"
                 textures.add(data[128:])
+        if mod=="mega":
+            rules=(folder/"common/scripted_triggers/zz_bl_yards.txt").read_text()
+            assert set(re.findall(r"is_megastructure_type = (bl_yard_\d+)",rules))==set(re.findall(r"(?m)^(bl_yard_\d+) =",s))=={"bl_yard_1","bl_yard_2","bl_yard_3"}
+            assert rules.count("bl_is_expeditionary_yard = yes")==6
         if mod=="sections":
             assert s.count("ship_section_template = {")==5
             for body in re.findall(r"(?ms)^ship_section_template = \{.*?^}",s):
                 key=re.search(r'key = "(BL_\w+)"',body)[1]
                 assert key in strings[mod]
                 parent=next(block for block in re.findall(r"(?ms)^ship_section_template = \{.*?^}",read_dir(base/"section_templates")) if '"'+key[3:]+'"' in block)
-                for field in ("entity","ship_size","fits_on_slot","locatorname","template"):
+                for field in ("entity","ship_size","fits_on_slot"):
                     assert re.findall(rf"\b{field} = (\S+)",parent)==re.findall(rf"\b{field} = (\S+)",body)
+                hull=re.search(r"ship_size = (\w+)",body)[1]
+                template,count={"cruiser":("invisible_point_defence_turret",2),
+                    "battleship":("invisible_large_turret",1),"cosmo_crisis_destroyer":("invisible_missile_turret",2),
+                    "cosmo_crisis_battlecruiser":("large_strike_craft",2),"cosmo_crisis_titan":("invisible_extra_large_fixed",1)}[hull]
+                def slots(text,field):
+                    return re.findall(rf'\b{field} = "([^"]+)"',text)
+                assert slots(body,"template")==slots(parent,"template")+[template]*count
+                assert set(slots(body,"locatorname"))==set(slots(parent,"locatorname"))
+                assert len(set(slots(body,"name")))==len(slots(body,"template"))
                 assert int(re.search("aux_utility_slots = ([0-9]+)",body)[1])==1+int(re.search("aux_utility_slots = ([0-9]+)",parent)[1])
         if mod=="rings":
             assert s.count("has_starbase_size = orbital_ring_tier_3")==5
@@ -294,6 +311,8 @@ def check(game):
         if mod=="traditions":
             gui=(folder/"interface/topbar_traditions_view.gui").read_text()
             assert len(re.findall(r'name = "ap_\d+"',gui))==13
+            points=re.findall(r'name = "ap_\d+"\s+position = \{ x = (\d+) y = (\d+)',gui)
+            assert len(set(points))==13 and all(40<=int(y)<=180 for x,y in points)
             other=game.parents[1]/"workshop/content/281990/1623423360/interface/topbar_traditions_view.gui"
             if other.exists():print("UI Overhaul Dynamic shares the traditions GUI; check load order.")
         if mod == "administration":

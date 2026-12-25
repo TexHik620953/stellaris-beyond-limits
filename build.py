@@ -269,7 +269,7 @@ bl_settings = {
     link(14,12,"bl_modules_less","Previous modules","Предыдущие модули")
     pages[13]=[]
     for value,test in limits.items():
-        status(13,f"bl_summary_{value}",test,f"Settings 0.6.0 · Shared tiers: {value}",f"Настройки 0.6.0 · Общий предел: {value}")
+        status(13,f"bl_summary_{value}",test,f"Settings 0.6.1 · Shared tiers: {value}",f"Настройки 0.6.1 · Общий предел: {value}")
     for flag,en,ru in [
         ("small",("Size 80","Size 50"),("Размер 80","Размер 50")),
         ("discount",("Price 100%","Price 50%"),("Цена 100%","Цена 50%")),
@@ -967,6 +967,18 @@ def advanced_buildings():
 
 
 def monuments():
+    source=(GAME/"common/scripted_triggers/07_scripted_triggers_ships.txt").read_text(encoding="utf-8-sig")
+    stages="\n".join(f"    is_megastructure_type = bl_yard_{i}" for i in range(1,4))
+    rules=[f"bl_is_expeditionary_yard = {{\n  OR = {{\n{stages}\n  }}\n}}"]
+    for hull in ("titan","colossus","juggernaut"):
+        for kind in ("potential","possible"):
+            key=f"{hull}_{kind}_construction"
+            block=re.search(rf"(?ms)^{key} = \{{.*?^}}",source)[0]
+            block,n=re.subn(r"(?m)^(\t+)is_megastructure_type = mega_shipyard_restored$",
+                            r"\g<0>\n\1bl_is_expeditionary_yard = yes",block)
+            assert n==1,key
+            rules.append(block)
+    files["mega","common/scripted_triggers/zz_bl_yards.txt"].append("\n\n".join(rules)+"\n")
     # Base stages retain their vanilla access requirements. Art has two
     # different terminal stages depending on Ancient Relics ownership.
     for kind, title, parent, base, entity, portrait in [
@@ -1137,6 +1149,9 @@ def sprites():
 
 
 def leaders():
+    for sprite,frames in (("leader_skill",51),("text_leader_skill",51),("outliner_leader_level",50)):
+        files["leaders","interface/zz_bl_levels.gfx"].append(
+            f'    spriteType = {{ name = "GFX_{sprite}" texturefile = "gfx/interface/bl_levels_{frames}.dds" noOfFrames = {frames} }}')
     emit("leaders","defines",leader_defines(20))
     for branch,en,ru,bonus,repeat in [
         ("cadres","Senior appointments","Высшие назначения","country_scientist_cap_add = 1 country_official_cap_add = 1 country_commander_cap_add = 1",True),
@@ -1214,17 +1229,28 @@ def traditions():
     tech("traditions","heritage",1,("Cultural synthesis","Синтез культур"),"society","statecraft",
          "tech_ascension_theory","ascension_perks_add = 1")
     ui=(GAME/"interface/topbar_traditions_view.gui").read_text(encoding="utf-8-sig")
-    slots="\n".join(f'\tpositionType = {{ name = "ap_{i}" position = {{ x = {8+53*(i%5)} y = {4+62*(i//5)} }} }}' for i in range(13))
+    # The game anchors perks to the panel, not to its nested tradition_box.
+    positions=[(8+53*col,44+62*row) for row in range(2) for col in range(5)]
+    positions.extend((61+53*col,168) for col in range(3))
+    slots="\n".join(f'\tpositionType = {{ name = "ap_{i}" position = {{ x = {x} y = {y} }} }}' for i,(x,y) in enumerate(positions))
     ui,n=re.subn(r'(?ms)^\tpositionType = \{ name = "ap_0".*?^\tpositionType = \{ name = "ap_7"[^\n]*',slots,ui)
     assert n==1
     ui=ui.replace('name = "traditions_window"','''name = "traditions_window"
             verticalScrollbar = "right_vertical_slider"
             background = { name = "bl_scroll_bg" quadTextureSprite = "GFX_tiled_window_transparent" }''',1)
-    ui=ui.replace("width = 1250 height = 525","width = 1250 height = 798",1).replace("x = 953 y = @entries_row2_y","x = 953 y = 595",1)
+    ui=ui.replace("width = 1250 height = 525","width = 1250 height = 865",1).replace("x = 953 y = @entries_row2_y","x = 953 y = 595",1)
     files["traditions","interface/topbar_traditions_view.gui"].append(ui)
 
 
 def sections():
+    # Additional weapons share firing points without drawing overlapping turrets.
+    extras={
+        "cruisers":("2P","invisible_point_defence_turret",("medium_gun_01",)*2),
+        "battleships":("1L","invisible_large_turret",("large_gun_01",)),
+        "cosmogenesis_escort":("2G","invisible_missile_turret",("medium_gun_01","medium_gun_02")),
+        "cosmogenesis_battlecruiser":("2H","large_strike_craft",("medium_gun_03","medium_gun_04")),
+        "cosmogenesis_FE_titan":("1X","invisible_extra_large_fixed",("root",)),
+    }
     for source,section,base,en,ru in [
         ("cruiser","CRUISER_STERN_M1","cruisers","Support stern","Корма поддержки"),
         ("battleship","BATTLESHIP_STERN_L1","battleships","Siege stern","Осадная корма"),
@@ -1236,7 +1262,17 @@ def sections():
         body=re.sub(r"(?m)[ \t]*#.*$","",body)
         name="BL_"+section
         req=tech("sections","section_"+base,1,(en,ru),"engineering","voidcraft","tech_"+base)
-        loc("sections",name,en,ru)
+        label,template,points=extras[base]
+        loc("sections",name,f"BL · {en} +{label}",f"BL · {ru} +{label}")
+        strings["sections"][req+"_desc"]=(f"{en}: +{label}, +1 auxiliary slot. Section alloy cost +25%.",
+                                         f"{ru}: +{label}, +1 вспомогательная ячейка. Цена секции в сплавах +25%.")
+        extra="".join(f'''\tcomponent_slot = {{
+\t\tname = "BL_{label[-1]}_{idx:02}"
+\t\ttemplate = "{template}"
+\t\tlocatorname = "{point}"
+\t}}
+''' for idx,point in enumerate(points,1))
+        body=body.replace("\taux_utility_slots =",extra+"\n\taux_utility_slots =")
         assert "prerequisites" not in body
         body=body.replace(f'"{section}"',f'"{name}"\n\tprerequisites = {{ "{req}" }}')
         body=body.replace("@section_cost",{"cruiser":"240","battleship":"640"}.get(source,"0"))

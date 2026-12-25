@@ -1,5 +1,5 @@
 ﻿l_english:
- bl_version_worlds:0 "0.6.0"
+ bl_version_worlds:0 "0.6.1"
  tech_bl_worlds_1:0 "Planetary engineering 1"
  tech_bl_worlds_1_desc:0 "Unlocks the planetary decision to increase size by 1."
  decision_bl_expand_1:0 "Expansion 1: +1"

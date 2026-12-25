@@ -1,9 +1,7 @@
 name: Publish tagged Beyond Limits beta
 on:
   push:
-    tags: ['v0.6.0']
-    branches: [main]
-    paths: [RELEASE.md]
+    tags: ['v0.6.1']
 permissions:
   contents: write
 jobs:
@@ -16,22 +14,7 @@ jobs:
       - run: |
           unzip -tq Beyond-Limits.zip
           test "$(unzip -Z1 Beyond-Limits.zip | grep -c '/descriptor.mod$')" = 16
-          test "$(unzip -Z1 Beyond-Limits.zip | grep -c '\.dds$')" = 590
+          test "$(unzip -Z1 Beyond-Limits.zip | grep -c '\.dds$')" = 592
       - env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" Beyond-Limits.zip --verify-tag --prerelease --title "Beyond Limits 0.6.0" --notes-file RELEASE.md
-  correct-notes:
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git diff --exit-code v0.6.0 HEAD -- mods assets/vanilla-inspired '*.py'
-          python3 -B package.py
-          unzip -tq Beyond-Limits.zip
-          gh release edit v0.6.0 --notes-file RELEASE.md
-          gh release upload v0.6.0 Beyond-Limits.zip --clobber
+        run: gh release create "$GITHUB_REF_NAME" Beyond-Limits.zip --verify-tag --prerelease --title "Beyond Limits 0.6.1" --notes-file RELEASE.md

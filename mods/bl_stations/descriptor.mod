@@ -1,4 +1,4 @@
-version="0.6.0"
+version="0.6.1"
 tags={ "Gameplay" }
 name="Beyond Limits: Starbases"
 supported_version="4.6.*"
