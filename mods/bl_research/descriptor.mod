@@ -1,4 +1,4 @@
-version="0.5.1"
+version="0.5.2"
 tags={ "Gameplay" }
 name="Beyond Limits: Repeatable Research"
 supported_version="4.6.*"

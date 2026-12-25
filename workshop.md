@@ -1,6 +1,6 @@
 # Beyond Limits — Steam Workshop
 
-Stellaris, App ID `281990`. Открытая бета 0.5.1.
+Stellaris, App ID `281990`. Открытая бета 0.5.2.
 [Коллекция из 11 модулей](https://steamcommunity.com/sharedfiles/filedetails/?id=3862577126).
 [Tick Monitor отдельно](https://steamcommunity.com/sharedfiles/filedetails/?id=3862576391). Settings рекомендован для
 настройки партии. Без него действуют значения по умолчанию в новой игре.
@@ -33,6 +33,13 @@ technologies in Stellaris 4.6. Choose individual modules or subscribe to the
 collection. Up to five additional tiers are available by default. Open
 Edicts → Beyond Limits → Claim control to configure galaxy-wide settings.
 Available in English and Russian.
+
+## Описания и иллюстрации
+
+Полные тексты RU/EN: [catalog.md](catalog.md). `python3 catalog.py` собирает
+изображения из игровых DDS и обложек. Для каждой страницы использовать
+`assets/catalog/<ключ>.png` в галерее и `catalog.steam(ключ, URL_изображения)`
+для BBCode. При обновлении сохранять ID и заменять только свою карточку.
 
 ## Краткие описания для страниц
 
