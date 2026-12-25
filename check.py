@@ -131,6 +131,7 @@ def check(game):
     for path, text in output.items():
         assert path.read_bytes() == text.encode(), f"Rebuild {path}"
     total = {}
+    ship_textures = set()
     for mod in MODULES:
         folder = ROOT / "mods" / ("bl_" + mod)
         assert (folder / "descriptor.mod").is_file()
@@ -170,7 +171,9 @@ def check(game):
             if '/ship_parts/' in texture:
                 data=(folder/texture).read_bytes()
                 assert data[:4]==b'DDS ' and struct.unpack_from('<II',data,12)==(58,58),texture
-                assert len(data)==128+58*58*4 and max(data[131::4])==255,texture
+                assert len(data)==128+58*58*4 and min(data[131::4])==0 and max(data[131::4])==255,texture
+                assert data[128:] not in ship_textures,texture
+                ship_textures.add(data[128:])
             else:
                 assert (game/texture).is_file(),texture
         assert 'effectFile' not in gfx
@@ -247,6 +250,7 @@ def check(game):
         assert not set(re.findall(r'\bname = (bl_\w+)', s)) - set(strings[mod])
         for script in re.findall(r"script = (jobs/\w+)", s):
             assert (base / "inline_scripts" / (script + ".txt")).is_file(), script
+    assert len(ship_textures)==180
     check_progression(base)
     print(total, "localisation keys:", sum(map(len, strings.values())))
 

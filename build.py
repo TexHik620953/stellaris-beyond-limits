@@ -1,7 +1,6 @@
 """Generate standalone Stellaris scripts. Run with Python 3.10+."""
 from collections import defaultdict
 from scaffold import MODULES, ROOT
-from artwork import MEGAS
 from pathlib import Path
 import os
 import re
@@ -13,6 +12,9 @@ if "STELLARIS_DIR" not in os.environ and not GAME.is_dir():
 files = defaultdict(list)
 strings = defaultdict(dict)
 N = 10
+MEGAS = dict(art="mega_art_installation",gallery="mega_art_installation",nexus="think_tank",
+             assembly="interstellar_assembly",hub="interstellar_assembly",matter="matter_decompressor",
+             yard="mega_shipyard",coordination="strategic_coordination_center",dyson="dyson_sphere")
 
 
 def emit(mod, folder, text):

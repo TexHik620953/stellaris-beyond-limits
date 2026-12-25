@@ -57,9 +57,13 @@ python3 package.py
 ```
 
 Укажите свой путь к игре. `package.py` создаёт `Beyond-Limits.zip`.
-Для пересборки графики нужны Pillow и шрифты DejaVu.
+Для пересборки иконок после `build.py` выполните `python3 tier_atlas.py`.
+Нужны NumPy, Pillow и DejaVu Serif Bold. Из 24 исходных PNG в
+`assets/vanilla-inspired/` скрипт создаёт атласы и 240 игровых DDS.
+Для боевых компьютеров цвет обозначает роль, все десять вариантов имеют
+уровень IV. Строка IV–XIII в большом атласе остаётся эскизом.
 
-[Документация и план испытаний](MODS.MD) · [Workshop](workshop.md) · [Планы](next-steps.md) · [Иконки компонентов](component-icons.png) · [Иконки зданий](building-icons.png)
+[Документация и план испытаний](MODS.MD) · [Workshop](workshop.md) · [Планы](next-steps.md) · [Игровые иконки](assets/vanilla-inspired/tiers/preview.png)
 
 Сборка проверена на запуск до главного меню в Stellaris 4.6.2 под Linux.
 Сетевая игра между Linux и Windows и совместимость со всеми DLC требуют проверки.

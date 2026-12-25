@@ -1,0 +1,418 @@
+{
+  "cell": 256,
+  "colors": [
+    "59bfff",
+    "28efc4",
+    "92fa49",
+    "ffcd39",
+    "ff7826",
+    "fa3848",
+    "ff5bce",
+    "be72ff",
+    "667bff",
+    "ecffff"
+  ],
+  "rows": {
+    "buildings": [
+      {
+        "name": "lab",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "forge",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "silo",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "felab",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "feforge",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "fesilo",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      }
+    ],
+    "components": [
+      {
+        "name": "laser",
+        "labels": [
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "gauss",
+        "labels": [
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "missile",
+        "labels": [
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "pd",
+        "labels": [
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "torpedo",
+        "labels": [
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "hangar",
+        "labels": [
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "arc",
+        "labels": [
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "artillery",
+        "labels": [
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "lance",
+        "labels": [
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "psiarc",
+        "labels": [
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "psitorp",
+        "labels": [
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "armor",
+        "labels": [
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV",
+          "XVI"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "shield",
+        "labels": [
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV",
+          "XVI"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "psishield",
+        "labels": [
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV",
+          "XVI",
+          "XVII"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "drive",
+        "labels": [
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "reactor",
+        "labels": [
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV",
+          "XVI"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "sensor",
+        "labels": [
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "computer",
+        "labels": [
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII"
+        ],
+        "playable": 1,
+        "game_roles": [
+          "line",
+          "picket",
+          "swarm",
+          "artillery",
+          "torpedo",
+          "debuffer",
+          "buffer",
+          "carrier",
+          "paladin_line",
+          "platform"
+        ],
+        "game_label": "IV"
+      }
+    ]
+  }
+}
