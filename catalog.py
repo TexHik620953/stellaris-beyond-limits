@@ -81,17 +81,50 @@ def catalog():
 def steam(key,image):
     items=catalog()
     item,version,title,ru,en=items[key]
-    text=f"[h1]{MODULES[key][0]} • {title}[/h1]\nStellaris 4.6.x | Beyond Limits {version} | Public beta / Открытая бета\n\n[img]{image}[/img]\n"
+    text=f"[h1]{MODULES[key][0]} • {title}[/h1]\nStellaris 4.6.x | Beyond Limits {version} | Public beta / Открытая бета\n"
+    text+=f"\n{en.splitlines()[0]}\n{ru.splitlines()[0]}\n\n[img]{image}[/img]\n"
     for lang,body in [("English",en),("Русский",ru)]:
-        text+=f"\n[h2]{lang}[/h2]\n"+body.replace("\n","\n\n")+"\n"
+        text+=f"\n[h2]{lang}[/h2]\n"+"\n\n".join(body.splitlines()[1:])+"\n"
     if key=="buildings":
         from expansion import LINES
-        text+="\n"+", ".join("building_"+kind for kind in LINES)+"\n"
-        text+="\nCompatibility / Конфликты: building_foundry_3, building_research_lab_3, building_resource_silo, building_fe_lab_2, building_nano_forge, building_fe_silo_2, building_fe_market_2, building_commercial_zone, building_energy_nexus, building_food_processing_center, building_mineral_purification_hub, politician_is_merchant.\n"
+        text+="\n[h2]Compatibility / Конфликты[/h2]\n[spoiler]"+", ".join("building_"+kind for kind in LINES)+", "
+        text+="building_foundry_3, building_research_lab_3, building_resource_silo, building_fe_lab_2, building_nano_forge, building_fe_silo_2, building_fe_market_2, building_commercial_zone, building_energy_nexus, building_food_processing_center, building_mineral_purification_hub, politician_is_merchant.[/spoiler]\n"
     if key not in ("core","debug"):
         text+=f"\n[url={URL}{items['core'][0]}]Settings / Настройки партии[/url]\n"
     text+=f"\n[url={URL}3862577126]Beyond Limits • Collection / Коллекция[/url]\n[url={REPO}]GitHub • Guide / Руководство[/url]\n"
-    text+="\nMatch versions and load order in multiplayer. Avoid duplicate local copies. Some branches require DLC.\nВ сети сверяйте версии и порядок загрузки. Отключите локальные дубликаты. Для отдельных веток нужны DLC."
+    text+="\nBack up your save before updating. Keep modules used by your save enabled. In multiplayer, match versions, load order and checksums. Disable duplicate local copies.\nПеред обновлением сделайте копию сохранения. Оставьте включёнными модули, которые использует партия. В сети сверяйте версии, порядок загрузки и контрольные суммы. Отключите локальные дубликаты."
+    assert len(text.encode())<8000
+    return text
+
+
+def collection(previews):
+    items=catalog()
+    text=f"""[h1]Beyond Limits • Stellaris 4.6.x[/h1]
+{items['core'][1]} · Public beta / Открытая бета
+
+[h2]Русский[/h2]
+15 игровых модулей. Подпишитесь на нужные или установите всю коллекцию. Для настройки откройте «Указы → Beyond Limits → Принять управление». Общий предел — пять дополнительных ступеней. В Settings можно выбрать 1, 5 или 10, а для отдельных групп — от 1 до 10.
+
+41 ветка зданий, пять секций кораблей, лидеры до 20 уровня, 11 деревьев традиций и 13 бонусов стремления. Для колец нужен Overlord, для кораблей Космогенеза — The Machine Age.
+
+Загружайте BL: Traditions после UI Overhaul Dynamic. В F3 прокрутите список вниз. Перед обновлением сделайте копию сохранения. Не удаляйте модули, объекты которых уже есть в партии.
+
+[h2]English[/h2]
+15 modules. Subscribe individually or install the full collection. Open Edicts → Beyond Limits → Claim control. The default is five extra tiers. Settings offers shared limits of 1, 5 or 10 and group limits from 1 to 10.
+
+41 building paths, five ship sections, level 20 leaders, 11 tradition trees and 13 ascension perks. Orbital rings require Overlord. Cosmogenesis ships require The Machine Age.
+
+Load BL: Traditions after UI Overhaul Dynamic. Press F3 and scroll down. Back up your save and keep modules used by your campaign enabled.
+
+[url={REPO}]Guide / Руководство[/url] · [url={URL}{items['debug'][0]}]Optional diagnostics / Отдельная диагностика: Tick Monitor[/url]
+
+[h2]Modules / Модули[/h2]
+"""
+    for key,(id,_,title,*_) in items.items():
+        if key=="debug":continue
+        text+=f"[url={URL}{id}]{MODULES[key][0]} · {title}[/url]\n"
+    for key in ("buildings","leaders","rings","traditions","sections","weapons","systems"):
+        text+=f"\n[img]{previews[key]}[/img]\n"
     assert len(text.encode())<8000
     return text
 
