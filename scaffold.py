@@ -32,7 +32,7 @@ if __name__ == "__main__":
     for key, (title, folder) in MODULES.items():
         mod = ROOT / "mods" / f"bl_{key}"
         descriptor = mod / "descriptor.mod"
-        create(descriptor, f'version="0.5.0"\npicture="thumbnail.png"\ntags={{ "Gameplay" }}\n'
+        create(descriptor, f'version="0.5.1"\npicture="thumbnail.png"\ntags={{ "Gameplay" }}\n'
                f'name="Beyond Limits: {title}"\nsupported_version="4.6.*"\n')
         if args.register:
             create(args.register / f"{mod.name}.mod",

@@ -5,7 +5,7 @@ decision_bl_expand_1 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_worlds_1 }
         NOT = { has_global_flag = bl_off_worlds }
-        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes planet_is_ring_world_equivalent = yes }
     }
     allow = { OR = {
             planet_size <= 49
@@ -43,7 +43,7 @@ decision_bl_expand_2 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_worlds_2 }
         NOT = { has_global_flag = bl_off_worlds }
-        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes planet_is_ring_world_equivalent = yes }
     }
     allow = { OR = {
             planet_size <= 48
@@ -81,7 +81,7 @@ decision_bl_expand_5 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_worlds_3 }
         NOT = { has_global_flag = bl_off_worlds }
-        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes planet_is_ring_world_equivalent = yes }
     }
     allow = { OR = {
             planet_size <= 45
@@ -119,7 +119,7 @@ decision_bl_expand_10 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_worlds_4 }
         NOT = { has_global_flag = bl_off_worlds }
-        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes planet_is_ring_world_equivalent = yes }
     }
     allow = { OR = {
             planet_size <= 40
@@ -157,7 +157,7 @@ decision_bl_expand_25 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_worlds_5 }
         NOT = { has_global_flag = bl_off_worlds }
-        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes planet_is_ring_world_equivalent = yes }
     }
     allow = { OR = {
             planet_size <= 25
@@ -180,7 +180,7 @@ decision_bl_worlds_space_1 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_worlds_1 }
         NOT = { has_global_flag = bl_off_worlds }
-        planet_is_habitat_equivalent = yes NOR = { has_deposit = d_bl_worlds_space_1 has_deposit = d_bl_worlds_space_2 has_deposit = d_bl_worlds_space_3 }
+        planet_is_habitat_equivalent = yes NOR = { has_deposit = d_bl_worlds_space_1 has_deposit = d_bl_worlds_space_2 has_deposit = d_bl_worlds_space_3 } always = yes
     }
     allow = { always = yes }
     resources = { category = decisions cost = { alloys = 5000 } }
@@ -195,7 +195,7 @@ decision_bl_worlds_space_2 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_worlds_2 }
         NOT = { has_global_flag = bl_off_worlds }
-        planet_is_habitat_equivalent = yes has_deposit = d_bl_worlds_space_1
+        planet_is_habitat_equivalent = yes has_deposit = d_bl_worlds_space_1 NOT = { has_global_flag = bl_slots_2 }
     }
     allow = { always = yes }
     resources = { category = decisions cost = { alloys = 10000 } }
@@ -210,7 +210,7 @@ decision_bl_worlds_space_3 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_worlds_3 }
         NOT = { has_global_flag = bl_off_worlds }
-        planet_is_habitat_equivalent = yes has_deposit = d_bl_worlds_space_2
+        planet_is_habitat_equivalent = yes has_deposit = d_bl_worlds_space_2 NOR = { has_global_flag = bl_slots_2 has_global_flag = bl_slots_4 }
     }
     allow = { always = yes }
     resources = { category = decisions cost = { alloys = 15000 } }

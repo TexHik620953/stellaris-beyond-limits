@@ -28,7 +28,10 @@ tech_bl_mega_2 = {
     potential = {
         NOT = { has_global_flag = bl_off_mega }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         NOT = { has_global_flag = bl_one_tier }
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_mega } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_mega_2
+        }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -46,7 +49,10 @@ tech_bl_mega_3 = {
     potential = {
         NOT = { has_global_flag = bl_off_mega }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         NOT = { has_global_flag = bl_one_tier }
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_mega } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_mega_3
+        }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -64,7 +70,10 @@ tech_bl_mega_4 = {
     potential = {
         NOT = { has_global_flag = bl_off_mega }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         NOT = { has_global_flag = bl_one_tier }
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_mega } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_mega_4
+        }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -82,7 +91,10 @@ tech_bl_mega_5 = {
     potential = {
         NOT = { has_global_flag = bl_off_mega }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         NOT = { has_global_flag = bl_one_tier }
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_mega } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_mega_5
+        }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -100,7 +112,10 @@ tech_bl_mega_6 = {
     potential = {
         NOT = { has_global_flag = bl_off_mega }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         has_global_flag = bl_ten_tiers
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_mega } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_mega_6
+        }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -118,7 +133,10 @@ tech_bl_mega_7 = {
     potential = {
         NOT = { has_global_flag = bl_off_mega }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         has_global_flag = bl_ten_tiers
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_mega } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_mega_7
+        }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -136,7 +154,10 @@ tech_bl_mega_8 = {
     potential = {
         NOT = { has_global_flag = bl_off_mega }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         has_global_flag = bl_ten_tiers
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_mega } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_mega_8
+        }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -154,7 +175,10 @@ tech_bl_mega_9 = {
     potential = {
         NOT = { has_global_flag = bl_off_mega }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         has_global_flag = bl_ten_tiers
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_mega } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_mega_9
+        }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -172,7 +196,10 @@ tech_bl_mega_10 = {
     potential = {
         NOT = { has_global_flag = bl_off_mega }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         has_global_flag = bl_ten_tiers
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_mega } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_mega_10
+        }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }

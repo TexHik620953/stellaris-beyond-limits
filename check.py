@@ -178,12 +178,33 @@ def check(game):
             assert 'GFX_bl_hub_0_build_icon' in generated and 'bl_hub_reserved' not in s
             assert strings[mod]['bl_hub_0']==strings[mod]['bl_hub_5']
         if mod=='core':
-            for group in ('buildings','parts'):
+            pages = dict(re.findall(r'(?ms)^    id = bl_core\.(\d+)\n(.*?)^}',s))
+            assert set(re.findall(r'id = bl_core\.(\d+)',s))==pages.keys()
+            for page,body in pages.items():
+                assert ('name = bl_close' if page=='1' else 'name = bl_back') in body
+            for page in range(4,9):
+                assert f'id = bl_core.{page+20} ' in pages[str(page)]
+                assert f'id = bl_core.{page} ' in pages[str(page+20)]
+                for number in (page,page+20):
+                    assert pages[str(number)].count('name = bl_inherit_')==1
+                    assert pages[str(number)].count('_limit_')==5
+            assert set(re.findall(r'(?:title|text) = (bl_\w+)',s)) <= strings[mod].keys()
+            for group in set(build.TIER_GROUPS.values()):
                 for i in range(1,11):
                     body=s.split(f'name = bl_{group}_limit_{i}\n')[1].split('country_event')[0]
                     assert re.findall(rf'set_global_flag = bl_allow_{group}_(\d+)',body)==list(map(str,range(2,i+1)))
-        if mod in ('systems','weapons','buildings'):
-            group='buildings' if mod=='buildings' else 'parts'
+                    assert f'set_global_flag = bl_custom_{group}' in body
+                    assert f'text = bl_{group}_current_{i} ' in s
+            for preset in ('short','long','reset'):
+                body=s.split(f'name = bl_{preset}\n')[1].split('country_event')[0]
+                for flag in set(re.findall(r'set_global_flag = (bl_\w+)',s)):
+                    assert f'remove_global_flag = {flag} ' in body,flag
+        if mod in ('worlds','districts'):
+            for level in range(1,4):
+                body=s.split(f'decision_bl_{mod}_space_{level} = {{')[1].split('allow =')[0]
+                assert re.findall(r'has_global_flag = bl_slots_(\d)',body)==['2','4'][:level-1]
+        if mod in build.TIER_GROUPS:
+            group=build.TIER_GROUPS[mod]
             for i in range(2,11):
                 assert f'has_global_flag = bl_allow_{group}_{i}' in s
         assert not set(re.findall(r"GFX_(?:ship_part_|bl_)\w+", s)) - ship_icons - generated

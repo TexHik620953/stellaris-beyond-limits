@@ -22,6 +22,8 @@ def emit(mod, folder, text):
 
 PLANET_CAP = 80
 RING_CAP = 20
+TIER_GROUPS = {"buildings":"buildings", "systems":"parts", "weapons":"parts",
+               "stations":"stations", "fleets":"fleets", "mega":"mega"}
 
 # Last vanilla mark per family. BL keys remain stable for existing designs.
 MARKS = dict(laser=5, gauss=5, missile=5, pd=3, torpedo=3, hangar=3, arc=2,
@@ -61,16 +63,13 @@ def tech(mod, branch, i, names, area, category, base, bonus="", repeat=False, ex
     loc(mod, key, *title, desc)
     levels = f"levels = {10 if mod == 'administration' else -1} cost_per_level = 15000" if repeat else ""
     modifier = f"modifier = {{ {bonus} }}" if bonus else ""
-    if i > 1 and mod in ("weapons", "systems", "buildings", "stations", "fleets", "mega"):
+    if i > 1 and mod in TIER_GROUPS:
         default = "NOT = { has_global_flag = bl_one_tier }" if i<=5 else "has_global_flag = bl_ten_tiers"
-        if mod in ("weapons","systems","buildings"):
-            group = "buildings" if mod=="buildings" else "parts"
-            extra += f""" OR = {{
+        group = TIER_GROUPS[mod]
+        extra += f""" OR = {{
             AND = {{ NOT = {{ has_global_flag = bl_custom_{group} }} {default} }}
             has_global_flag = bl_allow_{group}_{i}
         }}"""
-        else:
-            extra += " "+default
     prereq = f'"{prev}"'
     if branch == "computer":
         prereq = "OR = { tech_combat_computers_3 tech_combat_computers_autonomous tech_precognition_interface }"
@@ -111,87 +110,153 @@ bl_settings = {
          "Первый игрок, принявший управление, настраивает галактику. Изменения касаются новых исследований и решений. Полученные технологии сохраняются."))
     admin = "has_country_flag = bl_admin"
     pages = defaultdict(list)
+    descriptions = defaultdict(list)
+    limits = {1:"has_global_flag = bl_one_tier",
+              5:"NOR = { has_global_flag = bl_one_tier has_global_flag = bl_ten_tiers }",
+              10:"has_global_flag = bl_ten_tiers"}
+    def status(number, key, condition, en, ru):
+        loc("core",key,en,ru)
+        descriptions[number].append(f"desc = {{ trigger = {{ {condition} }} text = {key} }}")
     page = 1
 
-    def option(key, en, ru, trigger, effect):
+    def option(key, en, ru, trigger, effect, target=None):
         loc("core", key, en, ru)
         pages[page].append(f"""    option = {{
         name = {key}
         trigger = {{ {trigger} }}
         hidden_effect = {{
             if = {{ limit = {{ {trigger} }} {effect} }}
-            country_event = {{ id = bl_core.{page} }}
+            country_event = {{ id = bl_core.{target or page} }}
         }}
     }}""")
 
     option("bl_claim", "Claim control", "Принять управление",
            "NOT = { any_country = { has_country_flag = bl_admin is_ai = no } }",
            "every_country = { limit = { has_country_flag = bl_admin } remove_country_flag = bl_admin } set_country_flag = bl_admin")
-    option("bl_release", "Release control", "Передать управление", admin,
+    option("bl_release", "Release control", "Освободить управление", admin,
            "remove_country_flag = bl_admin")
-    for number, en, ru in [(2, "Research and prices", "Исследования и цены"),
-                           (3, "Content modules", "Модули контента"),
-                           (4, "Building tiers", "Уровни зданий"),
-                           (5, "Component and weapon tiers", "Уровни компонентов и оружия")]:
+    groups = {4:("buildings","Buildings","Здания"),5:("parts","Components and weapons","Компоненты и оружие"),
+              6:("fleets","Fleets","Флот"),7:("stations","Starbases","Звёздные базы"),
+              8:("mega","Megastructure research","Исследования мегасооружений")}
+    for number, en, ru in [(2, "AI and planets", "ИИ и планеты"),
+                           (3, "Modules: 1/2", "Модули: 1/2"),
+                           (9, "Tier limits", "Пределы уровней"),
+                           (10, "Extra district slots", "Дополнительные районы"),
+                           (11, "Presets and reset", "Профили и сброс"),
+                           *((n,e,r) for n,(_,e,r) in groups.items())]:
         loc("core", f"bl_page_{number}", en, ru)
-        pages[1].append(f"""    option = {{
+        pages[9 if number in groups else 1].append(f"""    option = {{
         name = bl_page_{number}
         trigger = {{ {admin} }}
         hidden_effect = {{ country_event = {{ id = bl_core.{number} }} }}
     }}""")
     clear_custom = ""
-    for page,group in [(4,"buildings"),(5,"parts")]:
+    def link(source,target,key,en,ru):
+        loc("core",key,en,ru)
+        pages[source].append(f"""    option = {{
+        name = {key}
+        trigger = {{ {admin} }}
+        hidden_effect = {{ country_event = {{ id = bl_core.{target} }} }}
+    }}""")
+
+    for page,(group,_,_) in groups.items():
+        first = page
         flags = [f"bl_custom_{group}"]+[f"bl_allow_{group}_{i}" for i in range(2,N+1)]
         clear = " ".join("remove_global_flag = "+f for f in flags)
         clear_custom += " "+clear
+        for value,test in limits.items():
+            status(page,f"bl_{group}_shared_{value}",f"NOT = {{ has_global_flag = {flags[0]} }} {test}",
+                   f"Shared limit: {value}. Existing research is retained.",
+                   f"Действует общий предел: {value}. Изученные технологии сохраняются.")
         option("bl_inherit_"+group,"Use shared limit","Использовать общий предел",
                admin+" has_global_flag = "+flags[0],clear)
         for i in range(1,N+1):
+            page = first if i<=5 else first+20
             selected = "has_global_flag = "+flags[i-1]
             if i<N:
                 selected += " NOT = { has_global_flag = "+flags[i]+" }"
+            status(first,f"bl_{group}_current_{i}",selected,
+                   f"Custom limit: {i}. Existing research is retained.",
+                   f"Свой предел: {i}. Изученные технологии сохраняются.")
             option(f"bl_{group}_limit_{i}",f"Additional tiers: {i}",f"Дополнительных уровней: {i}",
                    f"{admin} NOT = {{ AND = {{ {selected} }} }}",
                    clear+" "+" ".join("set_global_flag = "+f for f in flags[:i]))
-    page = 2
+        descriptions[first+20]=descriptions[first]
+        link(first,first+20,f"bl_{group}_more","Levels 6–10","Уровни 6–10")
+        link(first+20,first,f"bl_{group}_less","Levels 1–5","Уровни 1–5")
+        pages[first+20].insert(0,pages[first][0].replace(f"id = bl_core.{first} ",f"id = bl_core.{first+20} "))
+    page = 9
     clear_tiers = "remove_global_flag = bl_one_tier remove_global_flag = bl_ten_tiers"
     for limit, effect in [(1, "set_global_flag = bl_one_tier"), (5, ""), (10, "set_global_flag = bl_ten_tiers")]:
-        current = {1: "has_global_flag = bl_one_tier", 5: "NOR = { has_global_flag = bl_one_tier has_global_flag = bl_ten_tiers }",
-                   10: "has_global_flag = bl_ten_tiers"}[limit]
-        option(f"bl_cap_{limit}", f"Set tiers: {limit}", f"Установить уровней: {limit}", f"{admin} NOT = {{ {current} }}",
+        current = limits[limit]
+        status(page,f"bl_shared_{limit}",current,f"Shared limit: {limit}. Each group can override it.",
+               f"Общий предел: {limit}. Для каждой группы можно задать свой.")
+        option(f"bl_cap_{limit}", f"Shared limit: {limit}", f"Общий предел: {limit}", f"{admin} NOT = {{ {current} }}",
                clear_tiers + " " + effect)
-    toggles = {"bl_humans_only": ("AI research", "Исследования ИИ"),
-               "bl_small": (f"Planet size up to {PLANET_CAP} (otherwise 50)", f"Размер до {PLANET_CAP} (иначе 50)"),
-               "bl_discount": ("Full expansion cost (otherwise 50%)", "Полная цена расширения (иначе 50%)")}
+    clear_slots = "remove_global_flag = bl_slots_2 remove_global_flag = bl_slots_4"
+    clear_custom += " "+clear_slots
+    page = 10
+    for slots in (2,4,6):
+        flag = f"bl_slots_{slots}"
+        active = f"has_global_flag = {flag}" if slots<6 else "NOR = { has_global_flag = bl_slots_2 has_global_flag = bl_slots_4 }"
+        status(page,flag+"_status",active,
+               f"BL decisions: up to +{slots} slots per planet or habitat. Existing slots remain.",
+               f"Решения BL: до +{slots} мест для районов на планете или среде обитания. Полученные места сохраняются.")
+        option(flag,f"Limit: +{slots}",f"Предел: +{slots}",f"{admin} NOT = {{ {active} }}",
+               clear_slots+(f" set_global_flag = {flag}" if slots<6 else ""))
+    page = 2
+    status(2,"bl_prices_help","always = yes",
+           "Planet size and price apply to ordinary planet expansion only. Existing worlds keep their size.",
+           "Предел и цена действуют только на расширение обычных планет. Уже достигнутый размер сохраняется.")
+    for number in (3,12):
+        status(number,f"bl_module_help_{number}","always = yes",
+               "Select a module to toggle new research and decisions. Existing technologies stay unlocked. Only installed modules have an effect.",
+               "Нажмите на модуль, чтобы переключить новые исследования и решения. Изученные технологии останутся. Действуют только установленные модули.")
+    loc("core","bl_page_12","Modules: 2/2","Модули: 2/2")
+    for flag,first,second in [
+        ("bl_small",("Planet size: 80 → 50","Размер планет: 80 → 50"),("Planet size: 50 → 80","Размер планет: 50 → 80")),
+        ("bl_discount",("Planet expansion: 100% → 50%","Расширение планет: 100% → 50%"),("Planet expansion: 50% → 100%","Расширение планет: 50% → 100%"))]:
+        option(flag+"_no",*first,f"{admin} NOT = {{ has_global_flag = {flag} }}",f"set_global_flag = {flag}")
+        option(flag+"_yes",*second,f"{admin} has_global_flag = {flag}",f"remove_global_flag = {flag}")
+    toggles = {"bl_humans_only": ("AI research", "Исследования ИИ")}
     ru_names = "Оружие|Компоненты|Здания|Районы|Расширение планет|Флот|Базы|Мегасооружения|Повторяемые технологии|Управление империей"
     for mod, ru in zip(list(MODULES)[1:-1], ru_names.split("|"), strict=True):
         toggles["bl_off_" + mod] = MODULES[mod][0], ru
-    for flag, (en, ru) in toggles.items():
-        page = 3 if flag.startswith("bl_off_") else 2
-        option(flag + "_no", f"Disable: {en}", f"Отключить: {ru}",
+    for index,(flag, (en, ru)) in enumerate(toggles.items()):
+        page = 2 if index==0 else 3 if index<=5 else 12
+        option(flag + "_no", f"§GON§!   {en}", f"§GВКЛ§!   {ru}",
                f"{admin} NOT = {{ has_global_flag = {flag} }}", f"set_global_flag = {flag}")
-        option(flag + "_yes", f"Enable: {en}", f"Включить: {ru}",
+        option(flag + "_yes", f"§ROFF§!   {en}", f"§RВЫКЛ§!   {ru}",
                f"{admin} has_global_flag = {flag}", f"remove_global_flag = {flag}")
-    page = 1
-    reset = clear_tiers + clear_custom + " " + " ".join("remove_global_flag = " + flag for flag in toggles)
+    link(3,12,"bl_modules_next","Next modules","Следующие модули")
+    link(12,3,"bl_modules_prev","Previous modules","Предыдущие модули")
+    page = 11
+    status(page,"bl_profile_help","always = yes",
+           "Selecting a preset immediately resets all custom limits, enables all modules and AI research, and restores +6 district slots. Back cancels.",
+           "Выбор профиля сразу сбросит личные пределы веток, включит все модули и исследования ИИ, вернёт +6 районов. «Назад» — без изменений.")
+    reset = clear_tiers + clear_custom + " " + " ".join("remove_global_flag = " + flag for flag in (*toggles,"bl_small","bl_discount"))
     option("bl_short", "Preset: 1 tier, size 50", "Профиль: 1 уровень, размер 50", admin,
-           reset + " set_global_flag = bl_one_tier set_global_flag = bl_small")
+           reset + " set_global_flag = bl_one_tier set_global_flag = bl_small",1)
     option("bl_long", "Preset: 10 tiers, half price", "Профиль: 10 уровней, полцены", admin,
-           reset + " set_global_flag = bl_ten_tiers set_global_flag = bl_discount")
-    option("bl_reset", f"Defaults: 5 tiers, size {PLANET_CAP}", f"Сброс: 5 уровней, размер {PLANET_CAP}", admin, reset)
+           reset + " set_global_flag = bl_ten_tiers set_global_flag = bl_discount",1)
+    option("bl_reset", f"Defaults: 5 tiers, size {PLANET_CAP}", f"Сброс: 5 уровней, размер {PLANET_CAP}", admin, reset,1)
     loc("core", "bl_close", "Close", "Закрыть")
     loc("core", "bl_back", "Back", "Назад")
     emit("core", "events", "namespace = bl_core")
     for number, options in pages.items():
-        exit_option = "name = bl_close" if number == 1 else "name = bl_back hidden_effect = { country_event = { id = bl_core.1 } }"
+        section = number-20 if number-20 in groups else number
+        parent = 9 if section in groups else 1
+        exit_option = "name = bl_close" if number == 1 else f"name = bl_back hidden_effect = {{ country_event = {{ id = bl_core.{parent} }} }}"
+        title = "bl_menu" if number==1 else f"bl_page_{section}"
+        desc = "\n    ".join(descriptions[number]) or "desc = bl_menu_desc"
         emit("core", "events", """
 country_event = {
     id = bl_core.%d
-    title = bl_menu
+    title = %s
     picture = GFX_evt_space_station
-    desc = bl_menu_desc
+    %s
     is_triggered_only = yes
-""" % number + "\n".join(options) + "\n    option = { " + exit_option + " }\n}")
+""" % (number,title,desc) + "\n".join(options) + "\n    option = { " + exit_option + " }\n}")
 
 
 def decision(mod, key, name, desc, req, where, allow, effect, price):
@@ -214,7 +279,7 @@ def decision(mod, key, name, desc, req, where, allow, effect, price):
 
 
 def planets():
-    artificial = "planet_is_habitat_equivalent = yes is_ringworld = yes"
+    artificial = "planet_is_habitat_equivalent = yes is_ringworld = yes planet_is_ring_world_equivalent = yes"
     for i, (n, price) in enumerate([(1, 10000), (2, 10000), (5, 30000), (10, 75000), (25, 250000)], 1):
         req = tech("worlds", "worlds", i, ("Planetary engineering", "Планетарная инженерия"),
                    "society", "new_worlds", "tech_terrestrial_sculpting")
@@ -259,9 +324,11 @@ def planets():
             prev = f"has_deposit = {previous}" if i > 1 else "NOR = { " + " ".join(
                 f"has_deposit = d_bl_{mod}_space_{j}" for j in range(1,4)) + " }"
             remove = f"remove_deposit = {previous}" if i > 1 else ""
+            limit = ("always = yes", "NOT = { has_global_flag = bl_slots_2 }",
+                     "NOR = { has_global_flag = bl_slots_2 has_global_flag = bl_slots_4 }")[i-1]
             decision(mod, "decision_" + key, (f"{en} {i}", f"{ru} {i}"),
                      ("Permanently adds two district slots.", "Навсегда добавляет два места для районов."),
-                     req, where + " " + prev, "always = yes",
+                     req, where + " " + prev + " " + limit, "always = yes",
                      f"{remove} add_deposit = d_{key}", f"cost = {{ alloys = {5000*i} }}")
 
 

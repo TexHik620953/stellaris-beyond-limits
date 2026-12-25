@@ -28,7 +28,10 @@ tech_bl_stations_2 = {
     potential = {
         NOT = { has_global_flag = bl_off_stations }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         NOT = { has_global_flag = bl_one_tier }
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_stations } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_stations_2
+        }
     }
     modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
     ai_weight = { factor = 1 }
@@ -46,7 +49,10 @@ tech_bl_stations_3 = {
     potential = {
         NOT = { has_global_flag = bl_off_stations }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         NOT = { has_global_flag = bl_one_tier }
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_stations } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_stations_3
+        }
     }
     modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
     ai_weight = { factor = 1 }
@@ -64,7 +70,10 @@ tech_bl_stations_4 = {
     potential = {
         NOT = { has_global_flag = bl_off_stations }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         NOT = { has_global_flag = bl_one_tier }
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_stations } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_stations_4
+        }
     }
     modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
     ai_weight = { factor = 1 }
@@ -82,7 +91,10 @@ tech_bl_stations_5 = {
     potential = {
         NOT = { has_global_flag = bl_off_stations }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         NOT = { has_global_flag = bl_one_tier }
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_stations } NOT = { has_global_flag = bl_one_tier } }
+            has_global_flag = bl_allow_stations_5
+        }
     }
     modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
     ai_weight = { factor = 1 }
@@ -100,7 +112,10 @@ tech_bl_stations_6 = {
     potential = {
         NOT = { has_global_flag = bl_off_stations }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         has_global_flag = bl_ten_tiers
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_stations } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_stations_6
+        }
     }
     modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
     ai_weight = { factor = 1 }
@@ -118,7 +133,10 @@ tech_bl_stations_7 = {
     potential = {
         NOT = { has_global_flag = bl_off_stations }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         has_global_flag = bl_ten_tiers
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_stations } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_stations_7
+        }
     }
     modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
     ai_weight = { factor = 1 }
@@ -136,7 +154,10 @@ tech_bl_stations_8 = {
     potential = {
         NOT = { has_global_flag = bl_off_stations }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         has_global_flag = bl_ten_tiers
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_stations } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_stations_8
+        }
     }
     modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
     ai_weight = { factor = 1 }
@@ -154,7 +175,10 @@ tech_bl_stations_9 = {
     potential = {
         NOT = { has_global_flag = bl_off_stations }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         has_global_flag = bl_ten_tiers
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_stations } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_stations_9
+        }
     }
     modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
     ai_weight = { factor = 1 }
@@ -172,7 +196,10 @@ tech_bl_stations_10 = {
     potential = {
         NOT = { has_global_flag = bl_off_stations }
         OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
-         has_global_flag = bl_ten_tiers
+         OR = {
+            AND = { NOT = { has_global_flag = bl_custom_stations } has_global_flag = bl_ten_tiers }
+            has_global_flag = bl_allow_stations_10
+        }
     }
     modifier = { country_starbase_capacity_add = 2 starbase_defense_platform_capacity_mult = 0.2 }
     ai_weight = { factor = 1 }

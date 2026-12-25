@@ -5,7 +5,7 @@ decision_bl_districts_space_1 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_districts_1 }
         NOT = { has_global_flag = bl_off_districts }
-        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes } NOR = { has_deposit = d_bl_districts_space_1 has_deposit = d_bl_districts_space_2 has_deposit = d_bl_districts_space_3 }
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes planet_is_ring_world_equivalent = yes } NOR = { has_deposit = d_bl_districts_space_1 has_deposit = d_bl_districts_space_2 has_deposit = d_bl_districts_space_3 } always = yes
     }
     allow = { always = yes }
     resources = { category = decisions cost = { alloys = 5000 } }
@@ -20,7 +20,7 @@ decision_bl_districts_space_2 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_districts_2 }
         NOT = { has_global_flag = bl_off_districts }
-        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes } has_deposit = d_bl_districts_space_1
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes planet_is_ring_world_equivalent = yes } has_deposit = d_bl_districts_space_1 NOT = { has_global_flag = bl_slots_2 }
     }
     allow = { always = yes }
     resources = { category = decisions cost = { alloys = 10000 } }
@@ -35,7 +35,7 @@ decision_bl_districts_space_3 = {
         is_colony = yes
         owner = { is_ai = no has_technology = tech_bl_districts_3 }
         NOT = { has_global_flag = bl_off_districts }
-        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes } has_deposit = d_bl_districts_space_2
+        NOR = { planet_is_habitat_equivalent = yes is_ringworld = yes planet_is_ring_world_equivalent = yes } has_deposit = d_bl_districts_space_2 NOR = { has_global_flag = bl_slots_2 has_global_flag = bl_slots_4 }
     }
     allow = { always = yes }
     resources = { category = decisions cost = { alloys = 15000 } }
