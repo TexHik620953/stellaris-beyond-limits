@@ -9,7 +9,8 @@ from scaffold import ROOT, MODULES
 
 COLORS = dict(core="61DFE8", weapons="FF563C", systems="5C95FF", buildings="FFAD45",
               districts="64DDA0", worlds="49BEFA", fleets="9295FF", stations="FFC661",
-              mega="DB80FF", research="50E6DC", administration="F4CD88", debug="FC7697")
+              mega="DB80FF", research="50E6DC", administration="F4CD88", debug="FC7697",
+              leaders="FFB969", rings="44DFE8", traditions="C998FF", sections="81ABFF")
 
 
 def sky(key, seed):
@@ -111,6 +112,20 @@ def symbol(key):
         for x in (-116,-39,39,116):
             line((x,-30),(x,91),w=34)
         line((-159,125),(159,125),w=26)
+    elif key=="leaders":
+        circle(0,-71,66,22)
+        line((-147,114),(-113,41),(-64,20),(0,90),(64,20),(113,41),(147,114),w=24)
+    elif key=="rings":
+        circle(0,0,115,18)
+        line(*[(192*math.cos(t),58*math.sin(t)-78*math.cos(t)) for t in np.linspace(0,math.tau,120)],w=16)
+    elif key=="traditions":
+        for x in (-128,0,128):
+            line((0,130),(0,24),(x,24),(x,-80),w=18)
+            circle(x,-107,30,15)
+    elif key=="sections":
+        solid((0,-190),(-78,-54),(78,-54))
+        solid((-90,-27),(90,-27),(130,45),(-130,45))
+        solid((-140,72),(140,72),(165,133),(0,101),(-165,133))
     elif key=="debug":
         line((-183,13),(-97,13),(-50,-111),(12,119),(67,-49),(95,13),(183,13),w=24)
         for x in (-165,165):
@@ -154,7 +169,7 @@ def cover(key,title,seed):
 
 
 if __name__=="__main__":
-    sheet=Image.new("RGB",(4*224,3*224))
+    sheet=Image.new("RGB",(4*224,4*224))
     for i,(key,(title,_)) in enumerate(MODULES.items()):
         path=ROOT/"mods"/f"bl_{key}"
         image=cover(key,title,i+11)

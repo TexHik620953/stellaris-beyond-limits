@@ -6,6 +6,10 @@ URL="https://steamcommunity.com/sharedfiles/filedetails/?id="
 REPO="https://github.com/TexHik620953/stellaris-beyond-limits"
 OUT=ROOT/"assets/catalog"
 CARDS={
+    "leaders":["Level 20","Traits at 12 / 14 / 16 / 18 / 20","Council and lifespan","Leader capacity"],
+    "rings":["Tier III orbital rings","Housing and shipyards","Research and industry","Defense platforms"],
+    "traditions":["11 tradition trees","13 ascension perks","Cultural synthesis","Requires matching UI"],
+    "sections":["5 new sections","Cruiser and battleship","3 Cosmogenesis hulls","+1 auxiliary slot"],
     "core":["1 / 5 / 10   Shared tiers","1–10   Per group","50 / 80   Planet size","+2 / +4 / +6   Districts"],
     "districts":["I     +2     5 000 alloys","II    +4   10 000 alloys","III   +6   15 000 alloys"],
     "worlds":["Planets   +1 / 2 / 5 / 10 / 25","Ring segments   up to 20","Habitats   +2 / +4 / +6"],
@@ -18,9 +22,10 @@ CARDS={
 ROWS={
 "weapons":"Gamma Laser|Gauss Cannon|Marauder Missile|Guardian PD|Devastator|Strike Craft|Arc Emitter|Kinetic Artillery|Tachyon Lance|Psi Lightning|Zro Launcher",
 "systems":"Neutronium|Dark Matter Shield|Psionic Shield|Thrusters|Reactor|Sensors|Computer IV",
-"buildings":"Quantum Campus|Plasma Foundry|Modular Silo|Innovation Nexus|Hyperforge|Subspace Vault"}
+"buildings":"Quantum Campus|Plasma Foundry|Modular Silo|Innovation Nexus|Hyperforge|Subspace Vault|Galactic Exchange|Trade Arcology|Quantum Grid|Biosynthesis|Mineral Refinery"}
 
 def images():
+    from expansion import LINES
     from PIL import Image,ImageDraw,ImageFont
     from covers import COLORS
     from tier_atlas import ROLES, PARTS, KINDS
@@ -31,6 +36,8 @@ def images():
         folder=ROOT/"mods"/("bl_"+key)
         color="#"+COLORS[key]
         rows=ROWS[key].split("|") if key in ROWS else []
+        if key=="buildings":
+            rows.extend(en for en,ru in LINES.values())
         im=Image.new("RGB",(1120,100+90*len(rows) if rows else 400),"#091523")
         d=ImageDraw.Draw(im)
         if rows:
@@ -39,7 +46,7 @@ def images():
             for r,(label,k) in enumerate(zip(rows,kinds,strict=True)):
                 y=90+90*r
                 if r%2==0:d.rectangle((0,y,1120,y+89),fill="#122637")
-                d.text((21,y+44),label,font=font(21),fill="white",anchor="lm")
+                d.text((21,y+44),label,font=font(min(21,int(195*21/font(21).getlength(label)))),fill="white",anchor="lm")
                 for j in range(10):
                     suffix=ROLES[j] if k=="computer" else j+1
                     path=("buildings/building_" if key=="buildings" else "ship_parts/ship_part_")+f"bl_{k}_{suffix}.dds"
@@ -52,6 +59,10 @@ def images():
             for i,line in enumerate(lines):
                 d.text((449,200+(i-(len(lines)-1)/2)*72),line,font=font(36),fill=color if i==0 else "white",anchor="lm")
         im.save(OUT/f"{key}.png",optimize=True)
+        if key=="buildings":
+            im.thumbnail((1000,3350))
+            im.save(OUT/"buildings.jpg",quality=87,optimize=True)
+            assert (OUT/"buildings.jpg").stat().st_size<1_000_000
 
 def catalog():
     result={}
@@ -60,7 +71,8 @@ def catalog():
         key,ru=head.split(" | ")
         folder=ROOT/"mods"/("bl_"+key)
         desc=(folder/"descriptor.mod").read_text()
-        item=re.search(r'remote_file_id="(\d+)"',desc)[1]
+        match=re.search(r'remote_file_id="(\d+)"',desc)
+        item=match[1] if match else None
         version=re.search(r'version="([^"]+)"',desc)[1]
         result[key]=(item,version,ru,*body.split("\nEN\n"))
     assert set(result)==set(MODULES)
@@ -73,7 +85,9 @@ def steam(key,image):
     for lang,body in [("English",en),("Русский",ru)]:
         text+=f"\n[h2]{lang}[/h2]\n"+body.replace("\n","\n\n")+"\n"
     if key=="buildings":
-        text+="\nCompatibility / Конфликты: building_foundry_3, building_research_lab_3, building_resource_silo, building_fe_lab_2, building_nano_forge, building_fe_silo_2.\n"
+        from expansion import LINES
+        text+="\n"+", ".join("building_"+kind for kind in LINES)+"\n"
+        text+="\nCompatibility / Конфликты: building_foundry_3, building_research_lab_3, building_resource_silo, building_fe_lab_2, building_nano_forge, building_fe_silo_2, building_fe_market_2, building_commercial_zone, building_energy_nexus, building_food_processing_center, building_mineral_purification_hub, politician_is_merchant.\n"
     if key not in ("core","debug"):
         text+=f"\n[url={URL}{items['core'][0]}]Settings / Настройки партии[/url]\n"
     text+=f"\n[url={URL}3862577126]Beyond Limits • Collection / Коллекция[/url]\n[url={REPO}]GitHub • Guide / Руководство[/url]\n"
@@ -86,9 +100,10 @@ if __name__=="__main__":
     readme=ROOT/"README.md"
     old=readme.read_text()
     body=old.split("## Что добавляет каждый модуль")[0].split("## Локальная установка")[0]
-    body+="## Что добавляет каждый модуль\n\nВ 0.5.2 обновлены 240 игровых иконок: 60 зданий и 180 вариантов оборудования. Цифра показывает уровень, у компьютеров IV цвет различает роли. В таблицах показаны все ступени, по умолчанию открыты для исследования первые пять дополнительных уровней.\n\n"
+    body+="## Что добавляет каждый модуль\n\nВ 0.6.0 добавлены 35 веток зданий и четыре экспериментальных модуля. Всего 410 зданий и 180 вариантов иконок оборудования. Цифра показывает уровень, у компьютеров IV цвет различает роли. В таблицах показаны все ступени, по умолчанию доступны первые пять дополнительных уровней.\n\n"
     for key,(item,_,title,ru,_) in catalog().items():
-        body+=f"### [{title} · {MODULES[key][0]}]({URL}{item})\n\n"
+        link=URL+item if item else f"mods/bl_{key}"
+        body+=f"### [{title} · {MODULES[key][0]}]({link})\n\n"
         body+=f"![{title}](assets/catalog/{key}.png)\n\n"
         body+="".join("- "+line+"\n" for line in ru.splitlines())+"\n"
     readme.write_text(body+"## Локальная установка"+old.split("## Локальная установка",1)[1])

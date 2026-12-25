@@ -1,0 +1,7 @@
+namespace = bl_probe_stations
+country_event = {
+    id = bl_probe_stations.1
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = { set_country_flag = bl_loaded_stations }
+}

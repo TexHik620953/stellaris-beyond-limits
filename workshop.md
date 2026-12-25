@@ -1,7 +1,12 @@
 # Beyond Limits — Steam Workshop
 
-Stellaris, App ID `281990`. Открытая бета 0.5.2.
-[Коллекция из 11 модулей](https://steamcommunity.com/sharedfiles/filedetails/?id=3862577126).
+Stellaris, App ID `281990`. Открытая бета 0.6.0.
+
+Версия 0.6.0 расширяет Buildings до 41 ветки.
+В ходе бета-теста проверить в партии выбор черт после уровня 10, кольцо III,
+прокрутку традиций с UI Overhaul Dynamic и без него, пять проектов кораблей
+и определение модулей в Settings. В сетевой игре сверить наборы и контрольные суммы.
+[Коллекция из 15 модулей](https://steamcommunity.com/sharedfiles/filedetails/?id=3862577126).
 [Tick Monitor отдельно](https://steamcommunity.com/sharedfiles/filedetails/?id=3862576391). Settings рекомендован для
 настройки партии. Без него действуют значения по умолчанию в новой игре.
 Перед заявлением о независимости проверить каждый модуль отдельно.
@@ -18,7 +23,11 @@ Stellaris, App ID `281990`. Открытая бета 0.5.2.
 [Starbases](https://steamcommunity.com/sharedfiles/filedetails/?id=3862576098) ·
 [Megastructures](https://steamcommunity.com/sharedfiles/filedetails/?id=3862576176) ·
 [Repeatable Research](https://steamcommunity.com/sharedfiles/filedetails/?id=3862576242) ·
-[Administration](https://steamcommunity.com/sharedfiles/filedetails/?id=3862576324)
+[Administration](https://steamcommunity.com/sharedfiles/filedetails/?id=3862576324) ·
+[Leaders](https://steamcommunity.com/sharedfiles/filedetails/?id=3862846460) ·
+[Orbital Infrastructure](https://steamcommunity.com/sharedfiles/filedetails/?id=3862846542) ·
+[Traditions](https://steamcommunity.com/sharedfiles/filedetails/?id=3862849497) ·
+[Ship Sections](https://steamcommunity.com/sharedfiles/filedetails/?id=3862846622)
 
 ## Описание коллекции
 
@@ -40,6 +49,8 @@ Available in English and Russian.
 изображения из игровых DDS и обложек. Для каждой страницы использовать
 `assets/catalog/<ключ>.png` в галерее и `catalog.steam(ключ, URL_изображения)`
 для BBCode. При обновлении сохранять ID и заменять только свою карточку.
+Для Buildings используйте `assets/catalog/buildings.jpg`: полный PNG
+для GitHub превышает ограничение Steam на размер иллюстрации в 1 МБ.
 
 ## Краткие описания для страниц
 
@@ -50,7 +61,11 @@ Available in English and Russian.
 | core | Настройки партии через указ. Выбор модулей, пределов исследований и доступа ИИ. | Configure modules, tier limits and AI research through an edict. |
 | weapons | Продолжение веток корабельного оружия, включая лазеры, ракеты и артиллерию. | Extend ship weapon lines including lasers, missiles and artillery. |
 | systems | Новые ступени брони, щитов, реакторов, сенсоров и двигателей. Боевые компьютеры IV. | Upgrade armor, shields, reactors, sensors and thrusters. Includes tier IV combat computers. |
-| buildings | Шесть цепочек улучшения лабораторий, литейных и складов. Изменяет шесть ванильных зданий. | Six upgrade paths for labs, foundries and silos. Overrides six vanilla buildings. |
+| buildings | 41 ветка, включая здания Космогенеза. | 41 upgrade paths including Cosmogenesis buildings. |
+| leaders | Лидеры до 20 уровня, новые черты и исследования. | Level 20 leaders, new traits and research. |
+| rings | Пять зданий для колец III. | Five tier III orbital ring buildings. |
+| traditions | 11 деревьев и 13 бонусов стремления. | 11 trees and 13 ascension perks. |
+| sections | Пять секций кораблей с дополнительным вспомогательным слотом. | Five ship sections with an extra auxiliary slot. |
 | districts | Планировка районов: до шести дополнительных мест на подходящих колониях. | District planning adds up to six extra district slots on eligible colonies. |
 | worlds | Решения для расширения планет, сегментов кольца и сред обитания. | Decisions to expand planets, ring segments and habitats. |
 | fleets | Исследования вместимости флота и лимита командования. | Research naval capacity and fleet command limit upgrades. |
@@ -80,7 +95,7 @@ Available in English and Russian.
    страницы: сверить свои опубликованные работы вручную.
 2. Проверить права и правила публикации Paradox и Steam, особенно для
    `bl_buildings/common/buildings/zz_bl_links.txt`: там воспроизведены
-   определения шести зданий игры для изменения `upgrades`. Указать конфликты
+   определения 41 здания игры для изменения `upgrades`. Указать конфликты
    с другими модами, меняющими те же ключи (см. `MODS.MD`).
 3. Пройти в новой партии: открытие каждой страницы настроек, пределы 1/5/10,
    отдельное значение 3, наследование, все профили, сохранение и загрузка.

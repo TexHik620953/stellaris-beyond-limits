@@ -1,0 +1,104 @@
+bl_ring_habitat = {
+    icon = "GFX_orbitalring_module_habitation"
+    construction_days = 720
+    starbase_type = orbital_ring
+    category = sm_colony_cat
+    potential = {
+        is_orbital_ring = yes
+        has_starbase_size = orbital_ring_tier_3
+        owner? = { has_technology = tech_bl_ring_habitat_1 }
+
+    }
+    show_in_tech = "tech_bl_ring_habitat_1"
+    planet_modifier = { planet_max_districts_add = 3 }
+    resources = {
+        category = starbase_buildings
+        cost = { alloys = 1500 rare_crystals = 100 }
+        upkeep = { energy = 10 rare_crystals = 1 }
+    }
+    ai_weight = { weight = 20 }
+}
+
+bl_ring_yard = {
+    icon = "GFX_starbase_shipyard"
+    construction_days = 720
+    starbase_type = orbital_ring
+    category = sm_colony_cat
+    potential = {
+        is_orbital_ring = yes
+        has_starbase_size = orbital_ring_tier_3
+        owner? = { has_technology = tech_bl_ring_yard_1 }
+        has_starbase_module = orbital_ring_shipyard
+    }
+    show_in_tech = "tech_bl_ring_yard_1"
+    station_modifier = { starbase_shipyard_capacity_add = 2 starbase_shipyard_build_speed_mult = 0.25 }
+    resources = {
+        category = starbase_buildings
+        cost = { alloys = 1500 rare_crystals = 100 }
+        upkeep = { energy = 10 rare_crystals = 1 }
+    }
+    ai_weight = { weight = 20 }
+}
+
+bl_ring_science = {
+    icon = "GFX_orbitalring_embassy_complex"
+    construction_days = 720
+    starbase_type = orbital_ring
+    category = sm_colony_cat
+    potential = {
+        is_orbital_ring = yes
+        has_starbase_size = orbital_ring_tier_3
+        owner? = { has_technology = tech_bl_ring_science_1 }
+
+    }
+    show_in_tech = "tech_bl_ring_science_1"
+    planet_modifier = { planet_jobs_physics_research_produces_mult = 0.15 planet_jobs_society_research_produces_mult = 0.15 planet_jobs_engineering_research_produces_mult = 0.15 }
+    resources = {
+        category = starbase_buildings
+        cost = { alloys = 1500 rare_crystals = 100 }
+        upkeep = { energy = 10 rare_crystals = 1 }
+    }
+    ai_weight = { weight = 20 }
+}
+
+bl_ring_industry = {
+    icon = "GFX_orbitalring_mineral_hub"
+    construction_days = 720
+    starbase_type = orbital_ring
+    category = sm_colony_cat
+    potential = {
+        is_orbital_ring = yes
+        has_starbase_size = orbital_ring_tier_3
+        owner? = { has_technology = tech_bl_ring_industry_1 }
+
+    }
+    show_in_tech = "tech_bl_ring_industry_1"
+    planet_modifier = { planet_jobs_alloys_produces_mult = 0.15 planet_jobs_consumer_goods_produces_mult = 0.15 }
+    resources = {
+        category = starbase_buildings
+        cost = { alloys = 1500 rare_crystals = 100 }
+        upkeep = { energy = 10 rare_crystals = 1 }
+    }
+    ai_weight = { weight = 20 }
+}
+
+bl_ring_defense = {
+    icon = "GFX_starbase_aura_emitter"
+    construction_days = 720
+    starbase_type = orbital_ring
+    category = sm_colony_cat
+    potential = {
+        is_orbital_ring = yes
+        has_starbase_size = orbital_ring_tier_3
+        owner? = { has_technology = tech_bl_ring_defense_1 }
+
+    }
+    show_in_tech = "tech_bl_ring_defense_1"
+    station_modifier = { starbase_defense_platform_capacity_add = 12 ship_hull_mult = 0.5 ship_armor_mult = 0.5 }
+    resources = {
+        category = starbase_buildings
+        cost = { alloys = 1500 rare_crystals = 100 }
+        upkeep = { energy = 10 rare_crystals = 1 }
+    }
+    ai_weight = { weight = 20 }
+}

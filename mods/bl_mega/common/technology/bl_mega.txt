@@ -31,7 +31,7 @@ tech_bl_mega_2 = {
          OR = {
             AND = { NOT = { has_global_flag = bl_custom_mega } NOT = { has_global_flag = bl_one_tier } }
             has_global_flag = bl_allow_mega_2
-        }
+        } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_1 } }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -52,7 +52,7 @@ tech_bl_mega_3 = {
          OR = {
             AND = { NOT = { has_global_flag = bl_custom_mega } NOT = { has_global_flag = bl_one_tier } }
             has_global_flag = bl_allow_mega_3
-        }
+        } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_1 } }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -73,7 +73,7 @@ tech_bl_mega_4 = {
          OR = {
             AND = { NOT = { has_global_flag = bl_custom_mega } NOT = { has_global_flag = bl_one_tier } }
             has_global_flag = bl_allow_mega_4
-        }
+        } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_1 } }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -94,7 +94,7 @@ tech_bl_mega_5 = {
          OR = {
             AND = { NOT = { has_global_flag = bl_custom_mega } NOT = { has_global_flag = bl_one_tier } }
             has_global_flag = bl_allow_mega_5
-        }
+        } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_1 } }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -115,7 +115,7 @@ tech_bl_mega_6 = {
          OR = {
             AND = { NOT = { has_global_flag = bl_custom_mega } has_global_flag = bl_ten_tiers }
             has_global_flag = bl_allow_mega_6
-        }
+        } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_1 } } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_5 } }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -136,7 +136,7 @@ tech_bl_mega_7 = {
          OR = {
             AND = { NOT = { has_global_flag = bl_custom_mega } has_global_flag = bl_ten_tiers }
             has_global_flag = bl_allow_mega_7
-        }
+        } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_1 } } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_5 } }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -157,7 +157,7 @@ tech_bl_mega_8 = {
          OR = {
             AND = { NOT = { has_global_flag = bl_custom_mega } has_global_flag = bl_ten_tiers }
             has_global_flag = bl_allow_mega_8
-        }
+        } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_1 } } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_5 } }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -178,7 +178,7 @@ tech_bl_mega_9 = {
          OR = {
             AND = { NOT = { has_global_flag = bl_custom_mega } has_global_flag = bl_ten_tiers }
             has_global_flag = bl_allow_mega_9
-        }
+        } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_1 } } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_5 } }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }
@@ -199,7 +199,7 @@ tech_bl_mega_10 = {
          OR = {
             AND = { NOT = { has_global_flag = bl_custom_mega } has_global_flag = bl_ten_tiers }
             has_global_flag = bl_allow_mega_10
-        }
+        } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_1 } } OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_5 } }
     }
     modifier = { country_megastructure_build_cap_add = 1 megastructure_build_speed_mult = 0.15 }
     ai_weight = { factor = 1 }

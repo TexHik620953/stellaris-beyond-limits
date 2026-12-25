@@ -1,0 +1,89 @@
+tech_bl_ring_habitat_1 = {
+    icon = tech_orbital_ring_tier_1
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+
+    prerequisites = { "tech_orbital_ring_tier_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_rings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        has_overlord_dlc = yes is_nomadic = no has_technology = tech_starbase_5
+    }
+
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_ring_yard_1 = {
+    icon = tech_orbital_ring_tier_1
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+
+    prerequisites = { "tech_orbital_ring_tier_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_rings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        has_overlord_dlc = yes is_nomadic = no has_technology = tech_starbase_5
+    }
+
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_ring_science_1 = {
+    icon = tech_orbital_ring_tier_1
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+
+    prerequisites = { "tech_orbital_ring_tier_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_rings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        has_overlord_dlc = yes is_nomadic = no has_technology = tech_starbase_5
+    }
+
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_ring_industry_1 = {
+    icon = tech_orbital_ring_tier_1
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+
+    prerequisites = { "tech_orbital_ring_tier_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_rings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        has_overlord_dlc = yes is_nomadic = no has_technology = tech_starbase_5
+    }
+
+    ai_weight = { factor = 1 }
+}
+
+tech_bl_ring_defense_1 = {
+    icon = tech_orbital_ring_tier_1
+    area = engineering
+    category = { voidcraft }
+    tier = 5
+    cost = 60000
+    weight = 25
+
+    prerequisites = { "tech_orbital_ring_tier_1" }
+    potential = {
+        NOT = { has_global_flag = bl_off_rings }
+        OR = { is_ai = no NOT = { has_global_flag = bl_humans_only } }
+        has_overlord_dlc = yes is_nomadic = no has_technology = tech_starbase_5
+    }
+
+    ai_weight = { factor = 1 }
+}

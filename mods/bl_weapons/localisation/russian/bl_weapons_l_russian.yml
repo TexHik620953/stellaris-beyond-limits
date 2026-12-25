@@ -1,4 +1,5 @@
 ﻿l_russian:
+ bl_version_weapons:0 "0.6.0"
  tech_bl_arc_1:0 "Направленный дуговой излучатель III"
  tech_bl_arc_1_desc:0 "Beyond Limits: Направленный дуговой излучатель."
  BL_ARC_1:0 "Направленный дуговой излучатель III"

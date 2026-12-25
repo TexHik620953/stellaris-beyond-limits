@@ -3,6 +3,7 @@ import argparse
 from pathlib import Path
 import re
 import struct
+import build
 from build import generate, ROOT, MODULES, strings, mark
 
 
@@ -38,7 +39,43 @@ def check_building_progression(base, scripts):
             if branch=="feforge":
                 assert "planet_structures_upkeep_mult = -0.05" in body
             prev = current
-    print("Verified jobs, production and storage across all 60 building upgrades.")
+    for branch,parent,stat in [
+        ("trade","commercial_zone","AMOUNT"),("market","fe_market_2","AMOUNT"),
+        ("grid","energy_nexus","planet_technician_energy_produces_add"),
+        ("food","food_processing_center","planet_farmers_food_produces_add"),
+        ("mining","mineral_purification_hub","planet_miners_minerals_produces_add")]:
+        prev=re.search(rf"(?ms)^building_{parent}\s*=\s*\{{.*?^}}",scripts)[0]
+        for i in range(1,11):
+            key=f"building_bl_{branch}_{i}"
+            assert f"upgrades = {{ {key} }}" in prev
+            body=re.search(rf"(?ms)^{key} = \{{.*?^}}",scripts)[0]
+            assert body.count("prerequisites =")==1 and f'"tech_bl_{branch}_{i}"' in body
+            for field in [stat]+(["planet_miners_alloys_produces_add","job_ark_harvester_add","job_ark_harvester_gestalt_add"] if branch=="mining" else []):
+                def amounts(text):
+                    return [float(values[v[1:]] if v.startswith("@") else v)
+                            for v in re.findall(rf"\b{field} = (@?\w+(?:\.\d+)?)",text)]
+                assert amounts(prev) and all(b>a for a,b in zip(amounts(prev),amounts(body),strict=True)),key
+            if branch=="market":
+                assert "jobs/fe_automation" in body and "branch_office_value_mult" in body
+                assert f"has_active_building = {key}" in scripts and "subtract_variable" not in body
+            prev=body
+    for kind in build.LINES:
+        parent=re.search(rf"(?ms)^building_{kind}\s*=\s*\{{.*?^}}",vanilla)[0]
+        link=re.search(rf"(?ms)^building_{kind}\s*=\s*\{{.*?^}}",scripts)[0]
+        assert f"building_bl_{kind}_1" in link
+        for i in range(1,11):
+            key=f"building_bl_{kind}_{i}"
+            body=re.search(rf"(?ms)^{key} = \{{.*?^}}",scripts)[0]
+            assert body.count("prerequisites =")==1 and f'"tech_bl_{kind}_{i}"' in body
+            assert body.count("can_build = no")==1 and "subtract_variable" not in body
+            assert ("jobs/fe_automation" in parent)==("jobs/fe_automation" in body)
+            if i<10:assert f"upgrades = {{ building_bl_{kind}_{i+1} }}" in body
+            if kind=="dimensional_fabricator":
+                for resource in "rare_crystals exotic_gases volatile_motes sr_zro sr_dark_matter sr_living_metal nanites".split():
+                    def amount(s):
+                        return float(re.search(rf"\b{resource} = ([\d.]+)",s.split("produces =")[1])[1])
+                    assert amount(body)==amount(parent)*(1+i/4)
+    print("Verified 410 building links, conditional jobs and fabricator production.")
 
 
 def check_progression(base):
@@ -125,6 +162,11 @@ def check(game):
     triggers = set(re.findall(r"(?m)^(\w+)\s*=", read_dir(base / "scripted_triggers")))
     icons = {p.stem for p in (game / "gfx/interface/icons/technologies").glob("*.dds")}
     ship_icons = set(re.findall(r"GFX_ship_part_\w+", read_dir(base / "component_templates")))
+    ship_icons.update(re.findall(r"GFX_ship_part_\w+",read_dir(base/"section_templates")))
+    dlcs={m[1] for path in (game/"dlc").glob("*/*.dlc")
+          if (m:=re.search(r'(?m)^name\s*=\s*"([^"]+)"',path.read_text(encoding="utf-8-sig",errors="replace")))}
+    for name,feature in [("The Machine Age","Cosmogenesis"),("Overlord","orbital rings")]:
+        print(name,feature,"installed" if name in dlcs else "not detected; check DLC availability")
     assert vanilla and triggers and icons and ship_icons, "Invalid game directory"
     output = dict(generate())
     assert not list((ROOT/'mods').rglob('*.shader')), 'Remove obsolete BL shaders'
@@ -223,8 +265,9 @@ def check(game):
             cpu = [c for c in components if "_COMPUTER_" in c]
             assert len(cpu) == 10 and all(c.endswith("_1") for c in cpu)
         if mod == "buildings":
+            assert not re.search(r"}_\w+",s)
             check_building_progression(base,s)
-            assert s.count("upgrades = { building_bl_") == len(buildings)
+            assert len(buildings)==410 and s.count("upgrades = { building_bl_")+1 == len(buildings)
             assert s.count("can_build = no") >= len(buildings)
             textures=set()
             for key in buildings:
@@ -236,6 +279,23 @@ def check(game):
                 assert struct.unpack_from("<I",data,88)[0]==32 and len(data)==128+78*78*4,path
                 assert data[128:] not in textures, f"Duplicate building icon: {key}"
                 textures.add(data[128:])
+        if mod=="sections":
+            assert s.count("ship_section_template = {")==5
+            for body in re.findall(r"(?ms)^ship_section_template = \{.*?^}",s):
+                key=re.search(r'key = "(BL_\w+)"',body)[1]
+                assert key in strings[mod]
+                parent=next(block for block in re.findall(r"(?ms)^ship_section_template = \{.*?^}",read_dir(base/"section_templates")) if '"'+key[3:]+'"' in block)
+                for field in ("entity","ship_size","fits_on_slot","locatorname","template"):
+                    assert re.findall(rf"\b{field} = (\S+)",parent)==re.findall(rf"\b{field} = (\S+)",body)
+                assert int(re.search("aux_utility_slots = ([0-9]+)",body)[1])==1+int(re.search("aux_utility_slots = ([0-9]+)",parent)[1])
+        if mod=="rings":
+            assert s.count("has_starbase_size = orbital_ring_tier_3")==5
+            assert s.count("has_overlord_dlc = yes")==5
+        if mod=="traditions":
+            gui=(folder/"interface/topbar_traditions_view.gui").read_text()
+            assert len(re.findall(r'name = "ap_\d+"',gui))==13
+            other=game.parents[1]/"workshop/content/281990/1623423360/interface/topbar_traditions_view.gui"
+            if other.exists():print("UI Overhaul Dynamic shares the traditions GUI; check load order.")
         if mod == "administration":
             assert s.count("levels = 10")==3
             assert re.findall(r"empire_size_penalty_mult = (-[\d.]+)",s)==["-0.10","-0.20","-0.30","-0.40","-0.50"]

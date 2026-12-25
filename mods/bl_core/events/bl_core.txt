@@ -24,27 +24,32 @@ country_event = {
     }
     option = {
         name = bl_page_2
-        trigger = { has_country_flag = bl_admin }
+        trigger = { has_country_flag = bl_admin  }
         hidden_effect = { country_event = { id = bl_core.2 } }
     }
     option = {
         name = bl_page_3
-        trigger = { has_country_flag = bl_admin }
+        trigger = { has_country_flag = bl_admin  }
         hidden_effect = { country_event = { id = bl_core.3 } }
     }
     option = {
+        name = bl_page_13
+        trigger = { has_country_flag = bl_admin  }
+        hidden_effect = { country_event = { id = bl_core.13 } }
+    }
+    option = {
         name = bl_page_9
-        trigger = { has_country_flag = bl_admin }
+        trigger = { has_country_flag = bl_admin  }
         hidden_effect = { country_event = { id = bl_core.9 } }
     }
     option = {
         name = bl_page_10
-        trigger = { has_country_flag = bl_admin }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_districts }
         hidden_effect = { country_event = { id = bl_core.10 } }
     }
     option = {
         name = bl_page_11
-        trigger = { has_country_flag = bl_admin }
+        trigger = { has_country_flag = bl_admin  }
         hidden_effect = { country_event = { id = bl_core.11 } }
     }
     option = { name = bl_close }
@@ -60,27 +65,27 @@ country_event = {
     is_triggered_only = yes
     option = {
         name = bl_page_4
-        trigger = { has_country_flag = bl_admin }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_buildings }
         hidden_effect = { country_event = { id = bl_core.4 } }
     }
     option = {
         name = bl_page_5
-        trigger = { has_country_flag = bl_admin }
+        trigger = { has_country_flag = bl_admin OR = { has_country_flag = bl_loaded_systems has_country_flag = bl_loaded_weapons } }
         hidden_effect = { country_event = { id = bl_core.5 } }
     }
     option = {
         name = bl_page_6
-        trigger = { has_country_flag = bl_admin }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_fleets }
         hidden_effect = { country_event = { id = bl_core.6 } }
     }
     option = {
         name = bl_page_7
-        trigger = { has_country_flag = bl_admin }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_stations }
         hidden_effect = { country_event = { id = bl_core.7 } }
     }
     option = {
         name = bl_page_8
-        trigger = { has_country_flag = bl_admin }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_mega }
         hidden_effect = { country_event = { id = bl_core.8 } }
     }
     option = {
@@ -893,33 +898,33 @@ country_event = {
     is_triggered_only = yes
     option = {
         name = bl_small_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_small } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds NOT = { has_global_flag = bl_small } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_small } } set_global_flag = bl_small }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds NOT = { has_global_flag = bl_small } } set_global_flag = bl_small }
             country_event = { id = bl_core.2 }
         }
     }
     option = {
         name = bl_small_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_small }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds has_global_flag = bl_small }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_small } remove_global_flag = bl_small }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds has_global_flag = bl_small } remove_global_flag = bl_small }
             country_event = { id = bl_core.2 }
         }
     }
     option = {
         name = bl_discount_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_discount } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds NOT = { has_global_flag = bl_discount } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_discount } } set_global_flag = bl_discount }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds NOT = { has_global_flag = bl_discount } } set_global_flag = bl_discount }
             country_event = { id = bl_core.2 }
         }
     }
     option = {
         name = bl_discount_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_discount }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds has_global_flag = bl_discount }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_discount } remove_global_flag = bl_discount }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds has_global_flag = bl_discount } remove_global_flag = bl_discount }
             country_event = { id = bl_core.2 }
         }
     }
@@ -939,6 +944,30 @@ country_event = {
             country_event = { id = bl_core.2 }
         }
     }
+    option = {
+        name = bl_ai_tiers_1
+        trigger = { has_country_flag = bl_admin }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin } remove_global_flag = bl_ai_cap_1 remove_global_flag = bl_ai_cap_5 set_global_flag = bl_ai_cap_1 }
+            country_event = { id = bl_core.2 }
+        }
+    }
+    option = {
+        name = bl_ai_tiers_5
+        trigger = { has_country_flag = bl_admin }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin } remove_global_flag = bl_ai_cap_1 remove_global_flag = bl_ai_cap_5 set_global_flag = bl_ai_cap_5 }
+            country_event = { id = bl_core.2 }
+        }
+    }
+    option = {
+        name = bl_ai_tiers_10
+        trigger = { has_country_flag = bl_admin }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin } remove_global_flag = bl_ai_cap_1 remove_global_flag = bl_ai_cap_5 }
+            country_event = { id = bl_core.2 }
+        }
+    }
     option = { name = bl_back hidden_effect = { country_event = { id = bl_core.1 } } }
 }
 
@@ -950,81 +979,81 @@ country_event = {
     is_triggered_only = yes
     option = {
         name = bl_off_weapons_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_weapons } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_weapons NOT = { has_global_flag = bl_off_weapons } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_weapons } } set_global_flag = bl_off_weapons }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_weapons NOT = { has_global_flag = bl_off_weapons } } set_global_flag = bl_off_weapons }
             country_event = { id = bl_core.3 }
         }
     }
     option = {
         name = bl_off_weapons_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_off_weapons }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_weapons has_global_flag = bl_off_weapons }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_off_weapons } remove_global_flag = bl_off_weapons }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_weapons has_global_flag = bl_off_weapons } remove_global_flag = bl_off_weapons }
             country_event = { id = bl_core.3 }
         }
     }
     option = {
         name = bl_off_systems_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_systems } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_systems NOT = { has_global_flag = bl_off_systems } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_systems } } set_global_flag = bl_off_systems }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_systems NOT = { has_global_flag = bl_off_systems } } set_global_flag = bl_off_systems }
             country_event = { id = bl_core.3 }
         }
     }
     option = {
         name = bl_off_systems_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_off_systems }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_systems has_global_flag = bl_off_systems }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_off_systems } remove_global_flag = bl_off_systems }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_systems has_global_flag = bl_off_systems } remove_global_flag = bl_off_systems }
             country_event = { id = bl_core.3 }
         }
     }
     option = {
         name = bl_off_buildings_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_buildings } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_buildings NOT = { has_global_flag = bl_off_buildings } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_buildings } } set_global_flag = bl_off_buildings }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_buildings NOT = { has_global_flag = bl_off_buildings } } set_global_flag = bl_off_buildings }
             country_event = { id = bl_core.3 }
         }
     }
     option = {
         name = bl_off_buildings_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_off_buildings }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_buildings has_global_flag = bl_off_buildings }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_off_buildings } remove_global_flag = bl_off_buildings }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_buildings has_global_flag = bl_off_buildings } remove_global_flag = bl_off_buildings }
             country_event = { id = bl_core.3 }
         }
     }
     option = {
         name = bl_off_districts_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_districts } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_districts NOT = { has_global_flag = bl_off_districts } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_districts } } set_global_flag = bl_off_districts }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_districts NOT = { has_global_flag = bl_off_districts } } set_global_flag = bl_off_districts }
             country_event = { id = bl_core.3 }
         }
     }
     option = {
         name = bl_off_districts_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_off_districts }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_districts has_global_flag = bl_off_districts }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_off_districts } remove_global_flag = bl_off_districts }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_districts has_global_flag = bl_off_districts } remove_global_flag = bl_off_districts }
             country_event = { id = bl_core.3 }
         }
     }
     option = {
         name = bl_off_worlds_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_worlds } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds NOT = { has_global_flag = bl_off_worlds } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_worlds } } set_global_flag = bl_off_worlds }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds NOT = { has_global_flag = bl_off_worlds } } set_global_flag = bl_off_worlds }
             country_event = { id = bl_core.3 }
         }
     }
     option = {
         name = bl_off_worlds_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_off_worlds }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds has_global_flag = bl_off_worlds }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_off_worlds } remove_global_flag = bl_off_worlds }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_worlds has_global_flag = bl_off_worlds } remove_global_flag = bl_off_worlds }
             country_event = { id = bl_core.3 }
         }
     }
@@ -1044,89 +1073,247 @@ country_event = {
     is_triggered_only = yes
     option = {
         name = bl_off_fleets_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_fleets } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_fleets NOT = { has_global_flag = bl_off_fleets } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_fleets } } set_global_flag = bl_off_fleets }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_fleets NOT = { has_global_flag = bl_off_fleets } } set_global_flag = bl_off_fleets }
             country_event = { id = bl_core.12 }
         }
     }
     option = {
         name = bl_off_fleets_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_off_fleets }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_fleets has_global_flag = bl_off_fleets }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_off_fleets } remove_global_flag = bl_off_fleets }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_fleets has_global_flag = bl_off_fleets } remove_global_flag = bl_off_fleets }
             country_event = { id = bl_core.12 }
         }
     }
     option = {
         name = bl_off_stations_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_stations } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_stations NOT = { has_global_flag = bl_off_stations } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_stations } } set_global_flag = bl_off_stations }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_stations NOT = { has_global_flag = bl_off_stations } } set_global_flag = bl_off_stations }
             country_event = { id = bl_core.12 }
         }
     }
     option = {
         name = bl_off_stations_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_off_stations }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_stations has_global_flag = bl_off_stations }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_off_stations } remove_global_flag = bl_off_stations }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_stations has_global_flag = bl_off_stations } remove_global_flag = bl_off_stations }
             country_event = { id = bl_core.12 }
         }
     }
     option = {
         name = bl_off_mega_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_mega } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_mega NOT = { has_global_flag = bl_off_mega } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_mega } } set_global_flag = bl_off_mega }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_mega NOT = { has_global_flag = bl_off_mega } } set_global_flag = bl_off_mega }
             country_event = { id = bl_core.12 }
         }
     }
     option = {
         name = bl_off_mega_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_off_mega }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_mega has_global_flag = bl_off_mega }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_off_mega } remove_global_flag = bl_off_mega }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_mega has_global_flag = bl_off_mega } remove_global_flag = bl_off_mega }
             country_event = { id = bl_core.12 }
         }
     }
     option = {
         name = bl_off_research_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_research } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_research NOT = { has_global_flag = bl_off_research } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_research } } set_global_flag = bl_off_research }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_research NOT = { has_global_flag = bl_off_research } } set_global_flag = bl_off_research }
             country_event = { id = bl_core.12 }
         }
     }
     option = {
         name = bl_off_research_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_off_research }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_research has_global_flag = bl_off_research }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_off_research } remove_global_flag = bl_off_research }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_research has_global_flag = bl_off_research } remove_global_flag = bl_off_research }
             country_event = { id = bl_core.12 }
         }
     }
     option = {
         name = bl_off_administration_no
-        trigger = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_administration } }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_administration NOT = { has_global_flag = bl_off_administration } }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin NOT = { has_global_flag = bl_off_administration } } set_global_flag = bl_off_administration }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_administration NOT = { has_global_flag = bl_off_administration } } set_global_flag = bl_off_administration }
             country_event = { id = bl_core.12 }
         }
     }
     option = {
         name = bl_off_administration_yes
-        trigger = { has_country_flag = bl_admin has_global_flag = bl_off_administration }
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_administration has_global_flag = bl_off_administration }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin has_global_flag = bl_off_administration } remove_global_flag = bl_off_administration }
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_administration has_global_flag = bl_off_administration } remove_global_flag = bl_off_administration }
             country_event = { id = bl_core.12 }
         }
+    }
+    option = {
+        name = bl_modules_more
+        trigger = { has_country_flag = bl_admin }
+        hidden_effect = { country_event = { id = bl_core.14 } }
     }
     option = {
         name = bl_modules_prev
         trigger = { has_country_flag = bl_admin }
         hidden_effect = { country_event = { id = bl_core.3 } }
     }
+    option = { name = bl_back hidden_effect = { country_event = { id = bl_core.1 } } }
+}
+
+country_event = {
+    id = bl_core.14
+    title = bl_page_14
+    picture = GFX_evt_space_station
+    desc = { trigger = { always = yes } text = bl_module_help_14 }
+    is_triggered_only = yes
+    option = {
+        name = bl_off_leaders_no
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_leaders NOT = { has_global_flag = bl_off_leaders } }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_leaders NOT = { has_global_flag = bl_off_leaders } } set_global_flag = bl_off_leaders }
+            country_event = { id = bl_core.14 }
+        }
+    }
+    option = {
+        name = bl_off_leaders_yes
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_leaders has_global_flag = bl_off_leaders }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_leaders has_global_flag = bl_off_leaders } remove_global_flag = bl_off_leaders }
+            country_event = { id = bl_core.14 }
+        }
+    }
+    option = {
+        name = bl_off_rings_no
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_rings NOT = { has_global_flag = bl_off_rings } }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_rings NOT = { has_global_flag = bl_off_rings } } set_global_flag = bl_off_rings }
+            country_event = { id = bl_core.14 }
+        }
+    }
+    option = {
+        name = bl_off_rings_yes
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_rings has_global_flag = bl_off_rings }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_rings has_global_flag = bl_off_rings } remove_global_flag = bl_off_rings }
+            country_event = { id = bl_core.14 }
+        }
+    }
+    option = {
+        name = bl_off_traditions_no
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_traditions NOT = { has_global_flag = bl_off_traditions } }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_traditions NOT = { has_global_flag = bl_off_traditions } } set_global_flag = bl_off_traditions }
+            country_event = { id = bl_core.14 }
+        }
+    }
+    option = {
+        name = bl_off_traditions_yes
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_traditions has_global_flag = bl_off_traditions }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_traditions has_global_flag = bl_off_traditions } remove_global_flag = bl_off_traditions }
+            country_event = { id = bl_core.14 }
+        }
+    }
+    option = {
+        name = bl_off_sections_no
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_sections NOT = { has_global_flag = bl_off_sections } }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_sections NOT = { has_global_flag = bl_off_sections } } set_global_flag = bl_off_sections }
+            country_event = { id = bl_core.14 }
+        }
+    }
+    option = {
+        name = bl_off_sections_yes
+        trigger = { has_country_flag = bl_admin has_country_flag = bl_loaded_sections has_global_flag = bl_off_sections }
+        hidden_effect = {
+            if = { limit = { has_country_flag = bl_admin has_country_flag = bl_loaded_sections has_global_flag = bl_off_sections } remove_global_flag = bl_off_sections }
+            country_event = { id = bl_core.14 }
+        }
+    }
+    option = {
+        name = bl_modules_less
+        trigger = { has_country_flag = bl_admin }
+        hidden_effect = { country_event = { id = bl_core.12 } }
+    }
+    option = { name = bl_back hidden_effect = { country_event = { id = bl_core.1 } } }
+}
+
+country_event = {
+    id = bl_core.13
+    title = bl_page_13
+    picture = GFX_evt_space_station
+    desc = { trigger = { has_global_flag = bl_one_tier } text = bl_summary_1 }
+    desc = { trigger = { NOR = { has_global_flag = bl_one_tier has_global_flag = bl_ten_tiers } } text = bl_summary_5 }
+    desc = { trigger = { has_global_flag = bl_ten_tiers } text = bl_summary_10 }
+    desc = { trigger = { NOT = { has_global_flag = bl_small } } text = bl_summary_small_0 }
+    desc = { trigger = { has_global_flag = bl_small } text = bl_summary_small_1 }
+    desc = { trigger = { NOT = { has_global_flag = bl_discount } } text = bl_summary_discount_0 }
+    desc = { trigger = { has_global_flag = bl_discount } text = bl_summary_discount_1 }
+    desc = { trigger = { NOT = { has_global_flag = bl_humans_only } } text = bl_summary_humans_only_0 }
+    desc = { trigger = { has_global_flag = bl_humans_only } text = bl_summary_humans_only_1 }
+    desc = { trigger = { has_global_flag = bl_custom_buildings NOT = { has_global_flag = bl_allow_buildings_2 } } text = bl_summary_buildings_1 }
+    desc = { trigger = { has_global_flag = bl_custom_buildings has_global_flag = bl_allow_buildings_2 NOT = { has_global_flag = bl_allow_buildings_3 } } text = bl_summary_buildings_2 }
+    desc = { trigger = { has_global_flag = bl_custom_buildings has_global_flag = bl_allow_buildings_3 NOT = { has_global_flag = bl_allow_buildings_4 } } text = bl_summary_buildings_3 }
+    desc = { trigger = { has_global_flag = bl_custom_buildings has_global_flag = bl_allow_buildings_4 NOT = { has_global_flag = bl_allow_buildings_5 } } text = bl_summary_buildings_4 }
+    desc = { trigger = { has_global_flag = bl_custom_buildings has_global_flag = bl_allow_buildings_5 NOT = { has_global_flag = bl_allow_buildings_6 } } text = bl_summary_buildings_5 }
+    desc = { trigger = { has_global_flag = bl_custom_buildings has_global_flag = bl_allow_buildings_6 NOT = { has_global_flag = bl_allow_buildings_7 } } text = bl_summary_buildings_6 }
+    desc = { trigger = { has_global_flag = bl_custom_buildings has_global_flag = bl_allow_buildings_7 NOT = { has_global_flag = bl_allow_buildings_8 } } text = bl_summary_buildings_7 }
+    desc = { trigger = { has_global_flag = bl_custom_buildings has_global_flag = bl_allow_buildings_8 NOT = { has_global_flag = bl_allow_buildings_9 } } text = bl_summary_buildings_8 }
+    desc = { trigger = { has_global_flag = bl_custom_buildings has_global_flag = bl_allow_buildings_9 NOT = { has_global_flag = bl_allow_buildings_10 } } text = bl_summary_buildings_9 }
+    desc = { trigger = { has_global_flag = bl_custom_buildings has_global_flag = bl_allow_buildings_10 } text = bl_summary_buildings_10 }
+    desc = { trigger = { has_global_flag = bl_custom_parts NOT = { has_global_flag = bl_allow_parts_2 } } text = bl_summary_parts_1 }
+    desc = { trigger = { has_global_flag = bl_custom_parts has_global_flag = bl_allow_parts_2 NOT = { has_global_flag = bl_allow_parts_3 } } text = bl_summary_parts_2 }
+    desc = { trigger = { has_global_flag = bl_custom_parts has_global_flag = bl_allow_parts_3 NOT = { has_global_flag = bl_allow_parts_4 } } text = bl_summary_parts_3 }
+    desc = { trigger = { has_global_flag = bl_custom_parts has_global_flag = bl_allow_parts_4 NOT = { has_global_flag = bl_allow_parts_5 } } text = bl_summary_parts_4 }
+    desc = { trigger = { has_global_flag = bl_custom_parts has_global_flag = bl_allow_parts_5 NOT = { has_global_flag = bl_allow_parts_6 } } text = bl_summary_parts_5 }
+    desc = { trigger = { has_global_flag = bl_custom_parts has_global_flag = bl_allow_parts_6 NOT = { has_global_flag = bl_allow_parts_7 } } text = bl_summary_parts_6 }
+    desc = { trigger = { has_global_flag = bl_custom_parts has_global_flag = bl_allow_parts_7 NOT = { has_global_flag = bl_allow_parts_8 } } text = bl_summary_parts_7 }
+    desc = { trigger = { has_global_flag = bl_custom_parts has_global_flag = bl_allow_parts_8 NOT = { has_global_flag = bl_allow_parts_9 } } text = bl_summary_parts_8 }
+    desc = { trigger = { has_global_flag = bl_custom_parts has_global_flag = bl_allow_parts_9 NOT = { has_global_flag = bl_allow_parts_10 } } text = bl_summary_parts_9 }
+    desc = { trigger = { has_global_flag = bl_custom_parts has_global_flag = bl_allow_parts_10 } text = bl_summary_parts_10 }
+    desc = { trigger = { has_global_flag = bl_custom_fleets NOT = { has_global_flag = bl_allow_fleets_2 } } text = bl_summary_fleets_1 }
+    desc = { trigger = { has_global_flag = bl_custom_fleets has_global_flag = bl_allow_fleets_2 NOT = { has_global_flag = bl_allow_fleets_3 } } text = bl_summary_fleets_2 }
+    desc = { trigger = { has_global_flag = bl_custom_fleets has_global_flag = bl_allow_fleets_3 NOT = { has_global_flag = bl_allow_fleets_4 } } text = bl_summary_fleets_3 }
+    desc = { trigger = { has_global_flag = bl_custom_fleets has_global_flag = bl_allow_fleets_4 NOT = { has_global_flag = bl_allow_fleets_5 } } text = bl_summary_fleets_4 }
+    desc = { trigger = { has_global_flag = bl_custom_fleets has_global_flag = bl_allow_fleets_5 NOT = { has_global_flag = bl_allow_fleets_6 } } text = bl_summary_fleets_5 }
+    desc = { trigger = { has_global_flag = bl_custom_fleets has_global_flag = bl_allow_fleets_6 NOT = { has_global_flag = bl_allow_fleets_7 } } text = bl_summary_fleets_6 }
+    desc = { trigger = { has_global_flag = bl_custom_fleets has_global_flag = bl_allow_fleets_7 NOT = { has_global_flag = bl_allow_fleets_8 } } text = bl_summary_fleets_7 }
+    desc = { trigger = { has_global_flag = bl_custom_fleets has_global_flag = bl_allow_fleets_8 NOT = { has_global_flag = bl_allow_fleets_9 } } text = bl_summary_fleets_8 }
+    desc = { trigger = { has_global_flag = bl_custom_fleets has_global_flag = bl_allow_fleets_9 NOT = { has_global_flag = bl_allow_fleets_10 } } text = bl_summary_fleets_9 }
+    desc = { trigger = { has_global_flag = bl_custom_fleets has_global_flag = bl_allow_fleets_10 } text = bl_summary_fleets_10 }
+    desc = { trigger = { has_global_flag = bl_custom_stations NOT = { has_global_flag = bl_allow_stations_2 } } text = bl_summary_stations_1 }
+    desc = { trigger = { has_global_flag = bl_custom_stations has_global_flag = bl_allow_stations_2 NOT = { has_global_flag = bl_allow_stations_3 } } text = bl_summary_stations_2 }
+    desc = { trigger = { has_global_flag = bl_custom_stations has_global_flag = bl_allow_stations_3 NOT = { has_global_flag = bl_allow_stations_4 } } text = bl_summary_stations_3 }
+    desc = { trigger = { has_global_flag = bl_custom_stations has_global_flag = bl_allow_stations_4 NOT = { has_global_flag = bl_allow_stations_5 } } text = bl_summary_stations_4 }
+    desc = { trigger = { has_global_flag = bl_custom_stations has_global_flag = bl_allow_stations_5 NOT = { has_global_flag = bl_allow_stations_6 } } text = bl_summary_stations_5 }
+    desc = { trigger = { has_global_flag = bl_custom_stations has_global_flag = bl_allow_stations_6 NOT = { has_global_flag = bl_allow_stations_7 } } text = bl_summary_stations_6 }
+    desc = { trigger = { has_global_flag = bl_custom_stations has_global_flag = bl_allow_stations_7 NOT = { has_global_flag = bl_allow_stations_8 } } text = bl_summary_stations_7 }
+    desc = { trigger = { has_global_flag = bl_custom_stations has_global_flag = bl_allow_stations_8 NOT = { has_global_flag = bl_allow_stations_9 } } text = bl_summary_stations_8 }
+    desc = { trigger = { has_global_flag = bl_custom_stations has_global_flag = bl_allow_stations_9 NOT = { has_global_flag = bl_allow_stations_10 } } text = bl_summary_stations_9 }
+    desc = { trigger = { has_global_flag = bl_custom_stations has_global_flag = bl_allow_stations_10 } text = bl_summary_stations_10 }
+    desc = { trigger = { has_global_flag = bl_custom_mega NOT = { has_global_flag = bl_allow_mega_2 } } text = bl_summary_mega_1 }
+    desc = { trigger = { has_global_flag = bl_custom_mega has_global_flag = bl_allow_mega_2 NOT = { has_global_flag = bl_allow_mega_3 } } text = bl_summary_mega_2 }
+    desc = { trigger = { has_global_flag = bl_custom_mega has_global_flag = bl_allow_mega_3 NOT = { has_global_flag = bl_allow_mega_4 } } text = bl_summary_mega_3 }
+    desc = { trigger = { has_global_flag = bl_custom_mega has_global_flag = bl_allow_mega_4 NOT = { has_global_flag = bl_allow_mega_5 } } text = bl_summary_mega_4 }
+    desc = { trigger = { has_global_flag = bl_custom_mega has_global_flag = bl_allow_mega_5 NOT = { has_global_flag = bl_allow_mega_6 } } text = bl_summary_mega_5 }
+    desc = { trigger = { has_global_flag = bl_custom_mega has_global_flag = bl_allow_mega_6 NOT = { has_global_flag = bl_allow_mega_7 } } text = bl_summary_mega_6 }
+    desc = { trigger = { has_global_flag = bl_custom_mega has_global_flag = bl_allow_mega_7 NOT = { has_global_flag = bl_allow_mega_8 } } text = bl_summary_mega_7 }
+    desc = { trigger = { has_global_flag = bl_custom_mega has_global_flag = bl_allow_mega_8 NOT = { has_global_flag = bl_allow_mega_9 } } text = bl_summary_mega_8 }
+    desc = { trigger = { has_global_flag = bl_custom_mega has_global_flag = bl_allow_mega_9 NOT = { has_global_flag = bl_allow_mega_10 } } text = bl_summary_mega_9 }
+    desc = { trigger = { has_global_flag = bl_custom_mega has_global_flag = bl_allow_mega_10 } text = bl_summary_mega_10 }
+    desc = { trigger = { has_global_flag = bl_slots_2 } text = bl_summary_slots_2 }
+    desc = { trigger = { has_global_flag = bl_slots_4 } text = bl_summary_slots_4 }
+    desc = { trigger = { NOR = { has_global_flag = bl_slots_2 has_global_flag = bl_slots_4 } } text = bl_summary_slots_6 }
+    desc = { trigger = { has_country_flag = bl_loaded_debug } text = bl_summary_monitor }
+    desc = { trigger = { has_global_flag = bl_ai_cap_1 } text = bl_ai_summary_1 }
+    desc = { trigger = { has_global_flag = bl_ai_cap_5 } text = bl_ai_summary_5 }
+    desc = { trigger = { NOR = { has_global_flag = bl_ai_cap_1 has_global_flag = bl_ai_cap_5 } } text = bl_ai_summary_10 }
+    is_triggered_only = yes
+
     option = { name = bl_back hidden_effect = { country_event = { id = bl_core.1 } } }
 }
 
@@ -1140,7 +1327,7 @@ country_event = {
         name = bl_short
         trigger = { has_country_flag = bl_admin }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin } remove_global_flag = bl_one_tier remove_global_flag = bl_ten_tiers remove_global_flag = bl_custom_buildings remove_global_flag = bl_allow_buildings_2 remove_global_flag = bl_allow_buildings_3 remove_global_flag = bl_allow_buildings_4 remove_global_flag = bl_allow_buildings_5 remove_global_flag = bl_allow_buildings_6 remove_global_flag = bl_allow_buildings_7 remove_global_flag = bl_allow_buildings_8 remove_global_flag = bl_allow_buildings_9 remove_global_flag = bl_allow_buildings_10 remove_global_flag = bl_custom_parts remove_global_flag = bl_allow_parts_2 remove_global_flag = bl_allow_parts_3 remove_global_flag = bl_allow_parts_4 remove_global_flag = bl_allow_parts_5 remove_global_flag = bl_allow_parts_6 remove_global_flag = bl_allow_parts_7 remove_global_flag = bl_allow_parts_8 remove_global_flag = bl_allow_parts_9 remove_global_flag = bl_allow_parts_10 remove_global_flag = bl_custom_fleets remove_global_flag = bl_allow_fleets_2 remove_global_flag = bl_allow_fleets_3 remove_global_flag = bl_allow_fleets_4 remove_global_flag = bl_allow_fleets_5 remove_global_flag = bl_allow_fleets_6 remove_global_flag = bl_allow_fleets_7 remove_global_flag = bl_allow_fleets_8 remove_global_flag = bl_allow_fleets_9 remove_global_flag = bl_allow_fleets_10 remove_global_flag = bl_custom_stations remove_global_flag = bl_allow_stations_2 remove_global_flag = bl_allow_stations_3 remove_global_flag = bl_allow_stations_4 remove_global_flag = bl_allow_stations_5 remove_global_flag = bl_allow_stations_6 remove_global_flag = bl_allow_stations_7 remove_global_flag = bl_allow_stations_8 remove_global_flag = bl_allow_stations_9 remove_global_flag = bl_allow_stations_10 remove_global_flag = bl_custom_mega remove_global_flag = bl_allow_mega_2 remove_global_flag = bl_allow_mega_3 remove_global_flag = bl_allow_mega_4 remove_global_flag = bl_allow_mega_5 remove_global_flag = bl_allow_mega_6 remove_global_flag = bl_allow_mega_7 remove_global_flag = bl_allow_mega_8 remove_global_flag = bl_allow_mega_9 remove_global_flag = bl_allow_mega_10 remove_global_flag = bl_slots_2 remove_global_flag = bl_slots_4 remove_global_flag = bl_humans_only remove_global_flag = bl_off_weapons remove_global_flag = bl_off_systems remove_global_flag = bl_off_buildings remove_global_flag = bl_off_districts remove_global_flag = bl_off_worlds remove_global_flag = bl_off_fleets remove_global_flag = bl_off_stations remove_global_flag = bl_off_mega remove_global_flag = bl_off_research remove_global_flag = bl_off_administration remove_global_flag = bl_small remove_global_flag = bl_discount set_global_flag = bl_one_tier set_global_flag = bl_small }
+            if = { limit = { has_country_flag = bl_admin } remove_global_flag = bl_one_tier remove_global_flag = bl_ten_tiers remove_global_flag = bl_custom_buildings remove_global_flag = bl_allow_buildings_2 remove_global_flag = bl_allow_buildings_3 remove_global_flag = bl_allow_buildings_4 remove_global_flag = bl_allow_buildings_5 remove_global_flag = bl_allow_buildings_6 remove_global_flag = bl_allow_buildings_7 remove_global_flag = bl_allow_buildings_8 remove_global_flag = bl_allow_buildings_9 remove_global_flag = bl_allow_buildings_10 remove_global_flag = bl_custom_parts remove_global_flag = bl_allow_parts_2 remove_global_flag = bl_allow_parts_3 remove_global_flag = bl_allow_parts_4 remove_global_flag = bl_allow_parts_5 remove_global_flag = bl_allow_parts_6 remove_global_flag = bl_allow_parts_7 remove_global_flag = bl_allow_parts_8 remove_global_flag = bl_allow_parts_9 remove_global_flag = bl_allow_parts_10 remove_global_flag = bl_custom_fleets remove_global_flag = bl_allow_fleets_2 remove_global_flag = bl_allow_fleets_3 remove_global_flag = bl_allow_fleets_4 remove_global_flag = bl_allow_fleets_5 remove_global_flag = bl_allow_fleets_6 remove_global_flag = bl_allow_fleets_7 remove_global_flag = bl_allow_fleets_8 remove_global_flag = bl_allow_fleets_9 remove_global_flag = bl_allow_fleets_10 remove_global_flag = bl_custom_stations remove_global_flag = bl_allow_stations_2 remove_global_flag = bl_allow_stations_3 remove_global_flag = bl_allow_stations_4 remove_global_flag = bl_allow_stations_5 remove_global_flag = bl_allow_stations_6 remove_global_flag = bl_allow_stations_7 remove_global_flag = bl_allow_stations_8 remove_global_flag = bl_allow_stations_9 remove_global_flag = bl_allow_stations_10 remove_global_flag = bl_custom_mega remove_global_flag = bl_allow_mega_2 remove_global_flag = bl_allow_mega_3 remove_global_flag = bl_allow_mega_4 remove_global_flag = bl_allow_mega_5 remove_global_flag = bl_allow_mega_6 remove_global_flag = bl_allow_mega_7 remove_global_flag = bl_allow_mega_8 remove_global_flag = bl_allow_mega_9 remove_global_flag = bl_allow_mega_10 remove_global_flag = bl_slots_2 remove_global_flag = bl_slots_4 remove_global_flag = bl_ai_cap_1 remove_global_flag = bl_ai_cap_5 remove_global_flag = bl_humans_only remove_global_flag = bl_off_weapons remove_global_flag = bl_off_systems remove_global_flag = bl_off_buildings remove_global_flag = bl_off_districts remove_global_flag = bl_off_worlds remove_global_flag = bl_off_fleets remove_global_flag = bl_off_stations remove_global_flag = bl_off_mega remove_global_flag = bl_off_research remove_global_flag = bl_off_administration remove_global_flag = bl_off_leaders remove_global_flag = bl_off_rings remove_global_flag = bl_off_traditions remove_global_flag = bl_off_sections remove_global_flag = bl_small remove_global_flag = bl_discount set_global_flag = bl_one_tier set_global_flag = bl_small }
             country_event = { id = bl_core.1 }
         }
     }
@@ -1148,7 +1335,7 @@ country_event = {
         name = bl_long
         trigger = { has_country_flag = bl_admin }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin } remove_global_flag = bl_one_tier remove_global_flag = bl_ten_tiers remove_global_flag = bl_custom_buildings remove_global_flag = bl_allow_buildings_2 remove_global_flag = bl_allow_buildings_3 remove_global_flag = bl_allow_buildings_4 remove_global_flag = bl_allow_buildings_5 remove_global_flag = bl_allow_buildings_6 remove_global_flag = bl_allow_buildings_7 remove_global_flag = bl_allow_buildings_8 remove_global_flag = bl_allow_buildings_9 remove_global_flag = bl_allow_buildings_10 remove_global_flag = bl_custom_parts remove_global_flag = bl_allow_parts_2 remove_global_flag = bl_allow_parts_3 remove_global_flag = bl_allow_parts_4 remove_global_flag = bl_allow_parts_5 remove_global_flag = bl_allow_parts_6 remove_global_flag = bl_allow_parts_7 remove_global_flag = bl_allow_parts_8 remove_global_flag = bl_allow_parts_9 remove_global_flag = bl_allow_parts_10 remove_global_flag = bl_custom_fleets remove_global_flag = bl_allow_fleets_2 remove_global_flag = bl_allow_fleets_3 remove_global_flag = bl_allow_fleets_4 remove_global_flag = bl_allow_fleets_5 remove_global_flag = bl_allow_fleets_6 remove_global_flag = bl_allow_fleets_7 remove_global_flag = bl_allow_fleets_8 remove_global_flag = bl_allow_fleets_9 remove_global_flag = bl_allow_fleets_10 remove_global_flag = bl_custom_stations remove_global_flag = bl_allow_stations_2 remove_global_flag = bl_allow_stations_3 remove_global_flag = bl_allow_stations_4 remove_global_flag = bl_allow_stations_5 remove_global_flag = bl_allow_stations_6 remove_global_flag = bl_allow_stations_7 remove_global_flag = bl_allow_stations_8 remove_global_flag = bl_allow_stations_9 remove_global_flag = bl_allow_stations_10 remove_global_flag = bl_custom_mega remove_global_flag = bl_allow_mega_2 remove_global_flag = bl_allow_mega_3 remove_global_flag = bl_allow_mega_4 remove_global_flag = bl_allow_mega_5 remove_global_flag = bl_allow_mega_6 remove_global_flag = bl_allow_mega_7 remove_global_flag = bl_allow_mega_8 remove_global_flag = bl_allow_mega_9 remove_global_flag = bl_allow_mega_10 remove_global_flag = bl_slots_2 remove_global_flag = bl_slots_4 remove_global_flag = bl_humans_only remove_global_flag = bl_off_weapons remove_global_flag = bl_off_systems remove_global_flag = bl_off_buildings remove_global_flag = bl_off_districts remove_global_flag = bl_off_worlds remove_global_flag = bl_off_fleets remove_global_flag = bl_off_stations remove_global_flag = bl_off_mega remove_global_flag = bl_off_research remove_global_flag = bl_off_administration remove_global_flag = bl_small remove_global_flag = bl_discount set_global_flag = bl_ten_tiers set_global_flag = bl_discount }
+            if = { limit = { has_country_flag = bl_admin } remove_global_flag = bl_one_tier remove_global_flag = bl_ten_tiers remove_global_flag = bl_custom_buildings remove_global_flag = bl_allow_buildings_2 remove_global_flag = bl_allow_buildings_3 remove_global_flag = bl_allow_buildings_4 remove_global_flag = bl_allow_buildings_5 remove_global_flag = bl_allow_buildings_6 remove_global_flag = bl_allow_buildings_7 remove_global_flag = bl_allow_buildings_8 remove_global_flag = bl_allow_buildings_9 remove_global_flag = bl_allow_buildings_10 remove_global_flag = bl_custom_parts remove_global_flag = bl_allow_parts_2 remove_global_flag = bl_allow_parts_3 remove_global_flag = bl_allow_parts_4 remove_global_flag = bl_allow_parts_5 remove_global_flag = bl_allow_parts_6 remove_global_flag = bl_allow_parts_7 remove_global_flag = bl_allow_parts_8 remove_global_flag = bl_allow_parts_9 remove_global_flag = bl_allow_parts_10 remove_global_flag = bl_custom_fleets remove_global_flag = bl_allow_fleets_2 remove_global_flag = bl_allow_fleets_3 remove_global_flag = bl_allow_fleets_4 remove_global_flag = bl_allow_fleets_5 remove_global_flag = bl_allow_fleets_6 remove_global_flag = bl_allow_fleets_7 remove_global_flag = bl_allow_fleets_8 remove_global_flag = bl_allow_fleets_9 remove_global_flag = bl_allow_fleets_10 remove_global_flag = bl_custom_stations remove_global_flag = bl_allow_stations_2 remove_global_flag = bl_allow_stations_3 remove_global_flag = bl_allow_stations_4 remove_global_flag = bl_allow_stations_5 remove_global_flag = bl_allow_stations_6 remove_global_flag = bl_allow_stations_7 remove_global_flag = bl_allow_stations_8 remove_global_flag = bl_allow_stations_9 remove_global_flag = bl_allow_stations_10 remove_global_flag = bl_custom_mega remove_global_flag = bl_allow_mega_2 remove_global_flag = bl_allow_mega_3 remove_global_flag = bl_allow_mega_4 remove_global_flag = bl_allow_mega_5 remove_global_flag = bl_allow_mega_6 remove_global_flag = bl_allow_mega_7 remove_global_flag = bl_allow_mega_8 remove_global_flag = bl_allow_mega_9 remove_global_flag = bl_allow_mega_10 remove_global_flag = bl_slots_2 remove_global_flag = bl_slots_4 remove_global_flag = bl_ai_cap_1 remove_global_flag = bl_ai_cap_5 remove_global_flag = bl_humans_only remove_global_flag = bl_off_weapons remove_global_flag = bl_off_systems remove_global_flag = bl_off_buildings remove_global_flag = bl_off_districts remove_global_flag = bl_off_worlds remove_global_flag = bl_off_fleets remove_global_flag = bl_off_stations remove_global_flag = bl_off_mega remove_global_flag = bl_off_research remove_global_flag = bl_off_administration remove_global_flag = bl_off_leaders remove_global_flag = bl_off_rings remove_global_flag = bl_off_traditions remove_global_flag = bl_off_sections remove_global_flag = bl_small remove_global_flag = bl_discount set_global_flag = bl_ten_tiers set_global_flag = bl_discount }
             country_event = { id = bl_core.1 }
         }
     }
@@ -1156,7 +1343,7 @@ country_event = {
         name = bl_reset
         trigger = { has_country_flag = bl_admin }
         hidden_effect = {
-            if = { limit = { has_country_flag = bl_admin } remove_global_flag = bl_one_tier remove_global_flag = bl_ten_tiers remove_global_flag = bl_custom_buildings remove_global_flag = bl_allow_buildings_2 remove_global_flag = bl_allow_buildings_3 remove_global_flag = bl_allow_buildings_4 remove_global_flag = bl_allow_buildings_5 remove_global_flag = bl_allow_buildings_6 remove_global_flag = bl_allow_buildings_7 remove_global_flag = bl_allow_buildings_8 remove_global_flag = bl_allow_buildings_9 remove_global_flag = bl_allow_buildings_10 remove_global_flag = bl_custom_parts remove_global_flag = bl_allow_parts_2 remove_global_flag = bl_allow_parts_3 remove_global_flag = bl_allow_parts_4 remove_global_flag = bl_allow_parts_5 remove_global_flag = bl_allow_parts_6 remove_global_flag = bl_allow_parts_7 remove_global_flag = bl_allow_parts_8 remove_global_flag = bl_allow_parts_9 remove_global_flag = bl_allow_parts_10 remove_global_flag = bl_custom_fleets remove_global_flag = bl_allow_fleets_2 remove_global_flag = bl_allow_fleets_3 remove_global_flag = bl_allow_fleets_4 remove_global_flag = bl_allow_fleets_5 remove_global_flag = bl_allow_fleets_6 remove_global_flag = bl_allow_fleets_7 remove_global_flag = bl_allow_fleets_8 remove_global_flag = bl_allow_fleets_9 remove_global_flag = bl_allow_fleets_10 remove_global_flag = bl_custom_stations remove_global_flag = bl_allow_stations_2 remove_global_flag = bl_allow_stations_3 remove_global_flag = bl_allow_stations_4 remove_global_flag = bl_allow_stations_5 remove_global_flag = bl_allow_stations_6 remove_global_flag = bl_allow_stations_7 remove_global_flag = bl_allow_stations_8 remove_global_flag = bl_allow_stations_9 remove_global_flag = bl_allow_stations_10 remove_global_flag = bl_custom_mega remove_global_flag = bl_allow_mega_2 remove_global_flag = bl_allow_mega_3 remove_global_flag = bl_allow_mega_4 remove_global_flag = bl_allow_mega_5 remove_global_flag = bl_allow_mega_6 remove_global_flag = bl_allow_mega_7 remove_global_flag = bl_allow_mega_8 remove_global_flag = bl_allow_mega_9 remove_global_flag = bl_allow_mega_10 remove_global_flag = bl_slots_2 remove_global_flag = bl_slots_4 remove_global_flag = bl_humans_only remove_global_flag = bl_off_weapons remove_global_flag = bl_off_systems remove_global_flag = bl_off_buildings remove_global_flag = bl_off_districts remove_global_flag = bl_off_worlds remove_global_flag = bl_off_fleets remove_global_flag = bl_off_stations remove_global_flag = bl_off_mega remove_global_flag = bl_off_research remove_global_flag = bl_off_administration remove_global_flag = bl_small remove_global_flag = bl_discount }
+            if = { limit = { has_country_flag = bl_admin } remove_global_flag = bl_one_tier remove_global_flag = bl_ten_tiers remove_global_flag = bl_custom_buildings remove_global_flag = bl_allow_buildings_2 remove_global_flag = bl_allow_buildings_3 remove_global_flag = bl_allow_buildings_4 remove_global_flag = bl_allow_buildings_5 remove_global_flag = bl_allow_buildings_6 remove_global_flag = bl_allow_buildings_7 remove_global_flag = bl_allow_buildings_8 remove_global_flag = bl_allow_buildings_9 remove_global_flag = bl_allow_buildings_10 remove_global_flag = bl_custom_parts remove_global_flag = bl_allow_parts_2 remove_global_flag = bl_allow_parts_3 remove_global_flag = bl_allow_parts_4 remove_global_flag = bl_allow_parts_5 remove_global_flag = bl_allow_parts_6 remove_global_flag = bl_allow_parts_7 remove_global_flag = bl_allow_parts_8 remove_global_flag = bl_allow_parts_9 remove_global_flag = bl_allow_parts_10 remove_global_flag = bl_custom_fleets remove_global_flag = bl_allow_fleets_2 remove_global_flag = bl_allow_fleets_3 remove_global_flag = bl_allow_fleets_4 remove_global_flag = bl_allow_fleets_5 remove_global_flag = bl_allow_fleets_6 remove_global_flag = bl_allow_fleets_7 remove_global_flag = bl_allow_fleets_8 remove_global_flag = bl_allow_fleets_9 remove_global_flag = bl_allow_fleets_10 remove_global_flag = bl_custom_stations remove_global_flag = bl_allow_stations_2 remove_global_flag = bl_allow_stations_3 remove_global_flag = bl_allow_stations_4 remove_global_flag = bl_allow_stations_5 remove_global_flag = bl_allow_stations_6 remove_global_flag = bl_allow_stations_7 remove_global_flag = bl_allow_stations_8 remove_global_flag = bl_allow_stations_9 remove_global_flag = bl_allow_stations_10 remove_global_flag = bl_custom_mega remove_global_flag = bl_allow_mega_2 remove_global_flag = bl_allow_mega_3 remove_global_flag = bl_allow_mega_4 remove_global_flag = bl_allow_mega_5 remove_global_flag = bl_allow_mega_6 remove_global_flag = bl_allow_mega_7 remove_global_flag = bl_allow_mega_8 remove_global_flag = bl_allow_mega_9 remove_global_flag = bl_allow_mega_10 remove_global_flag = bl_slots_2 remove_global_flag = bl_slots_4 remove_global_flag = bl_ai_cap_1 remove_global_flag = bl_ai_cap_5 remove_global_flag = bl_humans_only remove_global_flag = bl_off_weapons remove_global_flag = bl_off_systems remove_global_flag = bl_off_buildings remove_global_flag = bl_off_districts remove_global_flag = bl_off_worlds remove_global_flag = bl_off_fleets remove_global_flag = bl_off_stations remove_global_flag = bl_off_mega remove_global_flag = bl_off_research remove_global_flag = bl_off_administration remove_global_flag = bl_off_leaders remove_global_flag = bl_off_rings remove_global_flag = bl_off_traditions remove_global_flag = bl_off_sections remove_global_flag = bl_small remove_global_flag = bl_discount }
             country_event = { id = bl_core.1 }
         }
     }

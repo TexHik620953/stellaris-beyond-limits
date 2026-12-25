@@ -35,7 +35,7 @@ def check():
         if w!=h or not w:
             raise ValueError(f"{mod}: expected square thumbnail")
         allowed = {"common":{".txt"}, "events":{".txt"}, "gfx":{".dds"},
-                   "interface":{".gfx"}, "localisation":{".yml"}}
+                   "interface":{".gfx",".gui"}, "localisation":{".yml"}}
         for path in mod.rglob("*"):
             rel = path.relative_to(mod)
             if path.is_symlink() or any(part.startswith(".") for part in rel.parts):

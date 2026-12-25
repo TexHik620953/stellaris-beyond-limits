@@ -1,12 +1,12 @@
 ## core | Настройки партии
 Указ «Beyond Limits» открывает общее меню партии. Первый игрок, нажавший «Принять управление», меняет настройки для всей галактики. Права можно освободить и передать другому игроку.
 Общий предел исследований — 1, 5 или 10 дополнительных ступеней. Для зданий, оружия вместе с системами, флота, баз и мегасооружений можно независимо выбрать 1–10 или вернуться к общему пределу.
-Отдельно настраиваются исследования ИИ, доступ к десяти модулям, предел размера планет 50/80, цена их расширения 50/100% и дополнительные районы +2/+4/+6.
+Сводка показывает параметры партии. Меню запрашивает список загруженных модулей при открытии. Предел ИИ 1/5/10 дополнительно ограничивает пять групп исследований. Размер планет 50/80, цена расширения 50/100%, районы +2/+4/+6.
 Короткий профиль: 1 ступень и размер 50. Длинный: 10 ступеней, размер 80 и полцены. Сброс: 5 ступеней и размер 80. Профили сбрасывают индивидуальные пределы, включают модули и ИИ. Изученные технологии сохраняются.
 EN
 Open Edicts → Beyond Limits → Claim control. One player manages galaxy-wide settings and can release control to another player.
 Choose a shared cap of 1, 5 or 10 extra tiers. Buildings, weapons and ship systems together, fleets, starbases and megastructure research each support separate limits from 1 to 10.
-Toggle ten modules and AI research. Set planet size limits (50/80), planet expansion prices (50/100%) and district bonuses (+2/+4/+6).
+Review the campaign summary and toggle loaded modules. The AI ceiling (1/5/10) further limits five research groups. Set size (50/80), expansion price (50/100%) and districts (+2/+4/+6).
 Short: one tier, size 50. Long: ten tiers, size 80 and half price. Defaults: five tiers, size 80. Presets clear overrides and enable modules and AI. Existing unlocks remain. Install gameplay modules separately.
 
 ## weapons | Вооружение
@@ -32,19 +32,27 @@ All computers are tier IV. The bottom row shows line, picket, swarm, artillery, 
 Research sapient, autonomous or precognitive computers first. Dark matter equipment requires the corresponding technologies and resource.
 
 ## buildings | Здания
-60 улучшений в шести ветках. Улучшайте существующие здания через меню планеты. Доступ зависит от зоны и технологий. Империи дикой природы исключены.
+410 улучшений в 41 ветке. Улучшайте существующие здания через меню планеты. Доступ зависит от зоны и технологий. Империи дикой природы исключены.
+Фабрики, управление, храмы, оборона, синтез ресурсов, сборка, медицина и памятники. Основные рабочие места или производство растут на 20% исходного значения за ступень, у 12 новых веток угасших — на 25%. Щит снижает урон от бомбардировки на 53–80%.
+Космогенез: межпространственный изготовитель на X даёт по 87,5 кристаллов, газов и пылинок и по 17,5 зро, тёмной материи, живого металла и нанитов.
+Коммерческие зоны → торговая аркология (+100 мест торговцев за ступень). Центр галактической торговли → межзвёздный торговый узел → галактическая биржа (+300 мест и +0,1 торговли от торговцев за ступень).
+Энергоядро → квантовая энергосеть, центры обработки пищи → комплекс биосинтеза, центры очистки полезных ископаемых → молекулярный очиститель. Каждая ступень добавляет 20% исходного бонуса здания. На X он утраивается.
 Лаборатория III → квантовый кампус: 260 мест в каждой научной специальности на I, далее +80. Сплаволитейные нанопредприятия → плазменный завод: 750 мест на I, далее +150.
 Склад → модульный склад: от +18 000 до +90 000 к запасам. Машины с навязчивой директивой сохраняют +5 000 к запасу товаров массового спроса.
 Три ветки угасших империй: узел квантовых инноваций даёт 30–120 исследований каждого вида, звёздная гиперкузница — 40–175 сплавов, подпространственное хранилище — от +200 000 до +1 100 000 к запасам и +1 500–6 000 к малым артефактам.
 На одной планете узел с кампусом даёт +5% исследований от работ, гиперкузница с плазменным заводом — +5% сплавов от работ. Каждый бонус действует один раз.
-Мод меняет пути улучшения шести исходных зданий. Возможны конфликты с модами, переопределяющими эти же здания.
+Мод меняет пути улучшения 41 здания и условие замены политиков торговцами. Возможны конфликты с модами на те же определения.
 EN
-60 upgrades across six lines. Upgrade existing buildings from the planet screen. Zone and technology requirements apply. Wilderness empires are excluded.
+410 upgrades across 41 lines. Upgrade existing buildings from the planet screen. Zone and technology requirements apply. Wilderness empires are excluded.
+Factories, administration, temples, defense, refineries, assembly, clinics and monuments. Main jobs or production gain 20% of base per tier, or 25% for the 12 new Fallen Empire lines. Planetary shields reduce bombardment damage by 53–80%.
+At X the Dimensional Fabricator produces 87.5 each of crystals, gases and motes, plus 17.5 each of zro, dark matter, living metal and nanites.
+Commercial Zones → Commercial Arcology (+100 trader jobs per tier). Fallen empire market II → Galactic Exchange (+300 jobs and +0.1 trade from traders per tier).
+Energy Nexus → Quantum Grid, Food Processing Center → Biosynthesis Complex, Mineral Purification Hub → Molecular Refinery. Each tier adds 20% of the original building bonus, reaching triple at X.
 Research lab III → Quantum Campus: 260 jobs per discipline, then +80 per tier. Alloy Nano-Plants → Plasma Foundry: 750 jobs, then +150 per tier.
 Resource Silo → Modular Silo: +18,000 to +90,000 storage. Obsessional Directive machines retain +5,000 consumer goods storage.
 Fallen empire lines: Quantum Innovation Nexus produces 30–120 research in each field, Stellar Hyperforge produces 40–175 alloys and Subspace Vault adds 200,000–1,100,000 storage plus 1,500–6,000 minor artifact capacity.
 Pair the nexus with a campus for +5% research from jobs or the hyperforge with a plasma foundry for +5% alloys from jobs. Each bonus applies once per planet.
-Overrides the upgrade paths of six vanilla buildings. Other mods editing those definitions may conflict.
+Overrides 41 building upgrade paths and the merchant conversion trigger. Other mods editing those definitions may conflict.
 
 ## districts | Планировка районов
 После галактической администрации доступны три исследования планировки. Каждое открывает решение для обычной колонии: +2 места для районов, до +6 суммарно.
@@ -113,3 +121,31 @@ Three separate research lines reduce empire size contributions from colonies, po
 EN
 Optional diagnostic module outside the main collection. It writes a dated BL_MONTH marker to game.log every in-game month.
 The separate monitor.py tool in the repository measures elapsed time between markers and records CSV samples. It is not bundled with the Steam subscription. Disable the module when you finish measuring.
+
+## leaders | Лидеры
+Максимальный уровень 20. Дополнительный выбор черт на 12, 14, 16, 18 и 20 уровнях. После индивидуальной подготовки доступны три специализации для командиров, чиновников и учёных и отрицательная черта «Негибкие методы» (−10% опыта).
+Две повторяемые технологии до десяти раз дают +5 лет жизни или по одному месту для учёного, чиновника и командира. Лимит уровня действует при загрузке модуля независимо от запрета новых исследований.
+EN
+Level cap 20. Extra trait choices at 12, 14, 16, 18 and 20. Individual Training unlocks three class-specific traits and the negative trait Rigid Methods (−10% experience).
+Two technologies repeat up to ten times: +5 lifespan or +1 capacity each for scientists, officials and commanders. Disabling research leaves the level cap intact.
+
+## rings | Орбитальная инфраструктура
+Для колец III уровня после исследования цитаделей. Требуется Overlord. Пять зданий занимают штатные места на кольце. Стоимость каждого — 1500 сплавов и 100 кристаллов; содержание — 10 энергии и 1 кристалл.
+Жилой пояс: +3 района. Док: +2 верфи и +25% скорости при наличии модуля верфи. Институт или фабрики: +15% исследований либо сплавов и товаров массового спроса от рабочих мест. Бастион: +12 платформ и +50% корпуса и брони.
+EN
+Requires Overlord, Citadels and tier III rings. Five buildings use normal ring slots. Each costs 1500 alloys and 100 crystals, with upkeep of 10 energy and 1 crystal.
+Housing: +3 districts. Drydock: +2 yards and +25% build speed with a shipyard module. Institute or factories: +15% research or alloys and consumer goods from jobs. Bastion: +12 platforms, +50% hull and armor.
+
+## traditions | Традиции
+До 11 деревьев и 13 бонусов стремления. Завершайте традиции и исследуйте «Синтез культур» после теории вознесения. Лимиты задаются при запуске игры.
+Мод изменяет topbar_traditions_view.gui. Если используете UI Overhaul Dynamic, разместите его после BL: Traditions для загрузки его интерфейса. Для испытаний начните новую партию.
+EN
+Up to 11 trees and 13 ascension perks. Complete trees and research Cultural Synthesis after Ascension Theory. Limits apply at startup.
+Overrides topbar_traditions_view.gui. Load UI Overhaul Dynamic after BL: Traditions to use its interface. Test in a fresh campaign.
+
+## sections | Секции кораблей
+Пять вариантов: кормовые секции крейсера и линкора, центральные секции «Загадки», «Энигмы» и «Парадокса». Последние три требуют технологий Космогенеза.
+После отдельного исследования выберите секцию в конструкторе. Дополнительная вспомогательная ячейка за +25% сплавов к цене секции. Оружие, модель и точки крепления сохранены.
+EN
+Five variants: cruiser and battleship sterns plus Riddle, Enigma and Paradox cores. The last three require Cosmogenesis hull technologies.
+Research each variant and choose it in the ship designer. One extra auxiliary slot for 25% more section alloys. Original weapons, models and hardpoints retained.

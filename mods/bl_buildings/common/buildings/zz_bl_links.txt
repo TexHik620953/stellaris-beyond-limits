@@ -1,3 +1,272 @@
+building_machine_assembly_complex = {
+	base_buildtime = @b3_time
+	can_build = no
+
+	category = pop_assembly
+
+	building_sets = {
+		government
+		urban
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			OR = {
+				is_machine_empire = yes
+				is_individual_machine = yes
+				is_hive_empire_with_machines = yes
+			}
+		}
+		NOT = {
+			has_modifier = resort_colony
+		}
+	}
+
+	convert_to = {
+		building_robot_assembly_complex
+	}
+
+	destroy_trigger = {
+		exists = owner
+		OR = {
+			owner = {
+				is_robot_empire = no
+				is_hive_empire_with_machines = no
+			}
+			AND = {
+				owner = { is_ai = yes }
+				free_district_slots = 0
+				free_building_slots = 0
+				free_housing <= 0
+				free_jobs <= 0
+			}
+		}
+	}
+
+	inline_script = {
+		script = jobs/roboticist_add
+		AMOUNT = @building_static_jobs
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				OR = {
+					is_machine_empire = yes
+					is_individual_machine = yes
+				}
+			}
+			any_owned_pop_group = {
+				has_auto_modding_trait = yes
+			}
+		}
+		modifier = {
+			auto_mod_monthly_add = 400
+		}
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = rare_crystals
+			COST = @b3_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			rare_crystals = @b3_rare_cost
+		}
+		upkeep = {
+			energy = @b3_upkeep
+			rare_crystals = @b3_rare_upkeep
+		}
+	}
+
+	prerequisites = {
+		tech_mega_assembly
+	}
+    upgrades = { building_bl_machine_assembly_complex_1 }
+}
+
+building_robot_assembly_complex = {
+	icon = building_machine_assembly_complex
+	base_buildtime = @b3_time
+	can_build = no
+
+	category = pop_assembly
+
+	building_sets = {
+		government
+		urban
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			is_regular_empire = yes
+			is_individual_machine = no
+			NOT = { has_policy_flag = robots_outlawed }
+			OR = {
+				is_ai = no
+				NOT = { has_ascension_perk = ap_engineered_evolution }
+				is_materialist = yes
+			}
+		}
+	}
+
+	convert_to = {
+		building_machine_assembly_complex
+	}
+
+	destroy_trigger = {
+		exists = owner
+		OR = {
+			owner = {
+				OR = {
+					is_regular_empire = no
+					has_policy_flag = robots_outlawed
+				}
+			}
+			AND = {
+				owner = { is_ai = yes }
+				free_district_slots = 0
+				free_building_slots = 0
+				free_housing <= 0
+				free_jobs <= 0
+			}
+			owner = {
+				is_ai = yes
+				has_ascension_perk = ap_engineered_evolution
+				is_materialist = no
+			}
+		}
+	}
+
+	inline_script = {
+		script = jobs/roboticist_add
+		AMOUNT = @building_static_jobs
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				OR = {
+					has_origin = origin_mechanists
+					is_individual_machine = yes
+					has_country_flag = synthetic_empire
+				}
+			}
+			any_owned_pop_group = {
+				has_auto_modding_trait = yes
+			}
+		}
+		modifier = {
+			auto_mod_monthly_add = 400
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_country_flag = synth_unscheduled_updates
+			}
+		}
+		modifier = {
+			planet_pop_assembly_mult = 0.1
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_country_flag = synth_safe_updates
+			}
+		}
+		modifier = {
+			planet_pop_assembly_mult = -0.1
+			planet_stability_add = 2
+		}
+	}
+
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_country_flag = synth_focus_rulers
+			}
+		}
+		modifier = {
+			planet_jobs_ruler_produces_mult = 0.15
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_country_flag = synth_focus_specialists
+			}
+		}
+		modifier = {
+			planet_jobs_specialist_produces_mult = 0.05
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_country_flag = synth_focus_workers
+			}
+		}
+		modifier = {
+			planet_jobs_worker_produces_mult = 0.10
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_country_flag = synth_focus_upkeep
+			}
+		}
+		modifier = {
+			planet_jobs_upkeep_mult = -0.05
+		}
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = rare_crystals
+			COST = @b3_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			rare_crystals = @b3_rare_cost
+		}
+		upkeep = {
+			energy = @b3_upkeep
+			rare_crystals = @b3_rare_upkeep
+		}
+	}
+
+	prerequisites = {
+		tech_robot_assembly_complex
+	}
+    upgrades = { building_bl_robot_assembly_complex_1 }
+}
+
 building_resource_silo = {
 	base_buildtime = 180
 	category = resource
@@ -16,7 +285,7 @@ building_resource_silo = {
 			has_modifier = slave_colony
 		}
 		exists = owner
-		owner = { is_wilderness_empire = no } 
+		owner = { is_wilderness_empire = no }
 	}
 
 	allow = {
@@ -110,6 +379,404 @@ building_resource_silo = {
     upgrades = { building_bl_silo_1 }
 }
 
+building_energy_nexus = {
+	base_buildtime = @b2_time
+	can_build = no
+	category = resource
+
+	building_sets = {
+		generator
+	}
+
+	potential = {
+		NOT = { has_modifier = resort_colony }
+		exists = owner
+		owner = { is_wilderness_empire = no }
+		OR = {
+			owner = { is_ai = no }
+			has_any_generator_district_or_building = yes
+		}
+	}
+	destroy_trigger = {
+		OR = {
+			has_modifier = resort_colony
+			AND = {
+				exists = owner
+				owner = { is_ai = yes }
+				has_any_generator_district_or_building = no
+			}
+			AND = {
+				exists = owner
+				owner = { is_wilderness_empire = yes }
+			}
+		}
+	}
+	allow = {
+		has_upgraded_capital = yes
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher_with_additional_trigger
+			TRIGGER = "has_ringworld_output_boost = no"
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = rare_crystals
+			COST = @b2_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			trigger = {
+				has_ringworld_output_boost = no
+			}
+			rare_crystals = @b2_rare_cost
+		}
+		inline_script = {
+			script = buildings/nomadic_cost_switcher_with_additional_trigger
+			TRIGGER = "has_ringworld_output_boost = yes"
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = rare_crystals
+			COST = 900
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			trigger = {
+				has_ringworld_output_boost = yes
+			}
+			rare_crystals = 200
+		}
+		upkeep = {
+			trigger = {
+				has_ringworld_output_boost = no
+			}
+			energy = 2
+			rare_crystals = @b2_rare_upkeep
+		}
+		upkeep = {
+			trigger = {
+				has_ringworld_output_boost = yes
+			}
+			energy = 5
+			rare_crystals = 3
+		}
+	}
+
+	planet_modifier = {
+		planet_technician_energy_produces_add = 1.0
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			has_ringworld_output_boost = yes
+		}
+		modifier = {
+			planet_technician_energy_produces_add = 0.5
+		}
+	}
+
+	prerequisites = {
+		tech_power_hub_2
+	}
+
+	ai_resource_production = {
+		energy = 15
+
+		trigger = {
+			has_any_generator_zone = yes
+		}
+	}
+
+	show_tech_unlock_if = {
+		is_wilderness_empire = no
+	}
+    upgrades = { building_bl_grid_1 }
+}
+
+building_food_processing_center = {
+	base_buildtime = @b2_time
+	can_build = no
+	category = resource
+
+	building_sets = {
+		farming
+	}
+
+	potential = {
+		owner = { is_wilderness_empire = no }
+	}
+	allow = {
+		exists = owner
+		has_upgraded_capital = yes
+	}
+
+	destroy_trigger = {
+		exists = owner
+		OR = {
+			owner = {
+				OR = {
+					AND = {
+						is_ai = yes
+						country_uses_food = no
+					}
+					is_wilderness_empire = yes
+				}
+			}
+			AND = {
+				owner = { is_ai = yes }
+				has_any_farming_district_or_building = no
+			}
+			is_planet_class = pc_machine
+			has_modifier = resort_colony
+		}
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher_with_additional_trigger
+			TRIGGER = "has_ringworld_output_boost = no"
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = exotic_gases
+			COST = @b2_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			trigger = {
+				has_ringworld_output_boost = no
+			}
+			exotic_gases = @b2_rare_cost
+		}
+		inline_script = {
+			script = buildings/nomadic_cost_switcher_with_additional_trigger
+			TRIGGER = "has_ringworld_output_boost = yes"
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = exotic_gases
+			COST = 900
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			trigger = {
+				has_ringworld_output_boost = yes
+			}
+			exotic_gases = 200
+		}
+		upkeep = {
+			trigger = {
+				has_ringworld_output_boost = no
+			}
+			energy = 2
+			exotic_gases = @b2_rare_upkeep
+		}
+		upkeep = {
+			trigger = {
+				has_ringworld_output_boost = yes
+			}
+			energy = 5
+			exotic_gases = 3
+		}
+	}
+
+	planet_modifier = {
+		planet_farmers_food_produces_add = 1.0
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			has_ringworld_output_boost = yes
+		}
+		modifier = {
+			planet_farmers_food_produces_add = 0.5
+		}
+	}
+
+	prerequisites = {
+		"tech_food_processing_2"
+	}
+
+	ai_resource_production = {
+		food = 15
+
+		trigger = {
+			has_any_agriculture_zone = yes
+		}
+	}
+
+	show_tech_unlock_if = {
+		is_wilderness_empire = no
+	}
+    upgrades = { building_bl_food_1 }
+}
+
+building_mineral_purification_hub = {
+	desc = {
+		trigger = { NOT = { is_planet_class = pc_shattered_ring_habitable } }
+		text = building_mineral_purification_hub_desc
+	}
+
+	desc = {
+		trigger = { is_planet_class = pc_shattered_ring_habitable }
+		text = building_scrap_processing_hub_desc
+	}
+
+	base_buildtime = @b2_time
+	can_build = no
+	category = resource
+
+	building_sets = {
+		mining
+		harvest
+	}
+
+	potential = {
+		exists = owner
+		owner = { is_wilderness_empire = no }
+		OR = {
+			owner = { is_ai = no }
+			has_any_mining_district_or_building = yes
+			owner = { is_nomadic = yes }
+		}
+	}
+	allow = {
+		has_upgraded_capital = yes
+		NOT = { has_modifier = resort_colony }
+	}
+	destroy_trigger = {
+		OR = {
+			has_modifier = resort_colony
+			AND = {
+				exists = owner
+				owner = { is_ai = yes }
+				has_any_mining_district_or_building = no
+			}
+		}
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher_with_additional_trigger
+			TRIGGER = "has_ringworld_output_boost = no"
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = @b2_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			trigger = {
+				has_ringworld_output_boost = no
+			}
+			volatile_motes = @b2_rare_cost
+		}
+		inline_script = {
+			script = buildings/nomadic_cost_switcher_with_additional_trigger
+			TRIGGER = "has_ringworld_output_boost = yes"
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = 900
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			trigger = {
+				has_ringworld_output_boost = yes
+			}
+			volatile_motes = 200
+		}
+		upkeep = {
+			trigger = {
+				has_ringworld_output_boost = no
+			}
+			energy = 2
+			volatile_motes = @b2_rare_upkeep
+		}
+		upkeep = {
+			trigger = {
+				has_ringworld_output_boost = yes
+			}
+			energy = 5
+			volatile_motes = 3
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = { is_nomadic = no }
+			NOT = { is_planet_class = pc_shattered_ring_habitable }
+		}
+		modifier = {
+			planet_miners_minerals_produces_add = 1.0
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = { is_nomadic = no }
+			is_planet_class = pc_shattered_ring_habitable
+		}
+		modifier = {
+			planet_miners_minerals_produces_add = 0.5
+			planet_miners_alloys_produces_add = 0.2
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = { is_nomadic = no }
+			has_ringworld_output_boost = yes
+		}
+		modifier = {
+			planet_miners_minerals_produces_add = 0.5
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_nomadic = yes
+				is_gestalt = no
+			}
+		}
+		job_ark_harvester_add = @building_static_jobs_high
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_nomadic = yes
+				is_gestalt = yes
+			}
+		}
+		job_ark_harvester_gestalt_add = @building_static_jobs_high
+	}
+
+	prerequisites = {
+		tech_mineral_purification_2
+	}
+
+	ai_resource_production = {
+		minerals = 15
+
+		trigger = {
+			has_any_mining_zone = yes
+		}
+	}
+
+	ai_resource_production = {
+		minerals = 7.5
+		energy = 15
+
+		trigger = {
+			has_zone = {
+				zone = zone_betharian
+			}
+		}
+	}
+
+	show_tech_unlock_if = {
+		is_wilderness_empire = no
+	}
+    upgrades = { building_bl_mining_1 }
+}
+
 building_foundry_3 = {
 	base_buildtime = @b3_time
 	category = manufacturing
@@ -121,7 +788,7 @@ building_foundry_3 = {
 
 	potential = {
 		exists = owner
-		owner = { is_wilderness_empire = no } 
+		owner = { is_wilderness_empire = no }
 		is_special_colony_type = no
 	}
 	allow = {
@@ -164,6 +831,351 @@ building_foundry_3 = {
     upgrades = { building_bl_forge_1 }
 }
 
+building_archaeo_refinery = {
+	base_buildtime = @b3_time
+	planet_limit = 1
+
+	category = manufacturing
+
+	building_sets = {
+		industrial
+		factory
+		foundry
+	}
+
+	potential = {
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+		owner = { has_technology = tech_archaeo_refinery }
+	}
+
+	planet_modifier = {
+		planet_jobs_exotic_gases_produces_mult = 0.1
+		planet_jobs_rare_crystals_produces_mult = 0.1
+		planet_jobs_volatile_motes_produces_mult = 0.1
+		industrial_jobs_exotic_gases_produces_add = 0.1
+		industrial_jobs_rare_crystals_produces_add = 0.1
+		industrial_jobs_volatile_motes_produces_add = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner = {
+				has_ascension_perk = ap_archaeoengineers
+			}
+		}
+		planet_jobs_exotic_gases_produces_mult = 0.05
+		planet_jobs_rare_crystals_produces_mult = 0.05
+		planet_jobs_volatile_motes_produces_mult = 0.05
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			industrial_jobs_are_catalytic_trigger = no
+		}
+		planet_metallurgists_minerals_upkeep_add = 1
+		planet_artisans_minerals_upkeep_add = 1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			industrial_jobs_are_catalytic_trigger = yes
+		}
+		planet_metallurgists_food_upkeep_add = 1.5
+		planet_artisans_food_upkeep_add = 1.5
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = @b2_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			minor_artifacts = @b4_rare_cost
+		}
+		upkeep = {
+			energy = @b2_upkeep
+		}
+	}
+
+	prerequisites = {
+		"tech_archaeo_refinery"
+	}
+    upgrades = { building_bl_archaeo_refinery_1 }
+}
+
+building_chemical_plant = {
+	base_buildtime = @b2_time
+	planet_limit = 1
+
+	exempt_from_ai_planet_specialization = no
+	category = manufacturing
+
+	building_sets = {
+		industrial
+		factory
+		foundry
+	}
+
+	potential = {
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+		exists = owner
+		owner = { is_wilderness_empire = no }
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = @b2_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		upkeep = {
+			energy = 3
+		}
+	}
+
+	planet_modifier = {
+		industrial_jobs_volatile_motes_produces_add = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			industrial_jobs_are_catalytic_trigger = no
+		}
+		planet_metallurgists_minerals_upkeep_add = 0.5
+		planet_artisans_minerals_upkeep_add = 0.5
+	}
+
+
+	triggered_planet_modifier = {
+		potential = {
+			industrial_jobs_are_catalytic_trigger = yes
+		}
+		planet_metallurgists_food_upkeep_add = 0.5
+		planet_artisans_food_upkeep_add = 0.5
+	}
+
+	prerequisites = {
+		"tech_volatile_motes"
+	}
+	show_tech_unlock_if = {
+		is_wilderness_empire = no
+	}
+    upgrades = { building_bl_chemical_plant_1 }
+}
+
+building_crystal_plant = {
+	base_buildtime = @b2_time
+	planet_limit = 1
+
+	exempt_from_ai_planet_specialization = no
+	category = manufacturing
+
+	building_sets = {
+		industrial
+		factory
+		foundry
+	}
+
+	potential = {
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+		exists = owner
+		owner = { is_wilderness_empire = no }
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = @b2_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		upkeep = {
+			energy = 3
+		}
+	}
+
+	planet_modifier = {
+		industrial_jobs_rare_crystals_produces_add = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			industrial_jobs_are_catalytic_trigger = no
+		}
+		planet_metallurgists_minerals_upkeep_add = 0.5
+		planet_artisans_minerals_upkeep_add = 0.5
+	}
+
+
+	triggered_planet_modifier = {
+		potential = {
+			industrial_jobs_are_catalytic_trigger = yes
+		}
+		planet_metallurgists_food_upkeep_add = 0.5
+		planet_artisans_food_upkeep_add = 0.5
+	}
+
+	prerequisites = {
+		"tech_rare_crystals"
+	}
+
+	show_tech_unlock_if = {
+		is_wilderness_empire = no
+	}
+
+	upgrades = {
+		"building_crystal_plant_2"
+		building_bl_crystal_plant_1
+	}
+}
+
+building_factory_3 = {
+	base_buildtime = @b3_time
+	category = manufacturing
+	can_build = no
+	building_sets = {
+		factory
+		industrial
+	}
+
+	allow = {
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			country_uses_consumer_goods = yes
+		}
+		NOT = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+	}
+
+	destroy_trigger = {
+		OR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+
+			AND = {
+				exists = owner
+				owner = { country_uses_consumer_goods = no }
+			}
+		}
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = @b3_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			rare_crystals = @b4_rare_cost
+		}
+		upkeep = {
+			energy = @b3_upkeep
+			rare_crystals = @b4_rare_upkeep
+		}
+	}
+
+	inline_script = {
+		script = jobs/factory_add
+		AMOUNT = @building_static_jobs_very_high
+	}
+
+	prerequisites = {
+		tech_luxuries_2
+	}
+    upgrades = { building_bl_factory_3_1 }
+}
+
+building_refinery = {
+	base_buildtime = @b2_time
+	planet_limit = 1
+
+	exempt_from_ai_planet_specialization = no
+	category = manufacturing
+
+	building_sets = {
+		industrial
+		factory
+		foundry
+	}
+
+	potential = {
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+		exists = owner
+		owner = { is_wilderness_empire = no }
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = 500
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		upkeep = {
+			energy = 3
+		}
+	}
+
+	planet_modifier = {
+		industrial_jobs_exotic_gases_produces_add = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			industrial_jobs_are_catalytic_trigger = no
+		}
+		planet_metallurgists_minerals_upkeep_add = 0.5
+		planet_artisans_minerals_upkeep_add = 0.5
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			industrial_jobs_are_catalytic_trigger = yes
+		}
+		planet_metallurgists_food_upkeep_add = 0.5
+		planet_artisans_food_upkeep_add = 0.5
+	}
+
+	prerequisites = {
+		"tech_exotic_gases"
+	}
+	show_tech_unlock_if = {
+		is_wilderness_empire = no
+	}
+    upgrades = { building_bl_refinery_1 }
+}
+
 building_research_lab_3 = {
 	base_buildtime = @b3_time
 	category = research
@@ -175,7 +1187,7 @@ building_research_lab_3 = {
 	potential = {
 		exists = owner
 		owner = {
-			is_wilderness_empire = no 
+			is_wilderness_empire = no
 		}
 		is_special_colony_type = no
 	}
@@ -222,6 +1234,1076 @@ building_research_lab_3 = {
 		is_wilderness_empire = no
 	}
     upgrades = { building_bl_lab_1 }
+}
+
+building_commercial_zone = {
+	base_buildtime = @b1_time
+	exempt_from_ai_planet_specialization = no
+	category = trade
+
+	building_sets = {
+		urban
+		trade
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			is_regular_empire = yes
+		}
+		NOR = {
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+		NOT = { has_building = building_low_tech_capital }
+		OR = {
+			has_carrier_flag = ignore_ai_building_limitations
+			owner = {
+				is_ai = no
+			}
+
+
+			owner = {
+				is_megacorp = yes
+			}
+			has_any_trade_zone = yes
+			NOR = {
+				has_building = building_commercial_zone
+				has_building = building_commercial_megaplex
+			}
+		}
+	}
+
+	destroy_trigger = {
+		exists = owner
+		OR = {
+			owner = { is_regular_empire = no }
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+	}
+
+	convert_to = {
+		building_maintenance_depot
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = rare_crystals
+			COST = @b1_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		upkeep = {
+			energy = @b1_upkeep
+		}
+	}
+
+	inline_script = {
+		script = jobs/trader_add
+		AMOUNT = @building_static_jobs
+	}
+
+	prerequisites = {
+		"tech_interplanetary_commerce"
+	}
+
+	show_tech_unlock_if = {
+		is_regular_empire = yes
+	}
+    upgrades = { building_bl_trade_1 }
+}
+
+building_medical_3 = {
+	base_buildtime = @b3_time
+	can_build = no
+
+	category = amenity
+
+	building_sets = {
+		government
+		urban
+		medical
+	}
+
+	potential = {
+		exists = owner
+		has_upgraded_capital = yes
+		OR = {
+			owner = {
+				OR = {
+					has_valid_civic = civic_private_healthcare_corporate
+					is_ai = no
+				}
+			}
+			AND = {
+				NOT = { has_available_jobs = entertainer }
+				NOT = { has_forbidden_jobs = entertainer }
+				planet_stability < 55
+				free_amenities < 5
+			}
+			AND = {
+				has_branch_office = yes
+				branch_office_owner = {
+					has_valid_civic = civic_private_healthcare_corporate
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		exists = owner
+		OR = {
+			owner = { is_regular_empire = no }
+			AND = {
+				buildings_stop_pop = yes
+				owner = { is_ai = yes }
+			}
+		}
+	}
+
+	inline_script = {
+		script = jobs/healthcare_add
+		AMOUNT = @building_static_jobs
+	}
+
+	planet_modifier = {
+		planet_doctors_upkeep_mult = -0.10
+		pop_amenities_usage_organic_mult = -0.10
+
+		pop_environment_tolerance = @building_medical_3_environment_tolerance
+		job_healthcare_organics_upkeep_mult = @building_medical_3_organics_upkeep
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_technology = tech_gene_tailoring
+			}
+			any_owned_pop_group = {
+				has_auto_modding_trait = yes
+			}
+		}
+		modifier = {
+			auto_mod_monthly_add = 200
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				game_start_auto_mod_empire = yes
+			}
+			any_owned_pop_group = {
+				has_auto_modding_trait = yes
+			}
+		}
+		modifier = {
+			auto_mod_monthly_add = 200
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_country_flag = clone_army_full_potential
+				has_active_tradition = tr_cloning_artificial_population_clone_army
+			}
+		}
+		clone_soldiers_sustained = @clones_sustained_low
+		mult = 3
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_purity_heightened_attributes_tradition = yes
+			}
+		}
+		organic_pop_bonus_workforce_mult = @medical_workforce_mult
+		mult = 3
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = alloys
+			COST = @b2_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			exotic_gases = @b2_rare_cost
+		}
+		upkeep = {
+			energy = @b2_upkeep
+			exotic_gases = @b2_rare_upkeep
+		}
+	}
+
+	prerequisites = {
+		"tech_frontier_hospital"
+	}
+
+	show_tech_unlock_if = {
+		is_regular_empire = yes
+	}
+    upgrades = { building_bl_medical_3_1 }
+}
+
+building_bureaucratic_3 = {
+	base_buildtime = @b3_time
+	planet_limit = 1
+	category = unity
+
+	building_sets = {
+		unity
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			is_regular_empire = yes
+			is_spiritualist = no
+			has_make_spiritualist_perk = no
+		}
+		NOR = {
+			has_modifier = slave_colony
+			has_modifier = resort_colony
+		}
+	}
+
+	allow = {
+	}
+
+	destroy_trigger = {
+		exists = owner
+		owner = {
+			OR = {
+				is_regular_empire = no
+				is_spiritualist = yes
+				has_make_spiritualist_perk = yes
+			}
+		}
+	}
+
+	convert_to = {
+		building_sacred_nexus
+		building_hive_confluence
+		building_system_conflux
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher_unitary_admin
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = rare_crystals
+			COST = @b3_minerals
+		}
+		cost = {
+			rare_crystals = @b3_rare_cost
+			mult = value:unitary_admin_building_cost_mult
+		}
+		upkeep = {
+			energy = @b3_upkeep
+			rare_crystals = @b3_rare_upkeep
+		}
+	}
+
+	planet_modifier = {
+		pop_bureaucrat_bonus_workforce_mult = 0.10
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			exists = owner.federation
+			owner = {
+				federation = {
+					has_federation_perk = all_the_priests_2
+				}
+			}
+		}
+		job_politician_add = @building_static_jobs_low
+	}
+
+	prerequisites = {
+		"tech_galactic_bureaucracy"
+	}
+
+	show_tech_unlock_if = {
+		is_regular_empire = yes
+		is_spiritualist = no
+		has_make_spiritualist_perk = no
+	}
+    upgrades = { building_bl_bureaucratic_3_1 }
+}
+
+building_hive_confluence = {
+	base_buildtime = @b3_time
+	planet_limit = 1
+	category = unity
+
+	building_sets = {
+		unity
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			is_hive_empire = yes
+			is_wilderness_empire = no
+		}
+	}
+	allow = {
+		has_major_upgraded_capital = yes
+	}
+	destroy_trigger = {
+		exists = owner
+		owner = {
+			OR = {
+				is_hive_empire = no
+				is_wilderness_empire = yes
+			}
+		}
+	}
+	convert_to = {
+		building_bureaucratic_3
+		building_sacred_nexus
+		building_commensal_clearing_4
+		building_system_conflux
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher_unitary_admin
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = rare_crystals
+			COST = @b3_minerals
+		}
+		cost = {
+			exotic_gases = @b3_rare_cost
+			mult = value:unitary_admin_building_cost_mult
+		}
+		upkeep = {
+			energy = @b3_upkeep
+			exotic_gases = @b3_rare_upkeep
+		}
+		upkeep = {
+			trigger = {
+				exists = owner
+				owner = {
+					has_edict = synaptic_reinforcement
+				}
+			}
+			energy = 2
+		}
+	}
+
+	planet_modifier = {}
+
+	planet_modifier = {
+		pop_coordinator_bonus_workforce_mult = 0.10
+
+	}
+
+	prerequisites = {
+		"tech_hive_confluence"
+	}
+	show_tech_unlock_if = {
+		is_wilderness_empire = no
+	}
+    upgrades = { building_bl_hive_confluence_1 }
+}
+
+building_hypercomms_forum = {
+	base_buildtime = @b3_time
+	can_build = no
+
+	category = unity
+
+	building_sets = {
+		government
+		unity
+	}
+
+	potential = {
+		exists = owner
+		NOR = {
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+		owner = {
+			is_gestalt = no
+			is_megacorp = no
+			can_have_default_memorial = yes
+		}
+	}
+
+	allow = {
+		has_major_upgraded_capital = yes
+	}
+
+	destroy_trigger = {
+		exists = owner
+		OR = {
+			has_modifier = slave_colony
+			owner = {
+				OR = {
+					is_gestalt = yes
+					is_megacorp = yes
+					can_have_default_memorial = no
+				}
+			}
+		}
+	}
+
+	convert_to = {
+		building_corporate_forum
+		building_simulation_3
+		building_galactic_memorial_3
+		building_sensorium_3
+		building_lifecrypt_3
+		building_lifecrypt_machine_3
+		building_lifecrypt_hive_mind_3
+		building_lifecrypt_corporate_3
+		building_avatar_chamber_3
+	}
+
+	resources = {
+		category = planet_buildings
+		produces = {
+			trigger = { exists = owner }
+			unity = 3
+			multiplier = owner.trigger:num_ascension_perks
+		}
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = rare_crystals
+			COST = @b3_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+	}
+
+	planet_modifier = {
+		planet_jobs_unity_produces_mult = 0.15
+	}
+
+	inline_script = {
+		script = jobs/culture_workers_add
+		COUNT = @building_static_jobs_medium
+	}
+
+	triggered_planet_modifier = {
+		potential = { has_force_of_will_dlc = yes }
+		pop_government_ethic_attraction = 0.50
+	}
+
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				has_active_tenet = tenet_homogeneity
+			}
+		}
+		founder_species_growth_mult = 1
+		mult = owner.modifier:non_gestalt_memorials_species_growth_mult
+	}
+
+	triggered_desc = {
+		text = building_hypercomms_forum_effect
+	}
+
+	prerequisites = {
+		"tech_hypercomms_forum"
+	}
+
+	ai_resource_production = {
+		unity = 20
+	}
+
+	show_tech_unlock_if = {
+		is_gestalt = no
+		is_megacorp = no
+		can_have_default_memorial = yes
+	}
+    upgrades = { building_bl_hypercomms_forum_1 }
+}
+
+building_sacred_nexus = {
+	base_buildtime = @b3_time
+	planet_limit = 1
+	category = unity
+
+	building_sets = {
+		unity
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			OR = {
+				is_spiritualist = yes
+				AND = {
+					is_gestalt = no
+					has_make_spiritualist_perk = yes
+				}
+			}
+		}
+		NOT = { has_modifier = slave_colony }
+	}
+
+	allow = {
+	}
+
+	destroy_trigger = {
+		exists = owner
+		OR = {
+			owner = {
+				OR = {
+					AND = {
+						is_spiritualist = no
+						has_make_spiritualist_perk = no
+					}
+					is_gestalt = yes
+				}
+			}
+			has_modifier = slave_colony
+		}
+	}
+
+	convert_to = {
+		building_bureaucratic_3
+		building_hive_confluence
+		building_system_conflux
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher_unitary_admin
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = rare_crystals
+			COST = @b3_minerals
+		}
+		cost = {
+			rare_crystals = @b3_rare_cost
+			mult = value:unitary_admin_building_cost_mult
+		}
+		upkeep = {
+			energy = @b3_upkeep
+			rare_crystals = @b3_rare_upkeep
+		}
+	}
+
+	planet_modifier = {
+		pop_ethic_spiritualist_attraction_mult = 0.15
+		pop_bureaucrat_bonus_workforce_mult = 0.10
+	}
+
+
+	prerequisites = {
+		"tech_consecration_fields"
+	}
+
+	show_tech_unlock_if = {
+		OR = {
+			is_spiritualist = yes
+			AND = {
+				is_gestalt = no
+				has_make_spiritualist_perk = yes
+			}
+		}
+	}
+    upgrades = { building_bl_sacred_nexus_1 }
+}
+
+building_system_conflux = {
+	base_buildtime = @b3_time
+	icon = building_hypercomms_forum
+	planet_limit = 1
+	category = unity
+
+	building_sets = {
+		unity
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			is_machine_empire = yes
+			NOT = {
+				has_valid_civic = civic_machine_servitor
+			}
+		}
+	}
+
+	allow = {
+		has_upgraded_capital = yes
+	}
+
+	destroy_trigger = {
+		exists = owner
+		owner = {
+			OR = {
+				is_machine_empire = no
+				has_valid_civic = civic_machine_servitor
+			}
+		}
+	}
+
+	convert_to = {
+		building_bureaucratic_3
+		building_sacred_nexus
+		building_hive_confluence
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher_unitary_admin
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = rare_crystals
+			COST = @b3_minerals
+		}
+		cost = {
+			rare_crystals = @b3_rare_cost
+			mult = value:unitary_admin_building_cost_mult
+		}
+		upkeep = {
+			energy = @b3_upkeep
+			rare_crystals = @b3_rare_upkeep
+		}
+	}
+
+	planet_modifier = {
+		pop_coordinator_bonus_workforce_mult = 0.10
+	}
+
+	prerequisites = {
+		"tech_galactic_bureaucracy"
+	}
+
+	show_tech_unlock_if = {
+		is_machine_empire = yes
+		NOT = {
+			has_valid_civic = civic_machine_servitor
+		}
+	}
+    upgrades = { building_bl_system_conflux_1 }
+}
+
+building_fortress = {
+	base_buildtime = @b1_time
+	can_build = no
+	planetary_ftl_inhibitor = yes
+	position_priority = 100
+	can_be_ruined = no
+	category = army
+
+	building_sets = {
+		government
+		fortress
+	}
+
+	potential = {
+		exists = owner
+		owner = { is_wilderness_empire = no }
+	}
+	allow = {
+		has_upgraded_capital = yes
+	}
+
+	resources = {
+		category = planet_buildings_strongholds
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = @b2_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			volatile_motes = @b2_rare_cost
+		}
+		upkeep = {
+			energy = 1
+			volatile_motes = @b2_rare_upkeep
+		}
+	}
+
+	prerequisites = {
+		"tech_global_defense_grid"
+	}
+	show_tech_unlock_if = {
+		is_wilderness_empire = no
+	}
+
+	inline_script = {
+		script = jobs/soldiers_add
+		AMOUNT = @building_static_jobs_high
+	}
+    upgrades = { building_bl_fortress_1 }
+}
+
+building_military_academy = {
+	base_buildtime = @b2_time
+	empire_limit = 1
+	can_be_ruined = no
+	category = army
+
+	building_sets = {
+		fortress
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			is_wilderness_empire = no
+			NOT = { has_valid_civic = civic_reanimated_armies }
+		}
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		OR = {
+			has_major_upgraded_capital = yes
+			AND = {
+				exists = owner
+				owner = {
+					has_valid_civic = civic_machine_tactical_algorithms
+				}
+			}
+		}
+	}
+
+	triggered_country_modifier = {
+		potential = {
+			exists = owner
+			owner = { has_valid_civic = civic_machine_tactical_algorithms }
+
+		}
+		ship_evasion_mult = 0.02
+		ship_tracking_mult = 0.01
+		ship_shield_penetration_add = 0.05
+		ship_armor_penetration_add = 0.05
+		mult = owner.value:tactical_algorithms_scaling_mult
+	}
+	triggered_country_modifier = {
+		potential = {
+			exists = owner
+			owner = { has_valid_civic = civic_machine_tactical_algorithms }
+
+		}
+		ship_shield_hardening_add = 0.1
+		mult = owner.value:tactical_algorithms_enclave_scaling_mult
+	}
+
+	triggered_country_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = no
+			}
+		}
+		pop_soldier_bonus_workforce_mult = 0.15
+	}
+
+	triggered_country_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				is_gestalt = yes
+			}
+		}
+		pop_warrior_drone_bonus_workforce_mult = 0.15
+	}
+
+	triggered_country_modifier = {
+		potential = {
+			exists = owner
+			owner = {
+				has_origin = origin_toxic_knights
+			}
+		}
+		pop_knight_bonus_workforce_mult = 0.05
+		pop_knight_commander_bonus_workforce_mult = 0.025
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = @b2_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		cost = {
+			trigger = {
+				exists = owner
+				owner = {
+					NOT = { has_valid_civic = civic_machine_tactical_algorithms }
+				}
+			}
+			volatile_motes = @b2_rare_cost
+		}
+		upkeep = {
+			energy = @b2_upkeep
+		}
+		upkeep = {
+			trigger = {
+				exists = owner
+				owner = {
+					NOT = { has_valid_civic = civic_machine_tactical_algorithms }
+				}
+			}
+			volatile_motes = @b2_rare_upkeep
+		}
+	}
+
+	prerequisites = {
+		"tech_centralized_command"
+	}
+
+	inline_script = {
+		script = jobs/soldiers_add
+		AMOUNT = @building_static_jobs
+	}
+    upgrades = { building_bl_military_academy_1 }
+}
+
+building_planetary_shield_generator = {
+	base_buildtime = @b3_time
+	planet_limit = 1
+	position_priority = 100
+	can_be_ruined = no
+	category = army
+
+	building_sets = {
+		government
+		fortress
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			is_wilderness_empire = no
+			is_nomadic = no
+		}
+	}
+	allow = {
+		has_upgraded_capital = yes
+		orbital_ring_and_arkship_equivalent_absent = {
+			RING = ring_orbital_shield_generator
+			ARKSHIP = arkship_shield_generator
+		}
+	}
+
+	prerequisites = {
+		"tech_planetary_shield_generator"
+	}
+	show_tech_unlock_if = {
+		is_wilderness_empire = no
+		is_nomadic = no
+	}
+
+	planet_modifier = {
+		planet_orbital_bombardment_damage = -0.5
+	}
+	triggered_planet_modifier = {
+		potential = { has_cosmic_storms_dlc = yes }
+		planet_storm_devastation_mult = -0.5
+	}
+
+	inline_script = {
+		script = cosmic_storms/StormBuildingModifiers
+	}
+
+	inline_script = {
+		script = cosmic_storms/PlanetaryShieldOnBuiltDestroy
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = @b2_minerals
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		upkeep = {
+			energy = @b2_upkeep
+		}
+	}
+
+	custom_storm_ai_weight = {
+		weight = 0
+		modifier = {
+			add = 5
+			has_designation = col_fortress
+		}
+		modifier = {
+			add = 5
+			AND = {
+				exists = owner
+				solar_system? = {
+					exists = owner
+					owner = { num_cosmic_storms_encountered >= 2 }
+				}
+			}
+		}
+	}
+    upgrades = { building_bl_planetary_shield_generator_1 }
+}
+
+building_crystal_plant_2 = {
+	base_buildtime = 800
+	can_build = no
+
+	category = manufacturing
+
+	building_sets = {
+		industrial
+		factory
+		foundry
+	}
+
+	potential = {
+		owner = {
+			has_country_flag = lithoid_crystal_plant
+		}
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+		}
+	}
+
+	allow = {
+		has_upgraded_capital = yes
+	}
+
+	planet_modifier = {
+		planet_metallurgists_rare_crystals_produces_add = 0.1
+		planet_artisans_rare_crystals_produces_add = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			industrial_jobs_are_catalytic_trigger = no
+		}
+		planet_metallurgists_minerals_upkeep_add = 1
+		planet_artisans_minerals_upkeep_add = 1
+	}
+
+
+	triggered_planet_modifier = {
+		potential = {
+			industrial_jobs_are_catalytic_trigger = yes
+		}
+		planet_metallurgists_food_upkeep_add = 1
+		planet_artisans_food_upkeep_add = 1
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = 1000
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		upkeep = {
+			energy = 3
+		}
+	}
+
+	prerequisites = {
+		"tech_rare_crystals"
+	}
+
+	show_tech_unlock_if = {
+		owner = { has_country_flag = lithoid_crystal_plant }
+	}
+    upgrades = { building_bl_crystal_plant_2_1 }
+}
+
+building_waste_reprocessing_center = {
+	icon = building_waste_reprocessing_center
+	base_buildtime = @b2_time
+	planet_limit = 1
+	can_build = yes
+	can_demolish = yes
+
+	category = resource
+
+	building_sets = {
+		urban
+		generator
+	}
+
+	potential = {
+		exists = owner
+		owner = {
+			has_country_flag = bought_waste_reprocessing_center
+		}
+		NOT = { has_modifier = slave_colony }
+	}
+
+	destroy_trigger = {
+		exists = owner
+		owner = {
+			is_gestalt = no
+		}
+	}
+
+	planet_modifier = {
+		planet_amenities_add = 500
+		job_technician_drone_add = 200
+	}
+
+	resources = {
+		category = planet_buildings
+		inline_script = {
+			script = buildings/nomadic_cost_switcher
+			REGULAR_RESOURCE = minerals
+			NOMADIC_RESOURCE = volatile_motes
+			COST = 100
+			NOMADIC_COST_MULT = @nomadic_minerals_to_strategic_ratio
+		}
+		produces = {
+			minerals = 10
+			energy = 10
+		}
+		cost = {
+			trigger = {
+				owner = { is_wilderness_empire = yes }
+			}
+			biomass = @b2_biomass
+		}
+	}
+
+	inline_script = {
+		script = buildings/on_all_wilderness_buildings_districts
+	}
+    upgrades = { building_bl_waste_reprocessing_center_1 }
 }
 
 building_fe_lab_2 = {
@@ -348,7 +2430,7 @@ building_fe_lab_2 = {
 	}
 
 	on_queued = {
-		if = { 
+		if = {
 			limit = {
 				is_variable_set = local_spent_biomass
 				any_owned_pop_group = {
@@ -508,7 +2590,7 @@ building_nano_forge = {
 	}
 
 	on_queued = {
-		if = { 
+		if = {
 			limit = {
 				is_variable_set = local_spent_biomass
 				any_owned_pop_group = {
@@ -654,7 +2736,7 @@ building_fe_silo_2 = {
 	}
 
 	on_queued = {
-		if = { 
+		if = {
 			limit = {
 				is_variable_set = local_spent_biomass
 				any_owned_pop_group = {
@@ -701,4 +2783,2253 @@ building_fe_silo_2 = {
 
 	show_in_tech = tech_fe_silo_2
     upgrades = { building_bl_fesilo_1 }
+}
+
+building_fe_market_2 = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = trade
+
+	building_sets = {
+		fallen_empire
+		trade
+	}
+
+	potential = {
+		owner? = {
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_market_2
+				has_country_flag = fe_market_1_can_build
+			}
+		}
+		NOR = {
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_fe_market_2
+				owner? = {
+					OR = {
+						check_variable = {
+							which = fe_market_1_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_market_2
+					}
+				}
+			}
+		}
+		custom_tooltip = {
+			fail_text = cosmogenesis_aborted_tt
+			NOT = {
+				owner? = {
+					has_country_flag = cosmogenesis_aborted
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		OR = {
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = @fe_alloy_cost_2
+			rare_crystals = @fe_sr_cost_2
+		}
+		upkeep = {
+			alloys = @b3_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+			rare_crystals = @fe_sr_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	inline_script = {
+		script = "jobs/trader_add"
+		AMOUNT = 1200
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = trader
+		GESTALT_JOB = logistics_drone
+		TIER = specialist_2
+	}
+
+	country_modifier = {
+		country_trade_produces_mult = 0.01
+	}
+
+	planet_modifier = {
+		planet_traders_trade_produces_add = 0.5
+	}
+
+	triggered_country_modifier = {
+		potential = {
+			owner? = {
+				is_megacorp = yes
+			}
+		}
+		branch_office_value_mult = 0.05
+	}
+
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = fe_market_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = fe_market_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_market_2
+    upgrades = { building_bl_market_1 }
+}
+
+building_affluence_center = {
+	base_buildtime = @b4_time
+	can_build = no
+	icon = building_affluence_center
+	planet_limit = 1
+
+	category = manufacturing
+
+	building_sets = {
+		fallen_empire
+		industrial
+		factory
+	}
+
+	potential = {
+		owner? = {
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_affluence_2
+				has_country_flag = affluence_emporium_can_build
+			}
+		}
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_affluence_center
+				owner? = {
+					OR = {
+						check_variable = {
+							which = affluence_emporium_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_affluence_2
+					}
+				}
+			}
+		}
+		custom_tooltip = {
+			fail_text = cosmogenesis_aborted_tt
+			NOT = {
+				owner? = {
+					has_country_flag = cosmogenesis_aborted
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		always = no
+	}
+
+	resources = {
+		category = planet_buildings
+		produces = {
+			consumer_goods = 35
+		}
+		cost = {
+			alloys = @fe_alloy_cost_2
+			sr_living_metal = @fe_rr_cost_2
+		}
+		upkeep = {
+			sr_living_metal = @fe_rr_upkeep_2
+			alloys = @b3_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	planet_modifier = {
+		planet_amenities_add = 1000
+	}
+
+	inline_script = {
+		script = jobs/factory_add
+		AMOUNT = @fe_jobs
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = artisan
+		GESTALT_JOB = artisan_drone
+		TIER = specialist_2
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = affluence_emporium_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = affluence_emporium_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_affluence_2
+    upgrades = { building_bl_affluence_center_1 }
+}
+
+building_class_4_singularity = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = resource
+
+	building_sets = {
+		fallen_empire
+		fallen_empire_generator
+	}
+
+	potential = {
+		owner? = {
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_singularity_2
+				has_country_flag = class_3_singularity_can_build
+			}
+		}
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_class_4_singularity
+				owner? = {
+					OR = {
+						check_variable = {
+							which = class_3_singularity_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_singularity_2
+					}
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		always = no
+	}
+
+	inline_script = {
+		script = jobs/technicians_add
+		AMOUNT = @fe_jobs
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_fallen_empire_spiritualist = yes
+			}
+		}
+		job_fe_acolyte_generator_automated_workforce_mult = @fe_automation_worker_2
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = technician
+		GESTALT_JOB = technician_drone
+		TIER = worker_2
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = @fe_alloy_cost_2
+			rare_crystals = @fe_sr_cost_2
+		}
+		upkeep = {
+			alloys = @b2_alloy_upkeep
+			rare_crystals = @fe_sr_upkeep_2
+		}
+		produces = {
+			energy = 200
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = class_3_singularity_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = class_3_singularity_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_singularity_2
+    upgrades = { building_bl_class_4_singularity_1 }
+}
+
+building_dimensional_fabricator = {
+	base_buildtime = @b3_time
+	can_build = no
+	icon = building_dimensional_fabricator
+
+	category = manufacturing
+
+	building_sets = {
+		fallen_empire
+		industrial
+		factory
+		foundry
+	}
+
+	potential = {
+		owner? = {
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_fabricator_2
+				has_country_flag = dimensional_replicator_can_build
+			}
+		}
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_dimensional_fabricator
+				owner? = {
+					OR = {
+						check_variable = {
+							which = dimensional_replicator_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_fabricator_2
+					}
+				}
+			}
+		}
+		custom_tooltip = {
+			fail_text = cosmogenesis_aborted_tt
+			NOT = {
+				owner? = {
+					has_country_flag = cosmogenesis_aborted
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		always = no
+	}
+
+	resources = {
+		category = planet_buildings
+		produces = {
+			rare_crystals = 25
+			exotic_gases = 25
+			volatile_motes = 25
+			sr_zro = 5
+			sr_dark_matter = 5
+			sr_living_metal = 5
+			nanites = 5
+		}
+		cost = {
+			alloys = @fe_alloy_cost_2
+		}
+		upkeep = {
+			alloys = @b4_alloy_upkeep
+			energy = @fe_energy_upkeep_5
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = dimensional_replicator_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = dimensional_replicator_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_fabricator_2
+    upgrades = { building_bl_dimensional_fabricator_1 }
+}
+
+building_fe_administration_2 = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = unity
+
+	building_sets = {
+		fallen_empire
+		unity
+	}
+
+	potential = {
+		owner? = {
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_administration_2
+				has_country_flag = fe_administration_1_can_build
+			}
+		}
+		NOR = {
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_fe_administration_2
+				owner? = {
+					OR = {
+						check_variable = {
+							which = fe_administration_1_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_administration_2
+					}
+				}
+			}
+		}
+		custom_tooltip = {
+			fail_text = cosmogenesis_aborted_tt
+			NOT = {
+				owner? = {
+					has_country_flag = cosmogenesis_aborted
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		owner? = {
+			is_fallen_empire = no
+			OR = {
+				is_regular_empire = no
+				is_spiritualist = yes
+				has_make_spiritualist_perk = yes
+			}
+		}
+	}
+
+	convert_to = {
+		building_fe_administration_hive_2
+		building_fe_temple_2
+		building_fe_administration_machine_2
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = @fe_alloy_cost_2
+			rare_crystals = @fe_sr_cost_2
+		}
+		upkeep = {
+			alloys = @b3_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+			rare_crystals = @fe_sr_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+
+		produces = {
+			unity = 20
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	planet_modifier = {
+		pop_housing_usage_mult = -0.1
+	}
+
+	inline_script = {
+		script = jobs/unity_jobs_add
+		AMOUNT = @fe2_jobs
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = bureaucrat
+		GESTALT_JOB = coordinator
+		TIER = specialist_2
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = fe_administration_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = fe_administration_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_administration_2
+
+	show_tech_unlock_if = {
+		is_hive_empire = no
+		is_machine_empire = no
+		is_spiritualist = no
+		has_make_spiritualist_perk = no
+	}
+    upgrades = { building_bl_fe_administration_2_1 }
+}
+
+building_fe_administration_hive_2 = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = unity
+
+	building_sets = {
+		fallen_empire
+		unity
+	}
+
+	potential = {
+		owner? = {
+			is_hive_empire = yes
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_administration_2
+				has_country_flag = fe_administration_hive_1_can_build
+			}
+		}
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_fe_administration_hive_2
+				owner? = {
+					OR = {
+						check_variable = {
+							which = fe_administration_hive_1_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_administration_2
+					}
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		owner? = {
+			is_hive_empire = no
+		}
+	}
+
+	convert_to = {
+		building_fe_administration_2
+		building_fe_temple_2
+		building_fe_administration_machine_2
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = @fe_alloy_cost_2
+			rare_crystals = @fe_sr_cost_2
+		}
+		upkeep = {
+			alloys = @b3_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+			rare_crystals = @fe_sr_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+		produces = {
+			unity = 20
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	planet_modifier = {
+		pop_housing_usage_mult = -0.1
+	}
+
+	inline_script = {
+		script = jobs/unity_jobs_add
+		AMOUNT = @fe2_jobs
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = bureaucrat
+		GESTALT_JOB = coordinator
+		TIER = specialist_2
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = fe_administration_hive_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = fe_administration_hive_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_administration_2
+
+	show_tech_unlock_if = {
+		is_hive_empire = yes
+	}
+    upgrades = { building_bl_fe_administration_hive_2_1 }
+}
+
+building_fe_administration_machine_2 = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = unity
+
+	building_sets = {
+		fallen_empire
+		unity
+	}
+
+	potential = {
+		owner? = {
+			is_machine_empire = yes
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_administration_2
+				has_country_flag = fe_administration_machine_1_can_build
+			}
+		}
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_fe_administration_machine_2
+				owner? = {
+					OR = {
+						check_variable = {
+							which = fe_administration_machine_1_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_administration_2
+					}
+				}
+			}
+		}
+		custom_tooltip = {
+			fail_text = cosmogenesis_aborted_tt
+			NOT = {
+				owner? = {
+					has_country_flag = cosmogenesis_aborted
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		owner? = {
+			is_machine_empire = no
+		}
+	}
+
+	convert_to = {
+		building_fe_administration_2
+		building_fe_temple_2
+		building_fe_administration_hive_2
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = @fe_alloy_cost_2
+			rare_crystals = @fe_sr_cost_2
+		}
+		upkeep = {
+			alloys = @b3_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+			rare_crystals = @fe_sr_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+
+		produces = {
+			unity = 20
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	planet_modifier = {
+		pop_housing_usage_mult = -0.1
+	}
+
+	inline_script = {
+		script = jobs/unity_jobs_add
+		AMOUNT = @fe2_jobs
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = bureaucrat
+		GESTALT_JOB = coordinator
+		TIER = specialist_2
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = fe_administration_machine_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = fe_administration_machine_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_administration_2
+
+	show_tech_unlock_if = {
+		is_machine_empire = yes
+	}
+    upgrades = { building_bl_fe_administration_machine_2_1 }
+}
+
+building_fe_assembly_2 = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = pop_assembly
+
+	building_sets = {
+		fallen_empire
+		urban
+	}
+
+	potential = {
+		exists = owner
+		OR = {
+			owner? = {
+				is_regular_empire = yes
+				NOT = {
+					has_policy_flag = robots_outlawed
+				}
+				OR = {
+					is_ai = no
+					NOT = {
+						has_ascension_perk = ap_engineered_evolution
+					}
+					is_materialist = yes
+				}
+			}
+			owner? = {
+				is_machine_empire = yes
+			}
+		}
+		owner? = {
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_assembly_2
+				has_country_flag = fe_assembly_1_can_build
+			}
+		}
+
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_fe_assembly_2
+				owner? = {
+					OR = {
+						check_variable = {
+							which = fe_assembly_1_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_assembly_2
+					}
+				}
+			}
+		}
+		custom_tooltip = {
+			fail_text = cosmogenesis_aborted_tt
+			NOT = {
+				owner? = {
+					has_country_flag = cosmogenesis_aborted
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		owner? = {
+			is_fallen_empire = no
+			is_machine_empire = no
+			OR = {
+				is_regular_empire = no
+				has_policy_flag = robots_outlawed
+			}
+		}
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = @fe_alloy_cost_2
+			sr_living_metal = @fe_rr_cost_2
+		}
+		upkeep = {
+			sr_living_metal = @fe_rr_upkeep_2
+			alloys = @b4_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	inline_script = {
+		script = jobs/roboticist_add
+		AMOUNT = 300
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = roboticist
+		GESTALT_JOB = replicator
+		TIER = specialist_2
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				OR = {
+					has_origin = origin_mechanists
+					is_individual_machine = yes
+					has_country_flag = synthetic_empire
+				}
+			}
+			any_owned_pop_group = {
+				has_auto_modding_trait = yes
+			}
+		}
+		auto_mod_monthly_add = 500
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				has_country_flag = synth_unscheduled_updates
+			}
+		}
+		planet_pop_assembly_mult = 0.1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				has_country_flag = synth_safe_updates
+			}
+		}
+		planet_pop_assembly_mult = -0.1
+		planet_stability_add = 1
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_machine_empire = yes
+			}
+			any_owned_pop_group = {
+				has_auto_modding_trait = yes
+			}
+		}
+		auto_mod_monthly_add = 500
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = fe_assembly_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = fe_assembly_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_assembly_2
+    upgrades = { building_bl_fe_assembly_2_1 }
+}
+
+building_fe_clinic_2 = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = amenity
+
+	building_sets = {
+		fallen_empire
+		urban
+	}
+
+	potential = {
+		owner? = {
+			OR = {
+				is_regular_empire = yes
+				is_hive_empire = yes
+			}
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_clinic_2
+				has_country_flag = fe_clinic_1_can_build
+			}
+		}
+		NOR = {
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_fe_clinic_2
+				owner? = {
+					OR = {
+						check_variable = {
+							which = fe_clinic_1_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_clinic_2
+					}
+				}
+			}
+		}
+		custom_tooltip = {
+			fail_text = cosmogenesis_aborted_tt
+			NOT = {
+				owner? = {
+					has_country_flag = cosmogenesis_aborted
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		owner? = {
+			is_machine_empire = yes
+			is_fallen_empire = no
+		}
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = @fe_alloy_cost_2
+			sr_dark_matter = @fe_rr_cost_2
+		}
+		upkeep = {
+			sr_dark_matter = @fe_rr_upkeep_2
+			alloys = @b3_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	country_modifier = {
+		leader_lifespan_add = 2
+	}
+
+	inline_script = {
+		script = jobs/spawning_drone_add
+		AMOUNT = 300
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_regular_empire = yes
+			}
+		}
+		job_healthcare_add = 300
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = healthcare
+		GESTALT_JOB = spawning_drone
+		TIER = specialist_2
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				has_technology = tech_gene_tailoring
+			}
+			any_owned_pop_group = {
+				has_auto_modding_trait = yes
+			}
+		}
+		auto_mod_monthly_add = 600
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				game_start_auto_mod_empire = yes
+			}
+			any_owned_pop_group = {
+				has_auto_modding_trait = yes
+			}
+		}
+		auto_mod_monthly_add = 600
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				has_country_flag = clone_army_full_potential
+				has_active_tradition = tr_cloning_artificial_population_clone_army
+			}
+		}
+		clone_soldiers_sustained = @clones_sustained_low
+		mult = 2
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				has_purity_heightened_attributes_tradition = yes
+			}
+		}
+		organic_pop_bonus_workforce_mult = @medical_workforce_mult
+		mult = 2
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = fe_clinic_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = fe_clinic_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_clinic_2
+    upgrades = { building_bl_fe_clinic_2_1 }
+}
+
+building_fe_mine_2 = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = resource
+
+	building_sets = {
+		fallen_empire
+		fallen_empire_mining
+	}
+
+	potential = {
+		owner? = {
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_mine_2
+				has_country_flag = fe_mine_1_can_build
+			}
+		}
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+			is_planet_class = pc_ringworld_habitable
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_fe_mine_2
+				owner? = {
+					OR = {
+						check_variable = {
+							which = fe_mine_1_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_mine_2
+					}
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		always = no
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			NOT = {
+				is_planet_class = pc_shattered_ring_habitable
+			}
+			owner? = {
+				is_fallen_empire_spiritualist = yes
+			}
+		}
+		job_fe_acolyte_mine_add = @fe_jobs
+		job_fe_acolyte_mine_automated_workforce_mult = @fe_automation_worker_2
+	}
+
+	inline_script = {
+		script = jobs/miners_add
+		AMOUNT = @fe_jobs
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = miner
+		GESTALT_JOB = mining_drone
+		TIER = worker_2
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = @fe_alloy_cost_2
+			volatile_motes = @fe_sr_cost_2
+		}
+		upkeep = {
+			alloys = @b3_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+			volatile_motes = @fe_sr_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+		produces = {
+			minerals = 150
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = fe_mine_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = fe_mine_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_mine_2
+    upgrades = { building_bl_fe_mine_2_1 }
+}
+
+building_fe_stronghold = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = army
+
+	building_sets = {
+		fallen_empire
+		fortress
+	}
+
+	potential = {
+		owner? = {
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_fortress_2
+				has_country_flag = fe_fortress_can_build
+			}
+		}
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_fe_stronghold
+				owner? = {
+					OR = {
+						check_variable = {
+							which = fe_fortress_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_fortress_2
+					}
+				}
+			}
+		}
+		custom_tooltip = {
+			fail_text = cosmogenesis_aborted_tt
+			NOT = {
+				owner? = {
+					has_country_flag = cosmogenesis_aborted
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		always = no
+	}
+
+	planetary_ftl_inhibitor = yes
+
+	inline_script = {
+		script = jobs/soldiers_add
+		AMOUNT = @fe_jobs
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = soldier
+		GESTALT_JOB = warrior_drone
+		TIER = specialist_2
+	}
+
+	planet_modifier = {
+		planet_orbital_bombardment_damage = -0.1
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = @fe_alloy_cost_2
+			volatile_motes = @fe_sr_cost_2
+		}
+		upkeep = {
+			alloys = @b4_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+			volatile_motes = @fe_sr_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = fe_fortress_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = fe_fortress_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_fortress_2
+    upgrades = { building_bl_fe_stronghold_1 }
+}
+
+building_fe_temple_2 = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = unity
+
+	building_sets = {
+		fallen_empire
+		unity
+	}
+
+	potential = {
+		owner? = {
+			is_spiritualist = yes
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_administration_2
+				has_country_flag = fe_administration_1_can_build
+			}
+		}
+		NOR = {
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_fe_temple_2
+				owner? = {
+					OR = {
+						check_variable = {
+							which = fe_administration_1_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_administration_2
+					}
+				}
+			}
+		}
+		custom_tooltip = {
+			fail_text = cosmogenesis_aborted_tt
+			NOT = {
+				owner? = {
+					has_country_flag = cosmogenesis_aborted
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		owner? = {
+			is_spiritualist = no
+		}
+	}
+
+	convert_to = {
+		building_fe_administration_2
+		building_fe_administration_machine_2
+		building_fe_administration_hive_2
+	}
+
+	resources = {
+		category = planet_buildings
+		cost = {
+			alloys = @fe_alloy_cost_2
+			rare_crystals = @fe_sr_cost_2
+		}
+		upkeep = {
+			alloys = @b3_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+			rare_crystals = @fe_sr_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+
+		produces = {
+			unity = 25
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	planet_modifier = {
+		pop_housing_usage_mult = -0.1
+	}
+
+	inline_script = {
+		script = jobs/priests_add
+		AMOUNT = @fe2_jobs
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = bureaucrat
+		GESTALT_JOB = coordinator
+		TIER = specialist_2
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = fe_administration_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = fe_administration_1_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_administration_2
+
+	show_tech_unlock_if = {
+		OR = {
+			is_spiritualist = yes
+			has_make_spiritualist_perk = yes
+		}
+	}
+    upgrades = { building_bl_fe_temple_2_1 }
+}
+
+building_nourishment_center = {
+	base_buildtime = @b3_time
+	can_build = no
+	planet_limit = 1
+
+	category = resource
+
+	building_sets = {
+		fallen_empire
+		fallen_empire_farming
+	}
+
+	potential = {
+		owner? = {
+			OR = {
+				is_fallen_empire = yes
+				has_technology = tech_fe_nourishment_2
+				has_country_flag = nourishment_complex_can_build
+			}
+		}
+		NOR = {
+			has_modifier = resort_colony
+			has_modifier = slave_colony
+			has_modifier = penal_colony
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			fail_text = ancrel.10004.failtext
+			OR = {
+				has_building_construction = building_nourishment_center
+				owner? = {
+					OR = {
+						check_variable = {
+							which = nourishment_complex_upgrade_count
+							value >= 1
+						}
+						is_fallen_empire = yes
+						has_technology = tech_fe_nourishment_2
+					}
+				}
+			}
+		}
+	}
+
+	destroy_trigger = {
+		always = no
+	}
+
+	planet_modifier = {
+		pop_environment_tolerance = 0.05
+	}
+
+	inline_script = {
+		script = jobs/farmers_add
+		AMOUNT = @fe_jobs
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_fallen_empire_spiritualist = yes
+			}
+		}
+		job_fe_acolyte_farm_automated_workforce_mult = @fe_automation_worker_2
+	}
+
+	inline_script = {
+		script = jobs/fe_automation
+		JOB = farmer
+		GESTALT_JOB = agri_drone
+		TIER = worker_2
+	}
+
+	resources = {
+		category = planet_buildings
+		produces = {
+			food = 150
+		}
+		cost = {
+			alloys = @fe_alloy_cost_2
+			exotic_gases = @fe_sr_cost_2
+		}
+		upkeep = {
+			alloys = @b3_alloy_upkeep
+			energy = @fe_energy_upkeep_2
+			exotic_gases = @fe_sr_upkeep_2
+		}
+		cost = {
+			trigger = {
+				owner? = {
+					is_wilderness_empire = yes
+				}
+			}
+			biomass = @b3_biomass
+		}
+	}
+
+	triggered_planet_modifier = {
+		potential = {
+			owner? = {
+				is_wilderness_empire = yes
+				has_tradition = tr_purity_finish
+			}
+		}
+		planet_building_build_speed_mult = 0.03
+		planet_decision_enact_speed_mult = 0.03
+	}
+
+	on_queued = {
+		if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+				any_owned_pop_group = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+			}
+			random_owned_pop_group = {
+				limit = {
+					has_trait = trait_wilderness
+					pop_group_size > local_spent_biomass
+				}
+				kill_pop_group = {
+					pop_group = this
+					amount = local_spent_biomass
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_variable_set = local_spent_biomass
+			}
+			owner? = {
+				global_biomass_spender = yes
+			}
+		}
+		owner? = {
+			subtract_variable = {
+				which = nourishment_complex_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	on_unqueued = {
+		unqueue_biomass_effect = yes
+		owner? = {
+			change_variable = {
+				which = nourishment_complex_upgrade_count
+				value = 1
+			}
+		}
+	}
+
+	show_in_tech = tech_fe_nourishment_2
+    upgrades = { building_bl_nourishment_center_1 }
 }

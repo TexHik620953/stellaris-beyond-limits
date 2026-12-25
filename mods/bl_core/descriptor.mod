@@ -1,4 +1,4 @@
-version="0.5.2"
+version="0.6.0"
 tags={ "Gameplay" }
 name="Beyond Limits: Settings"
 supported_version="4.6.*"

@@ -1,4 +1,5 @@
 ﻿l_russian:
+ bl_version_districts:0 "0.6.0"
  tech_bl_districts_1:0 "Планировка районов 1"
  tech_bl_districts_1_desc:0 "Открывает решение, добавляющее два места для районов."
  d_bl_districts_space_1:0 "Планировка районов 1"

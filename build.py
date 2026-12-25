@@ -1,6 +1,7 @@
 """Generate standalone Stellaris scripts. Run with Python 3.10+."""
 from collections import defaultdict
-from scaffold import MODULES, ROOT
+from scaffold import MODULES, ROOT, leader_defines
+from expansion import LINES
 from pathlib import Path
 import os
 import re
@@ -63,7 +64,7 @@ def tech(mod, branch, i, names, area, category, base, bonus="", repeat=False, ex
         desc = ("Unlocks a decision for two additional districts.",
                 "Открывает решение, добавляющее два места для районов.")
     loc(mod, key, *title, desc)
-    levels = f"levels = {10 if mod == 'administration' else -1} cost_per_level = 15000" if repeat else ""
+    levels = f"levels = {10 if mod in ('administration','leaders') else -1} cost_per_level = 15000" if repeat else ""
     modifier = f"modifier = {{ {bonus} }}" if bonus else ""
     if i > 1 and mod in TIER_GROUPS:
         default = "NOT = { has_global_flag = bl_one_tier }" if i<=5 else "has_global_flag = bl_ten_tiers"
@@ -72,12 +73,15 @@ def tech(mod, branch, i, names, area, category, base, bonus="", repeat=False, ex
             AND = {{ NOT = {{ has_global_flag = bl_custom_{group} }} {default} }}
             has_global_flag = bl_allow_{group}_{i}
         }}"""
+        extra+=f" OR = {{ is_ai = no NOT = {{ has_global_flag = bl_ai_cap_1 }} }}"
+        if i>5:
+            extra+=" OR = { is_ai = no NOT = { has_global_flag = bl_ai_cap_5 } }"
     prereq = f'"{prev}"'
     if branch == "computer":
         prereq = "OR = { tech_combat_computers_3 tech_combat_computers_autonomous tech_precognition_interface }"
     emit(mod, "technology", f"""
 {key} = {{
-    icon = {base}
+    icon = {"tech_mega_assembly" if base=="tech_robot_assembly_complex" else base}
     area = {area}
     category = {{ {category} }}
     tier = 5
@@ -97,12 +101,31 @@ def tech(mod, branch, i, names, area, category, base, bonus="", repeat=False, ex
 
 
 def settings():
+    # Query the loaded scripts each time; no persistent installation markers.
+    probe=[]
+    for mod in MODULES:
+        if mod=="core":
+            continue
+        descriptor=(ROOT/f"mods/bl_{mod}/descriptor.mod").read_text()
+        version=re.search(r'version="([^"]+)"',descriptor)[1]
+        loc(mod,"bl_version_"+mod,version,version)
+        probe.append(f"remove_country_flag = bl_loaded_{mod}")
+        files[mod,f"common/on_actions/bl_probe_{mod}.txt"].append(
+            f"bl_detect_modules = {{ events = {{ bl_probe_{mod}.1 }} }}\n")
+        files[mod,f"events/bl_probe_{mod}.txt"].append(f"""namespace = bl_probe_{mod}
+country_event = {{
+    id = bl_probe_{mod}.1
+    hide_window = yes
+    is_triggered_only = yes
+    immediate = {{ set_country_flag = bl_loaded_{mod} }}
+}}
+""")
     emit("core", "edicts", """
 bl_settings = {
     length = 1
     icon = "GFX_edict_type_policy"
     potential = { is_ai = no }
-    effect = { country_event = { id = bl_core.1 } }
+    effect = { """+" ".join(probe)+""" fire_on_action = { on_action = bl_detect_modules } country_event = { id = bl_core.1 } }
     ai_weight = { weight = 0 }
 }""")
     loc("core", "edict_bl_settings", "Beyond Limits", "Beyond Limits",
@@ -141,15 +164,20 @@ bl_settings = {
               6:("fleets","Fleets","Флот"),7:("stations","Starbases","Звёздные базы"),
               8:("mega","Megastructure research","Исследования мегасооружений")}
     for number, en, ru in [(2, "AI and planets", "ИИ и планеты"),
-                           (3, "Modules: 1/2", "Модули: 1/2"),
+                           (3, "Modules: 1/3", "Модули: 1/3"),
+                           (13,"Campaign overview","Сводка партии"),
                            (9, "Tier limits", "Пределы уровней"),
                            (10, "Extra district slots", "Дополнительные районы"),
                            (11, "Presets and reset", "Профили и сброс"),
                            *((n,e,r) for n,(_,e,r) in groups.items())]:
         loc("core", f"bl_page_{number}", en, ru)
+        visible={4:"buildings",6:"fleets",7:"stations",8:"mega",10:"districts"}.get(number)
+        show=f"has_country_flag = bl_loaded_{visible}" if visible else ""
+        if number==5:
+            show="OR = { has_country_flag = bl_loaded_systems has_country_flag = bl_loaded_weapons }"
         pages[9 if number in groups else 1].append(f"""    option = {{
         name = bl_page_{number}
-        trigger = {{ {admin} }}
+        trigger = {{ {admin} {show} }}
         hidden_effect = {{ country_event = {{ id = bl_core.{number} }} }}
     }}""")
     clear_custom = ""
@@ -210,33 +238,69 @@ bl_settings = {
     status(2,"bl_prices_help","always = yes",
            "Planet size and price apply to ordinary planet expansion only. Existing worlds keep their size.",
            "Предел и цена действуют только на расширение обычных планет. Уже достигнутый размер сохраняется.")
-    for number in (3,12):
+    for number in (3,12,14):
         status(number,f"bl_module_help_{number}","always = yes",
                "Select a module to toggle new research and decisions. Existing technologies stay unlocked. Only installed modules have an effect.",
                "Нажмите на модуль, чтобы переключить новые исследования и решения. Изученные технологии останутся. Действуют только установленные модули.")
-    loc("core","bl_page_12","Modules: 2/2","Модули: 2/2")
+    loc("core","bl_page_12","Modules: 2/3","Модули: 2/3")
+    loc("core","bl_page_14","Modules: 3/3","Модули: 3/3")
     for flag,first,second in [
         ("bl_small",("Planet size: 80 → 50","Размер планет: 80 → 50"),("Planet size: 50 → 80","Размер планет: 50 → 80")),
         ("bl_discount",("Planet expansion: 100% → 50%","Расширение планет: 100% → 50%"),("Planet expansion: 50% → 100%","Расширение планет: 50% → 100%"))]:
-        option(flag+"_no",*first,f"{admin} NOT = {{ has_global_flag = {flag} }}",f"set_global_flag = {flag}")
-        option(flag+"_yes",*second,f"{admin} has_global_flag = {flag}",f"remove_global_flag = {flag}")
+        option(flag+"_no",*first,f"{admin} has_country_flag = bl_loaded_worlds NOT = {{ has_global_flag = {flag} }}",f"set_global_flag = {flag}")
+        option(flag+"_yes",*second,f"{admin} has_country_flag = bl_loaded_worlds has_global_flag = {flag}",f"remove_global_flag = {flag}")
     toggles = {"bl_humans_only": ("AI research", "Исследования ИИ")}
     ru_names = "Оружие|Компоненты|Здания|Районы|Расширение планет|Флот|Базы|Мегасооружения|Повторяемые технологии|Управление империей"
-    for mod, ru in zip(list(MODULES)[1:-1], ru_names.split("|"), strict=True):
+    ru_names+="|Лидеры|Орбитальные кольца|Традиции|Секции кораблей"
+    for mod, ru in zip((m for m in MODULES if m not in ("core","debug")), ru_names.split("|"), strict=True):
         toggles["bl_off_" + mod] = MODULES[mod][0], ru
     for index,(flag, (en, ru)) in enumerate(toggles.items()):
-        page = 2 if index==0 else 3 if index<=5 else 12
+        page = 2 if index==0 else 3 if index<=5 else 12 if index<=10 else 14
+        gate=admin
+        if index:
+            gate+=" has_country_flag = bl_loaded_"+flag[7:]
+            en+=f" · $bl_version_{flag[7:]}$"
+            ru+=f" · $bl_version_{flag[7:]}$"
         option(flag + "_no", f"§GON§!   {en}", f"§GВКЛ§!   {ru}",
-               f"{admin} NOT = {{ has_global_flag = {flag} }}", f"set_global_flag = {flag}")
+               f"{gate} NOT = {{ has_global_flag = {flag} }}", f"set_global_flag = {flag}")
         option(flag + "_yes", f"§ROFF§!   {en}", f"§RВЫКЛ§!   {ru}",
-               f"{admin} has_global_flag = {flag}", f"remove_global_flag = {flag}")
+               f"{gate} has_global_flag = {flag}", f"remove_global_flag = {flag}")
+    link(12,14,"bl_modules_more","Next modules","Следующие модули")
+    link(14,12,"bl_modules_less","Previous modules","Предыдущие модули")
+    pages[13]=[]
+    for value,test in limits.items():
+        status(13,f"bl_summary_{value}",test,f"Settings 0.6.0 · Shared tiers: {value}",f"Настройки 0.6.0 · Общий предел: {value}")
+    for flag,en,ru in [
+        ("small",("Size 80","Size 50"),("Размер 80","Размер 50")),
+        ("discount",("Price 100%","Price 50%"),("Цена 100%","Цена 50%")),
+        ("humans_only",("AI enabled","AI disabled"),("ИИ включён","ИИ отключён"))]:
+        for j in range(2):
+            test="has_global_flag = bl_"+flag
+            status(13,f"bl_summary_{flag}_{j}",test if j else "NOT = { "+test+" }",en[j],ru[j])
+    for group,en,ru in groups.values():
+        for i in range(1,11):
+            test=f"has_global_flag = bl_custom_{group}"
+            if i>1:test+=f" has_global_flag = bl_allow_{group}_{i}"
+            if i<10:test+=f" NOT = {{ has_global_flag = bl_allow_{group}_{i+1} }}"
+            status(13,f"bl_summary_{group}_{i}",test,f"{en}: {i}",f"{ru}: {i}")
+    for i in (2,4,6):
+        test=f"has_global_flag = bl_slots_{i}" if i<6 else "NOR = { has_global_flag = bl_slots_2 has_global_flag = bl_slots_4 }"
+        status(13,f"bl_summary_slots_{i}",test,f"Districts +{i}",f"Районы +{i}")
+    status(13,"bl_summary_monitor","has_country_flag = bl_loaded_debug","Tick Monitor $bl_version_debug$","Tick Monitor $bl_version_debug$")
     link(3,12,"bl_modules_next","Next modules","Следующие модули")
     link(12,3,"bl_modules_prev","Previous modules","Предыдущие модули")
+    page=2
+    clear_ai="remove_global_flag = bl_ai_cap_1 remove_global_flag = bl_ai_cap_5"
+    for cap in (1,5,10):
+        option(f"bl_ai_tiers_{cap}",f"AI ceiling: {cap}",f"Предел ИИ: {cap}",admin,
+               clear_ai+(f" set_global_flag = bl_ai_cap_{cap}" if cap<10 else ""))
+        test=f"has_global_flag = bl_ai_cap_{cap}" if cap<10 else "NOR = { has_global_flag = bl_ai_cap_1 has_global_flag = bl_ai_cap_5 }"
+        status(13,f"bl_ai_summary_{cap}",test,f"AI ceiling {cap}",f"Предел ИИ {cap}")
     page = 11
     status(page,"bl_profile_help","always = yes",
            "Selecting a preset immediately resets all custom limits, enables all modules and AI research, and restores +6 district slots. Back cancels.",
            "Выбор профиля сразу сбросит личные пределы веток, включит все модули и исследования ИИ, вернёт +6 районов. «Назад» — без изменений.")
-    reset = clear_tiers + clear_custom + " " + " ".join("remove_global_flag = " + flag for flag in (*toggles,"bl_small","bl_discount"))
+    reset = clear_tiers + clear_custom + " "+clear_ai+" " + " ".join("remove_global_flag = " + flag for flag in (*toggles,"bl_small","bl_discount"))
     option("bl_short", "Preset: 1 tier, size 50", "Профиль: 1 уровень, размер 50", admin,
            reset + " set_global_flag = bl_one_tier set_global_flag = bl_small",1)
     option("bl_long", "Preset: 10 tiers, half price", "Профиль: 10 уровней, полцены", admin,
@@ -665,25 +729,170 @@ utility_component_template = {{
 }}""")
 
 
+ECONOMIC = {
+    "market": ("fe_market_2","fe_market_2","society","statecraft","Galactic Exchange","Галактическая биржа"),
+    "trade": ("commercial_zone","interstellar_economics","society","statecraft","Commercial Arcology","Торговая аркология"),
+    "grid": ("energy_nexus","power_hub_2","physics","field_manipulation","Quantum Grid","Квантовая энергосеть"),
+    "food": ("food_processing_center","food_processing_2","society","biology","Biosynthesis Complex","Комплекс биосинтеза"),
+    "mining": ("mineral_purification_hub","mineral_purification_2","engineering","industry","Molecular Refinery","Молекулярный очиститель"),
+}
+
+
+def economic_chain(kind, parent):
+    """Keep the parent's conditional jobs, conversions, upkeep and restrictions."""
+    _,base,area,category,en,ru=ECONOMIC[kind]
+    mod="buildings"
+    condition="is_wilderness_empire = no"
+    if kind=="trade":
+        condition+=" is_regular_empire = yes"
+    if kind=="market":
+        condition+=" NOT = { has_country_flag = cosmogenesis_aborted }"
+        # Vanilla spends an archaeological upgrade charge on stage II only.
+        parent=parent.split("\n\ton_queued =")[0]
+        assert "branch_office_value_mult" in parent
+    parent=re.sub(r"(?ms)^\tdesc = \{.*?^\t\}\s*\n","",parent)
+    parent=re.sub(r"(?ms)^\tprerequisites = \{.*?^\t\}","",parent)
+    if kind=="trade":
+        # The base AI build limit counts the very zone we are upgrading.
+        start=parent.index("\n\t\tOR = {")
+        parent=parent[:start]+parent[parent.index("\n\t}",start):]
+        parent+="\n\tcan_build = no"
+    for i in range(1,N+1):
+        req=tech(mod,kind,i,(en,ru),area,category,"tech_"+base,extra=condition)
+        key=f"building_bl_{kind}_{i}"
+        body=re.sub(r"base_buildtime = @b\d_time",f"base_buildtime = {600+120*i}",parent)
+        if kind=="market":
+            body=body.replace("AMOUNT = 1200",f"AMOUNT = {1200+300*i}")
+            body=body.replace("trade_produces_add = 0.5",f"trade_produces_add = {0.5+0.1*i:.1f}")
+            body=body.replace("@fe_alloy_cost_2",str(3000*i)).replace("@fe_sr_cost_2",str(80*i))
+            desc=(f"{1200+300*i} trade jobs. Retains automation and branch office bonuses.",
+                  f"Торговых мест: {1200+300*i}. Сохраняет автоматизацию и бонус филиалов.")
+        elif kind=="trade":
+            body=body.replace("AMOUNT = @building_static_jobs",f"AMOUNT = {200+100*i}")
+            body=body.replace("COST = @b1_minerals",f"COST = {1000*i}")
+            desc=(f"{200+100*i} trader jobs.",f"Мест для торговцев: {200+100*i}.")
+        else:
+            body=re.sub(r"COST = (@b2_minerals|900)",lambda m:f"COST = {(1500 if m[1]=='900' else 1000)*i}",body)
+            body=re.sub(r"(planet_(?:technician_energy|farmers_food|miners_minerals|miners_alloys)_produces_add = )([\d.]+)",
+                        lambda m:m[1]+f"{float(m[2])*(1+.2*i):.2f}",body)
+            body=body.replace("= @building_static_jobs_high",f"= {400+80*i}")
+            desc=(f"Boosts the original processing bonus by {20*i}%.",
+                  f"Увеличивает исходный бонус переработки на {20*i}%.")
+        body=body.replace("category = planet_buildings",f"category = planet_buildings\n\t\tupkeep = {{ energy = {2*i} }}")
+        loc(mod,key,f"{en} {i}",f"{ru} {i}",desc)
+        upgrade=f"upgrades = {{ building_bl_{kind}_{i+1} }}" if i<N else ""
+        emit(mod,"buildings",f'{key} = {body.rstrip()}\n    icon = {key}\n    prerequisites = {{ "{req}" }}\n    {upgrade}\n}}'.replace("\n    \n","\n"))
+
+
+def expanded_chain(kind, body):
+    names=LINES[kind]
+    found=re.search(r'\n\t(?:prerequisites = \{\s*"?|show_in_tech = )(tech_\w+)',body)
+    base=found[1] if found else "tech_mineral_purification_2"
+    fallen=base.startswith("tech_fe_")
+    condition="is_wilderness_empire = no "+{
+        "crystal_plant":"NOT = { has_country_flag = lithoid_crystal_plant }",
+        "crystal_plant_2":"has_country_flag = lithoid_crystal_plant",
+        "waste_reprocessing_center":"has_country_flag = bought_waste_reprocessing_center is_gestalt = yes",
+        "factory_3":"country_uses_consumer_goods = yes",
+        "system_conflux":"is_machine_empire = yes",
+        "hive_confluence":"is_hive_empire = yes",
+        "fe_administration_hive_2":"is_hive_empire = yes",
+        "fe_administration_machine_2":"is_machine_empire = yes",
+        "fe_administration_2":"is_regular_empire = yes is_spiritualist = no has_make_spiritualist_perk = no",
+        "fe_temple_2":"is_spiritualist = yes",
+        "sacred_nexus":"OR = { is_spiritualist = yes AND = { is_gestalt = no has_make_spiritualist_perk = yes } }",
+        "bureaucratic_3":"is_regular_empire = yes is_spiritualist = no has_make_spiritualist_perk = no",
+        "medical_3":"is_regular_empire = yes",
+        "robot_assembly_complex":"is_regular_empire = yes is_individual_machine = no NOT = { has_policy_flag = robots_outlawed }",
+    }.get(kind,"")
+    if fallen:
+        condition+=" NOT = { has_country_flag = cosmogenesis_aborted }"
+        body=body.split("\n\ton_queued =")[0]
+    body=re.sub(r"(?ms)^\t(?:prerequisites|desc|upgrades) = \{.*?^\t\}","",body)
+    body=re.sub(r"(?m)^\t(?:can_build|icon) = .*$","",body)
+    area,category="engineering","industry"
+    if any(k in kind for k in ("administration","temple","bureau","sacred","forum","conflux","confluence")):
+        area,category="society","statecraft"
+    elif kind in ("medical_3","nourishment_center","fe_clinic_2"):
+        area,category="society","biology"
+    elif kind in ("military_academy","fortress","fe_stronghold"):
+        area,category="society","military_theory"
+    elif kind in ("class_4_singularity","planetary_shield_generator","dimensional_fabricator"):
+        area,category="physics","field_manipulation"
+    jobs={"@fe_jobs":600,"@fe2_jobs":1200,"@building_static_jobs":200,
+          "@building_static_jobs_low":100,"@building_static_jobs_high":400,
+          "@building_static_jobs_very_high":600}
+    fields=r"AMOUNT|job_\w+_add|pop_(?:bureaucrat|coordinator|soldier|warrior_drone)_bonus_workforce_mult|planet_jobs_unity_produces_mult|\w+_produces_add|planet_amenities_add"
+    for i in range(1,N+1):
+        req=tech("buildings",kind,i,names,area,category,base,extra=condition.strip())
+        key=f"building_bl_{kind}_{i}"
+        percent=(25 if fallen else 20)*i
+        def scale(m):
+            value=float(jobs.get(m[2],m[2]))
+            return m[1]+f"{value*(1+percent/100):.5f}".rstrip("0").rstrip(".")
+        out,n=re.subn(rf"(?m)^(\s*(?:{fields}) = )(@\w+|[\d.]+)",scale,body)
+        def production(m):
+            return re.sub(r"(?m)^(\s*\w+ = )([\d.]+)",scale,m[0])
+        out,p=re.subn(r"(?ms)^\t\tproduces = \{.*?^\t\t}",production,out)
+        desc=(f"Main jobs or output: +{percent}% over the original building.",
+              f"Основные рабочие места или производство: +{percent}% к исходному зданию.")
+        if kind=="planetary_shield_generator":
+            out=out.replace("= -0.5\n",f"= -{.5+.03*i:.2f}\n")
+            desc=(f"Bombardment damage: −{50+3*i}%.",f"Урон от бомбардировки: −{50+3*i}%.")
+        else:
+            assert n+p,kind
+        out=re.sub(r"base_buildtime = \S+",f"base_buildtime = {720+120*i}",out)
+        out=re.sub(r"\bCOST = \S+",f"COST = {1500*i}",out)
+        out=out.replace("@fe_alloy_cost_2",str(3000*i)).replace("@fe_sr_cost_2",str(80*i))
+        out=re.sub(r"category = planet_buildings\w*",lambda m:m[0]+f"\n\t\tupkeep = {{ energy = {i*(5 if fallen else 2)} }}",out)
+        loc("buildings",key,*(f"{s} {roman(i)}" for s in names),desc)
+        link=f"\n    upgrades = {{ building_bl_{kind}_{i+1} }}" if i<N else ""
+        emit("buildings","buildings",f'{key} = {out.rstrip()}\n    can_build = no\n    icon = {key}\n    prerequisites = {{ "{req}" }}{link}\n}}')
+
+
 def building_links():
     # Stellaris stores upgrades on the parent. Preserve its complete vanilla
     # conditions (including queues and scripted costs) and change just that list.
     parents = {"research_lab_3": "lab", "foundry_3": "forge", "resource_silo": "silo",
                "fe_lab_2": "felab", "nano_forge": "feforge", "fe_silo_2": "fesilo"}
+    parents.update({v[0]:k for k,v in ECONOMIC.items()})
+    parents.update({k:k for k in LINES})
     for source in sorted((GAME/"common/buildings").glob("*.txt")):
         text = source.read_text(encoding="utf-8-sig")
         for name in list(parents):
             match = re.search(rf"(?ms)^building_{name}\s*=\s*\{{.*?^}}", text)
             if not match:
                 continue
-            block = re.sub(r"(?m)#.*$", "", match.group()[:-1])
+            block = re.sub(r"(?m)[ \t]*#.*$", "", match.group()[:-1])
+            if name=="crystal_plant":
+                expanded_chain(name,block.split("=",1)[1].lstrip())
+                block=block.replace('"building_crystal_plant_2"','"building_crystal_plant_2"\n\t\tbuilding_bl_crystal_plant_1')
+                files["buildings","common/buildings/zz_bl_links.txt"].append(block+"}\n")
+                parents.pop(name)
+                continue
             if re.search(r"\bupgrades\s*=", block):
                 raise ValueError(f"Check new vanilla upgrades: {name}")
             branch = parents.pop(name)
+            if branch in LINES:
+                expanded_chain(branch,block.split("=",1)[1].lstrip())
+            if branch in ECONOMIC:
+                economic_chain(branch,block.split("=",1)[1].lstrip())
             files["buildings", "common/buildings/zz_bl_links.txt"].append(
                 block.rstrip() + f"\n    upgrades = {{ building_bl_{branch}_1 }}\n}}\n")
     if parents:
         raise ValueError(f"Set STELLARIS_DIR to a 4.6 installation. Missing: {parents}")
+    # Keep merchant conversion after upgrading the Fallen Empire market.
+    for path in (GAME/"common/scripted_triggers").glob("*.txt"):
+        trigger=re.search(r"(?ms)^politician_is_merchant = \{.*?^}",path.read_text(encoding="utf-8-sig"))
+        if trigger:
+            marker="has_active_building = building_fe_market_2"
+            assert marker in trigger[0]
+            variants=[f"has_active_building = building_bl_market_{n}" for n in range(1,N+1)]
+            files["buildings","common/scripted_triggers/zz_bl_market.txt"].append(
+                trigger[0].replace(marker,"\n\t\t".join([marker,*variants]))+"\n")
+            break
+    else:
+        raise ValueError("Missing vanilla merchant trigger")
 
 
 def advanced_buildings():
@@ -927,6 +1136,116 @@ def sprites():
             data.append("}\n")
 
 
+def leaders():
+    emit("leaders","defines",leader_defines(20))
+    for branch,en,ru,bonus,repeat in [
+        ("cadres","Senior appointments","Высшие назначения","country_scientist_cap_add = 1 country_official_cap_add = 1 country_commander_cap_add = 1",True),
+        ("mentors","Council mentorship","Наставничество совета","councilor_skill_add = 1 council_agenda_progress_speed = 0.1",False),
+        ("longevity","Regenerative therapy","Регенеративная терапия","leader_lifespan_add = 5",True),
+        ("training","Individual training","Индивидуальная подготовка","leader_trait_selection_options_add = 1",False)]:
+        tech("leaders",branch,1,(en,ru),"society","statecraft","tech_galactic_administration",bonus,repeat)
+    for name,en,ru,role,icon,modifier in [
+        ("screen","Screen commander","Командир прикрытия","commander","trickster",
+         "fleet_modifier = { ship_tracking_add = 5 ship_armor_mult = 0.05 }"),
+        ("production","Industrial organizer","Организатор производства","official","intellectual",
+         "planet_modifier = { planet_jobs_alloys_produces_mult = 0.08 planet_jobs_consumer_goods_produces_mult = 0.08 }"),
+        ("theorist","Field theorist","Теоретик полевых исследований","scientist","spark_of_genius",
+         "planet_modifier = { planet_jobs_physics_research_produces_mult = 0.15 planet_jobs_engineering_research_produces_mult = 0.05 }"),
+        ("rigid","Rigid methods","Негибкие методы","leader","stubborn",
+         "self_modifier = { species_leader_exp_gain = -0.10 }")]:
+        negative=role=="leader"
+        classes="commander scientist official" if negative else role
+        trait="leader_trait_bl_"+name
+        loc("leaders",trait,en,ru,("Advanced training: "+en+".","Углублённая подготовка: "+ru.lower()+"."))
+        style="leader_trait_type = negative" if negative else "initial = no"
+        template="trait/icon_negative" if negative else "trait/icon CLASS = "+role+" RARITY = common"
+        emit("leaders","traits",f"""
+{trait} = {{
+    {style}
+    inline_script = {{ script = {template} ICON = "GFX_leader_trait_{icon}" COUNCIL = no TIER = 1 }}
+    leader_class = {{ {classes} }}
+    leader_potential_add = {{
+        owner? = {{ has_technology = tech_bl_training_1 }}
+    }}
+    {modifier}
+    selectable_weight = {10 if negative else 25}
+}}""")
+
+
+def rings():
+    # New infrastructure uses the existing ring, so vanilla orbital checks still work.
+    for branch,en,ru,icon,effect in [
+        ("habitat","Habitat belt","Жилой пояс","orbitalring_module_habitation","planet_modifier = { planet_max_districts_add = 3 }"),
+        ("yard","Orbital drydock","Орбитальный док","starbase_shipyard","station_modifier = { starbase_shipyard_capacity_add = 2 starbase_shipyard_build_speed_mult = 0.25 }"),
+        ("science","Orbital institute","Орбитальный институт","orbitalring_embassy_complex","planet_modifier = { planet_jobs_physics_research_produces_mult = 0.15 planet_jobs_society_research_produces_mult = 0.15 planet_jobs_engineering_research_produces_mult = 0.15 }"),
+        ("industry","Orbital factories","Орбитальные фабрики","orbitalring_mineral_hub","planet_modifier = { planet_jobs_alloys_produces_mult = 0.15 planet_jobs_consumer_goods_produces_mult = 0.15 }"),
+        ("defense","Orbital bastion","Орбитальный бастион","starbase_aura_emitter","station_modifier = { starbase_defense_platform_capacity_add = 12 ship_hull_mult = 0.5 ship_armor_mult = 0.5 }")]:
+        name="bl_ring_"+branch
+        req=tech("rings","ring_"+branch,1,(en,ru),"engineering","voidcraft","tech_orbital_ring_tier_1",
+                 extra="has_overlord_dlc = yes is_nomadic = no has_technology = tech_starbase_5")
+        loc("rings","sm_"+name,en,ru,("Requires a tier III orbital ring."+(" Requires a shipyard module." if branch=="yard" else ""),
+            "Требуется орбитальное кольцо III уровня."+(" Требуется модуль верфи." if branch=="yard" else "")))
+        yard="has_starbase_module = orbital_ring_shipyard" if branch=="yard" else ""
+        emit("rings","starbase_buildings",f"""
+{name} = {{
+    icon = "GFX_{icon}"
+    construction_days = 720
+    starbase_type = orbital_ring
+    category = sm_colony_cat
+    potential = {{
+        is_orbital_ring = yes
+        has_starbase_size = orbital_ring_tier_3
+        owner? = {{ has_technology = {req} }}
+        {yard}
+    }}
+    show_in_tech = "{req}"
+    {effect}
+    resources = {{
+        category = starbase_buildings
+        cost = {{ alloys = 1500 rare_crystals = 100 }}
+        upkeep = {{ energy = 10 rare_crystals = 1 }}
+    }}
+    ai_weight = {{ weight = 20 }}
+}}""")
+
+
+def traditions():
+    emit("traditions","defines","NGameplay = { TRADITION_CATEGORIES_MAX = 11 ASCENSION_PERKS_SLOTS = 13 }")
+    tech("traditions","heritage",1,("Cultural synthesis","Синтез культур"),"society","statecraft",
+         "tech_ascension_theory","ascension_perks_add = 1")
+    ui=(GAME/"interface/topbar_traditions_view.gui").read_text(encoding="utf-8-sig")
+    slots="\n".join(f'\tpositionType = {{ name = "ap_{i}" position = {{ x = {8+53*(i%5)} y = {4+62*(i//5)} }} }}' for i in range(13))
+    ui,n=re.subn(r'(?ms)^\tpositionType = \{ name = "ap_0".*?^\tpositionType = \{ name = "ap_7"[^\n]*',slots,ui)
+    assert n==1
+    ui=ui.replace('name = "traditions_window"','''name = "traditions_window"
+            verticalScrollbar = "right_vertical_slider"
+            background = { name = "bl_scroll_bg" quadTextureSprite = "GFX_tiled_window_transparent" }''',1)
+    ui=ui.replace("width = 1250 height = 525","width = 1250 height = 798",1).replace("x = 953 y = @entries_row2_y","x = 953 y = 595",1)
+    files["traditions","interface/topbar_traditions_view.gui"].append(ui)
+
+
+def sections():
+    for source,section,base,en,ru in [
+        ("cruiser","CRUISER_STERN_M1","cruisers","Support stern","Корма поддержки"),
+        ("battleship","BATTLESHIP_STERN_L1","battleships","Siege stern","Осадная корма"),
+        ("cosmo_crisis","COSMO_CRISIS_DESTROYER_1L4S4P","cosmogenesis_escort","Riddle screen","Заградительная «Загадка»"),
+        ("cosmo_crisis","COSMO_CRISIS_BATTLECRUISER_2H1X2L4M","cosmogenesis_battlecruiser","Enigma vanguard","Авангард «Энигма»"),
+        ("cosmo_crisis","COSMO_CRISIS_TITAN_1T8L4M4H","cosmogenesis_FE_titan","Paradox flagship","Флагман «Парадокс»")]:
+        text=(GAME/f"common/section_templates/{source}.txt").read_text(encoding="utf-8-sig")
+        body=next(s for s in re.findall(r"(?ms)^ship_section_template = \{.*?^}",text) if f'"{section}"' in s)
+        body=re.sub(r"(?m)[ \t]*#.*$","",body)
+        name="BL_"+section
+        req=tech("sections","section_"+base,1,(en,ru),"engineering","voidcraft","tech_"+base)
+        loc("sections",name,en,ru)
+        assert "prerequisites" not in body
+        body=body.replace(f'"{section}"',f'"{name}"\n\tprerequisites = {{ "{req}" }}')
+        body=body.replace("@section_cost",{"cruiser":"240","battleship":"640"}.get(source,"0"))
+        for field,factor,add in [("alloys",1.25,0),("aux_utility_slots",1,1)]:
+            body,n=re.subn(rf"{field} = (\d+)",lambda m:f"{field} = {int(int(m[1])*factor)+add}",body)
+            assert n==1,section
+        emit("sections","section_templates",body)
+
+
 def generate():
     files.clear()
     strings.clear()
@@ -939,6 +1258,10 @@ def generate():
     advanced_buildings()
     monuments()
     administration()
+    leaders()
+    rings()
+    traditions()
+    sections()
     sprites()
     for mod, entries in strings.items():
         for idx, lang in enumerate(("english", "russian")):
@@ -946,7 +1269,10 @@ def generate():
             lines.extend(f' {k}:0 "{v[idx]}"' for k, v in entries.items())
             files[mod, f"localisation/{lang}/bl_{mod}_l_{lang}.yml"] = ["\n".join(lines) + "\n"]
     for (mod, path), blocks in files.items():
-        yield ROOT / "mods" / f"bl_{mod}" / path, "\n".join(blocks)
+        text="\n".join(blocks)
+        if (mod=="buildings" and path.startswith("common/")) or mod in ("rings","leaders","traditions","sections"):
+            text=re.sub(r"(?m)[ \t]+$", "", text)
+        yield ROOT / "mods" / f"bl_{mod}" / path, text
 
 
 if __name__ == "__main__":

@@ -1,0 +1,41 @@
+politician_is_merchant = {
+	OR = {
+		owner? = {
+			has_valid_civic = civic_merchant_guilds
+		}
+		has_active_building = building_galactic_stock_exchange
+		has_active_building = building_fe_market_1
+		has_active_building = building_fe_market_2
+		has_active_building = building_bl_market_1
+		has_active_building = building_bl_market_2
+		has_active_building = building_bl_market_3
+		has_active_building = building_bl_market_4
+		has_active_building = building_bl_market_5
+		has_active_building = building_bl_market_6
+		has_active_building = building_bl_market_7
+		has_active_building = building_bl_market_8
+		has_active_building = building_bl_market_9
+		has_active_building = building_bl_market_10
+		AND = {
+			has_branch_office = yes
+			has_holding = {
+				holding = building_imperial_concession_port
+				owner = branch_office_owner
+			}
+		}
+		AND = {
+			has_branch_office = yes
+			has_holding = {
+				holding = building_corporate_embassy
+				owner = branch_office_owner
+			}
+		}
+		AND = {
+			has_branch_office = yes
+			has_holding = {
+				holding = building_disinformation_center
+				owner = branch_office_owner
+			}
+		}
+	}
+}

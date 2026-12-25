@@ -109,6 +109,566 @@
           "X"
         ],
         "playable": 10
+      },
+      {
+        "name": "market",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "trade",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "grid",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "food",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "mining",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "affluence_center",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "archaeo_refinery",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "bureaucratic_3",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "chemical_plant",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "class_4_singularity",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "crystal_plant",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "crystal_plant_2",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "dimensional_fabricator",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "factory_3",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "fe_administration_2",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "fe_administration_hive_2",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "fe_administration_machine_2",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "fe_assembly_2",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "fe_clinic_2",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "fe_mine_2",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "fe_stronghold",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "fe_temple_2",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "fortress",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "hive_confluence",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "hypercomms_forum",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "machine_assembly_complex",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "medical_3",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "military_academy",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "nourishment_center",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "planetary_shield_generator",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "refinery",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "robot_assembly_complex",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "sacred_nexus",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "system_conflux",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
+      },
+      {
+        "name": "waste_reprocessing_center",
+        "labels": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X"
+        ],
+        "playable": 10
       }
     ],
     "components": [

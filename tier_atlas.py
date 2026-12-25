@@ -9,7 +9,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 from build import ROOT, MARKS, N, roman
 
-KINDS = ("lab","forge","silo","felab","feforge","fesilo")
+from expansion import LINES
+KINDS = ("lab","forge","silo","felab","feforge","fesilo","market","trade","grid","food","mining",*LINES)
 COLORS = ("59bfff","28efc4","92fa49","ffcd39","ff7826",
           "fa3848","ff5bce","be72ff","667bff","ecffff")
 ROLES = ("line","picket","swarm","artillery","torpedo","debuffer","buffer",
@@ -37,13 +38,22 @@ def variants(path):
     chroma = peak-low
     # Prefer colored lights over the neutral metal and warm structural trim.
     mask = np.clip((chroma-.055)*4,0,1)*np.clip((peak-.15)*2.3,0,1)
-    if path.stem in ("felab","fesilo","artillery","torpedo"):
+    if path.stem in ("felab","fesilo","artillery","torpedo","market"):
         mask *= np.where(rgb[:,:,0]>rgb[:,:,2],.24,1)
     # Pick out small luminous details on the relatively neutral buildings.
     if path.parent.name=="buildings":
         blur = np.asarray(rgba.convert("L").filter(ImageFilter.GaussianBlur(4)))/255
         accents = np.clip((peak-blur-.14)*2.7,0,1)
         mask = np.maximum(mask,.75*accents)
+    # Keep the bronze hull and the three resource emblems in their original colors.
+    if path.stem.startswith("fe_") or path.stem in ("market","affluence_center","dimensional_fabricator","nourishment_center"):
+        mask *= np.where(rgb[:,:,0]>rgb[:,:,2],.2,1)
+    emblems={"grid":(.68,.32),"food":(.64,.32),"mining":(.69,.26),
+             "chemical_plant":(.63,.32),"crystal_plant":(.68,.32),"crystal_plant_2":(.68,.32),
+             "factory_3":(.62,.36),"fortress":(.68,.31)}
+    if path.stem in emblems:
+        x,y=emblems[path.stem]
+        mask[:round(y*CELL),round(x*CELL):]=0
     halo = np.asarray(Image.fromarray(np.uint8(mask*alpha*255)).filter(
         ImageFilter.GaussianBlur(5)),dtype=np.float32)/255
     for color in COLORS[:N]:
@@ -70,6 +80,15 @@ def label(image,text):
 
 
 def main():
+    # Check the artwork before colored lights and numbers mask near duplicates.
+    previous={}
+    for kind in KINDS:
+        with Image.open(BASE/"buildings"/f"{kind}.png") as im:
+            sample=np.asarray(im.convert("RGBA").resize((50,50)),dtype=float)
+        for other,ref in previous.items():
+            if np.abs(sample-ref).mean()<13:
+                raise ValueError(f"Inspect similar building art: {kind} and {other}")
+        previous[kind]=sample
     assert set(PARTS)==set(MARKS) and len(COLORS)==N
     OUT.mkdir(exist_ok=True)
     paths = {}

@@ -1,4 +1,5 @@
 ﻿l_russian:
+ bl_version_mega:0 "0.6.0"
  tech_bl_mega_1:0 "Параллельная сборка 1"
  tech_bl_mega_1_desc:0 "Beyond Limits: Параллельная сборка."
  tech_bl_mega_2:0 "Параллельная сборка 2"

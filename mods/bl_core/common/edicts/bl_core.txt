@@ -2,6 +2,6 @@ bl_settings = {
     length = 1
     icon = "GFX_edict_type_policy"
     potential = { is_ai = no }
-    effect = { country_event = { id = bl_core.1 } }
+    effect = { remove_country_flag = bl_loaded_weapons remove_country_flag = bl_loaded_systems remove_country_flag = bl_loaded_buildings remove_country_flag = bl_loaded_districts remove_country_flag = bl_loaded_worlds remove_country_flag = bl_loaded_fleets remove_country_flag = bl_loaded_stations remove_country_flag = bl_loaded_mega remove_country_flag = bl_loaded_research remove_country_flag = bl_loaded_administration remove_country_flag = bl_loaded_debug remove_country_flag = bl_loaded_leaders remove_country_flag = bl_loaded_rings remove_country_flag = bl_loaded_traditions remove_country_flag = bl_loaded_sections fire_on_action = { on_action = bl_detect_modules } country_event = { id = bl_core.1 } }
     ai_weight = { weight = 0 }
 }
